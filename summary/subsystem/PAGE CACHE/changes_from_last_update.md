@@ -10,17 +10,13 @@
   - series: 1 (1) -> 1 (1) (no change)
     - no role, no role : 2 -> 2 commits (no change)
     - no role, maintainer: 6 -> 6 commits (no change)
-- mm-new: 1 -> 1 commits (no change)
+- mm-new: 1 -> 2 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
-  - changed commits
-    - 5096f8d4f458 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
+    - no role, maintainer: 1 -> 2 commits
+  - new commits
+    - a97ad7310308 "mm/readahead: read folio order limits under the invalidate lock"
       - Authored by no role player, reviewed by a maintainer
-      - added "Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name"
-      - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-      - added "Tested-by: Chris Down <chris@chrisdown.name>"
-      - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
-      - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
+      - Link: https://patch.msgid.link/20261127072340.73758-1-zhaogongyi@bytedance.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)

@@ -6,26 +6,44 @@
     - no role, maintainer: 2 -> 2 commits (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 20 -> 20 commits (no change)
-  - series: 2 (12) -> 2 (12) (no change)
+- mm-unstable: 20 -> 23 commits
+  - series: 2 (12) -> 2 (14)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 11 -> 11 commits (no change)
+    - no role, no role : 11 -> 13 commits
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 5 -> 5 commits (no change)
+    - no role, maintainer: 5 -> 6 commits
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
+  - new commits
+    - 0771d309ad82 "mm/vmpressure: exclude costly-order reclaim from socket pressure accounting"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261127-socket_pressure-v1-1-1d3a60c1dbb7@gmail.com
+  - changed commits
+    - series "userfaultfd: assorted fixes (part 1)", v3. (7)
+      - 24913c13152e "fs/proc/task_mmu: downgrade writable migration entries in PAGEMAP_SCAN write-protect (2/7)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-3-b617009d1a4a@columbia.edu
+    - series "mm: reworked AI-generated VMA and mremap fixes". (6)
+      - 7991d4948866 "mm/mremap: apply the mmap() offset limits on expansion (3/6)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-5-236e925d9b64@kernel.org
+        - Link: : https://lore.kernel.org/179536260304.412063.8485838901368834162.b4-reply@b4
 - mm-new: 3 -> 3 commits (no change)
   - series: 0 (2) -> 0 (2) (no change)
+    - no role, nobody: 0 -> 1 commits
     - no role, no role : 1 -> 1 commits (no change)
-    - no role, maintainer: 2 -> 2 commits (no change)
-  - changed commits
-    - 5096f8d4f458 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
-      - Authored by no role player, reviewed by a maintainer
-      - added "Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name"
-      - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-      - added "Tested-by: Chris Down <chris@chrisdown.name>"
-      - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
-      - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
+    - no role, maintainer: 2 -> 1 commits
+  - new commits
+    - series "mm: don't leak PFNs of CoW PFNMAP mappings to user space". (2)
+      - b0a577bafa0c "mm/memory: store the PFN of CoW PFNMAP mappings in the anon page offset (1/2)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261128-cow_pfnmap_pgoff-v1-2-ad3733299f24@kernel.org
+    - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2)
+      - b7ee96f81dbc "mm/mglru: deactivate anon folios into the oldest generation (1/2)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

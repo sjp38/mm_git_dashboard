@@ -5,29 +5,38 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 31 -> 31 commits (no change)
+- mm-unstable: 31 -> 32 commits
   - series: 3 (26) -> 3 (26) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 5 -> 5 commits (no change)
-    - no role, reviewer: 9 -> 9 commits (no change)
+    - no role, reviewer: 9 -> 10 commits
     - no role, maintainer: 7 -> 7 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 6 -> 6 commits (no change)
     - maintainer, reviewer: 1 -> 1 commits (no change)
+  - changed commits
+    - 890dc639d8a3 "mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261125113518.1207280-1-hui.zhu@linux.dev
 - mm-new: 3 -> 3 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
+  - series: 0 (0) -> 1 (1)
     - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, nobody: 1 -> 1 commits (no change)
+    - maintainer, nobody: 1 -> 0 commits
+    - maintainer, no role : 0 -> 1 commits
+  - new commits
+    - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2)
+      - 3de466ad2550 "mm/mglru: pass a seq range to lru_gen_add_folio() (0/2)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
+        - Link: https://patch.msgid.link/20261127031110.1034854-2-ridong.chen@linux.dev
   - changed commits
-    - 5096f8d4f458 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
-      - Authored by no role player, reviewed by a maintainer
-      - added "Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name"
+    - f319299a772b "mm/vmscan: scope freeze writeback skip to the reclaim target"
+      - Authored by a maintainer, reviewed by no role player
       - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-      - added "Tested-by: Chris Down <chris@chrisdown.name>"
-      - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
-      - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
+      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

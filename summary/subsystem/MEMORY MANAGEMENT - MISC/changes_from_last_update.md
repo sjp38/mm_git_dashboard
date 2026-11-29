@@ -5,18 +5,111 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 91 -> 91 commits (no change)
-  - series: 8 (57) -> 8 (57) (no change)
-    - no role, nobody: 6 -> 6 commits (no change)
-    - no role, no role : 30 -> 30 commits (no change)
+- mm-unstable: 91 -> 98 commits
+  - series: 8 (57) -> 9 (61)
+    - no role, nobody: 6 -> 9 commits
+    - no role, no role : 30 -> 33 commits
     - no role, maintainer: 26 -> 26 commits (no change)
-    - maintainer, nobody: 18 -> 18 commits (no change)
+    - maintainer, nobody: 18 -> 19 commits
     - maintainer, no role : 9 -> 9 commits (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
-- mm-new: 8 -> 8 commits (no change)
-  - series: 1 (4) -> 1 (4) (no change)
-    - no role, nobody: 5 -> 5 commits (no change)
-    - no role, no role : 3 -> 3 commits (no change)
+  - new commits
+    - ee908e848afe "selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache"
+      - Authored by a maintainer, reviewed by nobody
+    - 195c99ecf707 "selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown"
+      - Authored by a maintainer, reviewed by nobody
+    - 4434bf6b060e "selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2"
+      - Authored by a maintainer, reviewed by nobody
+    - 93e98c1e8a01 "selftests/mm/memory-failure: clean up page-cache files after failed assertions"
+      - Authored by a maintainer, reviewed by nobody
+    - 8e07063f3aac "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
+      - Authored by a maintainer, reviewed by nobody
+    - ac2c2209c0b7 "selftests/mm/memory-failure: close dirty page-cache files before unlinking them"
+      - Authored by a maintainer, reviewed by nobody
+    - 92bfe13a1c83 "selftests/mm/memory-failure: extend page-cache test files with pwrite()"
+      - Authored by a maintainer, reviewed by nobody
+    - 91d77e728de1 "selftests/mm/memory-failure: write the whole page-cache test file for OMFS"
+      - Authored by a maintainer, reviewed by nobody
+    - fcfd4ccafbe8 "selftests/mm/memory-failure: accept EIO from close after poisoning dirty data"
+      - Authored by a maintainer, reviewed by nobody
+  - changed commits
+    - 74722803a245 "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
+      - Authored by a maintainer, reviewed by nobody
+      - added "Cc: Amir Goldstein <amir73il@gmail.com>"
+      - added "Cc: Ryusuke Konishi <konishi.ryusuke@gmail.com>"
+      - added "Cc: Vivek Goyal <vgoyal@redhat.com>"
+      - added "Cc: Eugenio Pérez <eperezma@redhat.com>"
+      - added "Cc: Miklos Szeredi <miklos@szeredi.hu>"
+      - added "Cc: Stefan Hajnoczi <stefanha@redhat.com>"
+      - added "Cc: German Maglione <gmaglione@redhat.com>"
+    - series "mm/damon: let users report their data attribute findings", v2. (27)
+      - 2b67e60d530e "Docs/mm/damon/design: update for report_made probe filter type (16/27)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
+        - Link: https://patch.msgid.link/20261124153636.91854-18-sj@kernel.org
+      - fcb22c576eb0 "Docs/admin-guide/mm/damon/usage: update for REPORT_MADE probe filter (17/27)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
+        - Link: https://patch.msgid.link/20261124153636.91854-19-sj@kernel.org
+      - 53388963a890 "Docs/mm/damon/design: update for user report support (24/27)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
+        - Link: https://patch.msgid.link/20261124153636.91854-26-sj@kernel.org
+      - c757364bd823 "Docs/admin-guide/mm/damon/usage: update for user_report report support (25/27)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
+        - Link: https://patch.msgid.link/20261124153636.91854-27-sj@kernel.org
+    - series "selftests/mm: fix userfaultfd tests with CONFIG_PTE_MARKER_UFFD_WP=n". (2)
+      - e3cc9e990855 "selftests/mm: uffd-wp-mremap: skip unsupported shmem and hugetlb cases (0/2)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261122082020.1255434-1-kaleshsingh@google.com
+        - Link: https://patch.msgid.link/20261122082020.1255434-2-kaleshsingh@google.com
+      - af22f2b867e7 "selftests/mm: uffd-unit-tests: filter required features per memory type (1/2)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261122082020.1255434-3-kaleshsingh@google.com
+    - d9f0272decd5 "Documentation/userfaultfd: document RWP behavior when the PTE is dropped"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261117210423.11598-1-azpijr@gmail.com
+      - Link: https://lore.kernel.org/linux-mm/856cdf21-7982-475a-b244-a7ceff4eb6aa@kernel.org/
+      - Link: https://lore.kernel.org/linux-mm/avWnaR7VVEGa7yNp@thinkstation/
+    - 37c5b7afc880 "tools/mm/page_owner_sort: fix slab allocator labelling"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
+    - series "fs/proc: fix PAGEMAP_SCAN walk_end after a buffer refill", v2. (2)
+      - f49bc3111e9d "selftests/mm: cover PAGEMAP_SCAN refill and HugeTLB retry (1/2)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261118-pagemap-walk-end-v2-2-94cd92d838b3@gmail.com
+    - series "mm/mlock: make zero length requests a no-op and reject wrapping ranges". (3)
+      - 15da11594fda "selftests/mm: test mlock() and munlock() range normalisation (2/3)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261102074412.189554-4-azpijr@gmail.com
+  - dropped commits
+    - 96cb30ec8595 "selftests/mm: check that fsync() reports hard-poisoned dirty page-cache"
+      - Authored by a maintainer, reviewed by nobody
+    - 3d99e5d3b206 "selftests/mm: truncate poisoned FUSE page-cache before teardown"
+      - Authored by a maintainer, reviewed by nobody
+    - 67370a608c72 "selftests/mm: skip poisoned dirty page-cache on NILFS2"
+      - Authored by a maintainer, reviewed by nobody
+    - d13b7dcf618f "selftests/mm: skip hard dirty page-cache test on CephFS"
+      - Authored by a maintainer, reviewed by nobody
+    - e25bad791f60 "selftests/mm: close dirty page-cache files before unlinking them"
+      - Authored by a maintainer, reviewed by nobody
+    - 0925b5d7d992 "selftests/mm: extend page-cache test files with pwrite()"
+      - Authored by a maintainer, reviewed by nobody
+    - 4cc775f861ec "selftests/mm: write the whole page-cache test file for OMFS"
+      - Authored by a maintainer, reviewed by nobody
+    - 4b600d8d29b7 "selftests/mm: accept EIO from close after poisoning dirty data"
+      - Authored by a maintainer, reviewed by nobody
+- mm-new: 8 -> 2 commits
+  - series: 1 (4) -> 0 (0)
+    - no role, nobody: 5 -> 2 commits
+    - no role, no role : 3 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)
