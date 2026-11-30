@@ -1,27 +1,80 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-hotfixes-unstable: 0 -> 0 commits (no change)
+- mm-hotfixes-unstable: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
+    - no role, no role : 0 -> 1 commits
+  - new commits
+    - 0769206c44d5 "mm/hugetlb: charge the copy made at fork to the parent"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/20261125-hugetlb_fixes_2-v1-0-db27fd2f71a8@kernel.org
+      - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-1-db27fd2f71a8@kernel.org
+      - Link: : https://lore.kernel.org/5dc5ea66-ba09-48d3-8c72-bcc5c141b6d9@kylinos.cn
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 55 -> 56 commits
-  - series: 4 (32) -> 4 (33)
+- mm-unstable: 56 -> 56 commits (no change)
+  - series: 4 (33) -> 4 (33) (no change)
     - no role, nobody: 6 -> 6 commits (no change)
-    - no role, no role : 19 -> 20 commits
+    - no role, no role : 20 -> 20 commits (no change)
     - no role, maintainer: 13 -> 13 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, maintainer: 13 -> 13 commits (no change)
-  - changed commits
-    - series "userfaultfd: assorted fixes (part 1)", v3. (7)
-      - ba15310d9ee0 "mm/mremap: resolve uffd state when the context is dropped, not during the move (5/7)"
+- mm-new: 0 -> 16 commits
+  - series: 0 (0) -> 1 (16)
+    - no role, nobody: 0 -> 11 commits
+    - no role, no role : 0 -> 5 commits
+  - new commits
+    - series "mm/hugetlb: various fixes (2)". (20)
+      - 9f703e7d86bf "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (0/20)"
         - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
-- mm-new: 1 -> 0 commits
-  - series: 0 (1) -> 0 (0)
-    - no role, no role : 1 -> 0 commits
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-2-db27fd2f71a8@kernel.org
+      - 11f06fa9956c "mm/hugetlb: always mark new page cache folios migratable (1/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-3-db27fd2f71a8@kernel.org
+      - 1befd672dd0f "mm/hugetlb: free surplus folios of other nodes on free (3/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-5-db27fd2f71a8@kernel.org
+        - Link: : https://lore.kernel.org/411be3f3-4b35-4bd2-bacc-af5596aa98b3@kylinos.cn
+      - 1c7006505de1 "hugetlbfs: fix deadlock between hole punching and memory failure (4/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org
+      - cc3f0a6daee5 "hugetlbfs: don't zero poisoned pages in a hole punch (5/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-7-db27fd2f71a8@kernel.org
+      - 6f876862610a "hugetlbfs: recheck the vma range after the lock wait (6/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-8-db27fd2f71a8@kernel.org
+      - 7ff36fc808b3 "mm/hugetlb: don't zap non-present entries when unmapping a folio (7/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-9-db27fd2f71a8@kernel.org
+      - 89aea246031c "mm/hugetlb: don't share page tables of a VMA during mprotect() (10/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-12-db27fd2f71a8@kernel.org
+      - 0c4196944bac "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (11/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-13-db27fd2f71a8@kernel.org
+      - 93a0232e024a "mm/hugetlb: count migration entries at fork and unmap (12/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org
+      - 4da9bb54ebca "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (13/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-15-db27fd2f71a8@kernel.org
+      - 49c2c1f37813 "mm/hugetlb_cgroup: track in-use folios per cgroup (14/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-16-db27fd2f71a8@kernel.org
+      - c0964f02e01a "hugetlbfs: seal SHM_HUGETLB files against growth (15/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-17-db27fd2f71a8@kernel.org
+      - dfaac3b3f1d5 "mm/hugetlb: use the VMA lock to stabilize flags for PMD sharing (17/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-19-db27fd2f71a8@kernel.org
+      - 0c49cdf48187 "mm/hugetlb: resolve protnone faults without a uffd bit (18/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-20-db27fd2f71a8@kernel.org
+      - cb142c0bd509 "RFC: mm/hugetlb_cgroup: charge faults to mm->owner (19/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-21-db27fd2f71a8@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

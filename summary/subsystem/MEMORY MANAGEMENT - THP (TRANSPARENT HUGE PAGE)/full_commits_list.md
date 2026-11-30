@@ -10,45 +10,45 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - bdcd54ff2d52 "selftests/mm: skip collapse_compound_extreme() on THP allocation failure"
+    - 1fd900da9c55 "selftests/mm: skip collapse_compound_extreme() on THP allocation failure"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261028100119.11340-1-zenghui.yu@linux.dev
       - Link: https://lore.kernel.org/all/atiQmWnz8zx2AKI7@thinkstation
     - series "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro", v7. (3 commits)
-      - d2cf1b24e648 "kselftest: mm: rename read_pmd_pagesize() to pmd_psize()" (0/3)
+      - 8d06c93e1ba4 "kselftest: mm: rename read_pmd_pagesize() to pmd_psize()" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261013-fix_hpage_macro-v7-0-3d77129e0557@arm.com
         - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-1-3d77129e0557@arm.com
-      - b601d892279f "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro" (2/3)
+      - b7f41df0836f "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro" (2/3)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-2-3d77129e0557@arm.com
     - series "tools/mm/thpmaps: fix THP statistics and mapping names". (3 commits)
-      - 772b84a35cf8 "tools/mm/thpmaps: fix partial THP anon/file accounting" (0/3)
+      - 2cb3e30691f1 "tools/mm/thpmaps: fix partial THP anon/file accounting" (0/3)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261027074904.3328878-1-tongweilin@linux.alibaba.com
         - Link: https://patch.msgid.link/20261027074904.3328878-2-tongweilin@linux.alibaba.com
-      - 3a69ba34ff88 "tools/mm/thpmaps: fix missing order-1 file THP statistics" (1/3)
+      - 16622e868544 "tools/mm/thpmaps: fix missing order-1 file THP statistics" (1/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-3-tongweilin@linux.alibaba.com
-      - 6c7a99747676 "tools/mm/thpmaps: fix missing mapping names" (2/3)
+      - 8afe5c1ea9de "tools/mm/thpmaps: fix missing mapping names" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
-    - 034be9c2de06 "selftests/mm: handle child status safely in khugepaged"
+    - 2ee36ff66a7d "selftests/mm: handle child status safely in khugepaged"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261102185130.30504-1-ampr.mhd@gmail.com
-    - 1e922e176d65 "mm/userfaultfd: prevent poison marker loss"
+    - b1b3aa5ccfff "mm/userfaultfd: prevent poison marker loss"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261116-b4-uffd_marker_loss-v2-1-0fe9c5d1b43a@kernel.org
-    - 25d01f0c4e8b "mm/huge_memory: pass false to __tlb_remove_page_size()"
+    - c83bdd2f8a82 "mm/huge_memory: pass false to __tlb_remove_page_size()"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-      - 95d1f310c73a "mm/huge_memory: build the moved huge zero PMD from the destination VMA" (4/7)
+      - 3890ffb57c20 "mm/huge_memory: build the moved huge zero PMD from the destination VMA" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-6-b617009d1a4a@columbia.edu
-      - ba15310d9ee0 "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
+      - 5f749c7dc8d9 "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
-      - a7b42c5a74dd "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - 1dda5e36b48c "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
@@ -57,7 +57,7 @@
   - author/reviewer role stat
     - no role, reviewer: 1 commits
   - full commits list
-    - a6742c9fa72c "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
+    - effc9ed6aa0e "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
       - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/

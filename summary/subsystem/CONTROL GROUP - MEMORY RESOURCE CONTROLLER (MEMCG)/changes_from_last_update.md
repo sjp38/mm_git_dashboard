@@ -13,19 +13,11 @@
     - no role, maintainer: 9 -> 9 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
-- mm-new: 2 -> 3 commits
+- mm-new: 3 -> 3 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 0 -> 1 commits
-  - new commits
-    - b8bc65c1f49a "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
-      - Authored by a maintainer, reviewed by nobody
-  - changed commits
-    - f319299a772b "mm/vmscan: scope freeze writeback skip to the reclaim target"
-      - Authored by a maintainer, reviewed by no role player
-      - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
+    - maintainer, no role : 1 -> 1 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

@@ -5,38 +5,33 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 31 -> 32 commits
+- mm-unstable: 32 -> 32 commits (no change)
   - series: 3 (26) -> 3 (26) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 5 -> 5 commits (no change)
-    - no role, reviewer: 9 -> 10 commits
+    - no role, reviewer: 10 -> 10 commits (no change)
     - no role, maintainer: 7 -> 7 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 6 -> 6 commits (no change)
     - maintainer, reviewer: 1 -> 1 commits (no change)
-  - changed commits
-    - 890dc639d8a3 "mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261125113518.1207280-1-hui.zhu@linux.dev
-- mm-new: 3 -> 3 commits (no change)
-  - series: 0 (0) -> 1 (1)
+- mm-new: 3 -> 6 commits
+  - series: 1 (1) -> 2 (4)
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, nobody: 1 -> 0 commits
-    - maintainer, no role : 0 -> 1 commits
+    - no role, maintainer: 1 -> 4 commits
+    - maintainer, no role : 1 -> 1 commits (no change)
   - new commits
-    - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2)
-      - 3de466ad2550 "mm/mglru: pass a seq range to lru_gen_add_folio() (0/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
-        - Link: https://patch.msgid.link/20261127031110.1034854-2-ridong.chen@linux.dev
-  - changed commits
-    - f319299a772b "mm/vmscan: scope freeze writeback skip to the reclaim target"
-      - Authored by a maintainer, reviewed by no role player
-      - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
+    - series "mm/mglru: fix a few reclaim issues". (3)
+      - 21aa4a990413 "mm/mglru: count all generations as evictable (0/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261129143759.96221-1-baohua@kernel.org
+        - Link: https://patch.msgid.link/20261129143759.96221-2-baohua@kernel.org
+      - 38f49e1033af "mm/mglru: test PG_lru before taking a folio reference (1/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261129143759.96221-3-baohua@kernel.org
+      - 154c754ce21c "mm/mglru: report root reclaim to memory.pressure_level (2/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261129143759.96221-4-baohua@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

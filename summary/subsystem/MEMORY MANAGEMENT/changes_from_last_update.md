@@ -1,169 +1,159 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-hotfixes-unstable: 13 -> 15 commits
+- mm-hotfixes-unstable: 15 -> 17 commits
   - series: 1 (1) -> 1 (1) (no change)
-    - no role, no role : 3 -> 3 commits (no change)
+    - no role, no role : 3 -> 4 commits
     - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 6 -> 6 commits (no change)
-    - maintainer, nobody: 2 -> 4 commits
+    - maintainer, nobody: 4 -> 5 commits
     - maintainer, no role : 1 -> 1 commits (no change)
   - new commits
-    - cb45abaee275 "mm/damon/core: make kdamond freezable"
+    - 9db0a72a3f50 "mm/damon/core: do not update stat for core filter rejecting region"
       - Authored by a maintainer, reviewed by nobody
-      - Link: https://patch.msgid.link/20261128184311.161492-1-sj@kernel.org
-      - Link: https://lore.kernel.org/20260408080652.1745410-1-linruifeng4@huawei.com [1]
-    - f87a76578174 "mm/damon/core: cleanup damos->walk_completed in damos_walk_cancel()"
-      - Authored by a maintainer, reviewed by nobody
-      - Link: https://patch.msgid.link/20261127203116.92895-1-sj@kernel.org
+      - Link: https://patch.msgid.link/20261129185631.89391-1-sj@kernel.org
+    - 0769206c44d5 "mm/hugetlb: charge the copy made at fork to the parent"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/20261125-hugetlb_fixes_2-v1-0-db27fd2f71a8@kernel.org
+      - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-1-db27fd2f71a8@kernel.org
+      - Link: : https://lore.kernel.org/5dc5ea66-ba09-48d3-8c72-bcc5c141b6d9@kylinos.cn
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 245 -> 262 commits
-  - series: 32 (167) -> 35 (180)
-    - no role, nobody: 14 -> 18 commits
-    - no role, no role : 77 -> 83 commits
-    - no role, reviewer: 18 -> 19 commits
-    - no role, maintainer: 70 -> 76 commits
+- mm-unstable: 262 -> 273 commits
+  - series: 35 (180) -> 38 (191)
+    - no role, nobody: 18 -> 18 commits (no change)
+    - no role, no role : 83 -> 83 commits (no change)
+    - no role, reviewer: 19 -> 19 commits (no change)
+    - no role, maintainer: 76 -> 76 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
-    - maintainer, nobody: 9 -> 9 commits (no change)
-    - maintainer, no role : 31 -> 31 commits (no change)
+    - maintainer, nobody: 9 -> 14 commits
+    - maintainer, no role : 31 -> 37 commits
     - maintainer, reviewer: 5 -> 5 commits (no change)
     - maintainer, maintainer: 17 -> 17 commits (no change)
   - new commits
-    - 0771d309ad82 "mm/vmpressure: exclude costly-order reclaim from socket pressure accounting"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261127-socket_pressure-v1-1-1d3a60c1dbb7@gmail.com
-  - changed commits
-    - series "mm/damon: let users report their data attribute findings", v2. (27)
-      - a340d5ac510d "mm/damon/sysfs: add filter_report_type file under probe filter directory (14/27)"
+    - series "mm/damon/sysfs: refactor state input matching". (4)
+      - 854972afcee9 "mm/damon/sysfs: define damon_sysfs_cmd_name type and array (0/4)"
         - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
-        - Link: https://patch.msgid.link/20261124153636.91854-16-sj@kernel.org
-      - 52e136e1c8fd "mm/damon/sysfs: support REPORT_MADE type probe filter setup (15/27)"
+        - Link: https://lore.kernel.org/20261129190152.89889-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261129190152.89889-2-sj@kernel.org
+      - b90111de413b "mm/damon/sysfs: use damon_sysfs_cmd_names in state_store() (1/4)"
         - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
-        - Link: https://patch.msgid.link/20261124153636.91854-17-sj@kernel.org
-      - fc4948290ff1 "mm/damon/sysfs: add user_report support for report type input (20/27)"
+        - Link: https://patch.msgid.link/20261129190152.89889-3-sj@kernel.org
+      - 47b3258fde3f "mm/damon/sysfs: use damon_sysfs_cmd_names in state_show() (2/4)"
         - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
-        - Link: https://patch.msgid.link/20261124153636.91854-22-sj@kernel.org
-      - c0e606eb3318 "mm/damon/sysfs: implement report producer addr_{start,end} files (21/27)"
+        - Link: https://patch.msgid.link/20261129190152.89889-4-sj@kernel.org
+      - d77f91046f37 "mm/damon/sysfs: remove damon_sysfs_cmd_strs and NR_DAMON_SYSFS_CMDS (3/4)"
         - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
-        - Link: https://patch.msgid.link/20261124153636.91854-23-sj@kernel.org
-      - 9bf3442f2b0e "mm/damon/sysfs: implement submit command for report producer (22/27)"
+        - Link: https://patch.msgid.link/20261129190152.89889-5-sj@kernel.org
+    - series "mm/damon/Kconfig: update documentation for features and kunit scopes". (2)
+      - 7dee9cacc448 "mm/damon/Kconfig: update for features other than access monitoring (0/2)"
         - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
-        - Link: https://patch.msgid.link/20261124153636.91854-24-sj@kernel.org
-    - series "userfaultfd: assorted fixes (part 1)", v3. (7)
-      - 255a5ea9eb02 "userfaultfd: use anonymous memory for UFFDIO_ZEROPAGE on private file mappings (0/7)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261117-uffd-state-fixes-v3-0-b617009d1a4a@columbia.edu
-        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-1-b617009d1a4a@columbia.edu
-      - 61a01ba0a1a3 "userfaultfd: refuse UFFDIO_MOVE into a non-present huge destination PMD (1/7)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-2-b617009d1a4a@columbia.edu
-      - 95d1f310c73a "mm/huge_memory: build the moved huge zero PMD from the destination VMA (4/7)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-6-b617009d1a4a@columbia.edu
-      - ba15310d9ee0 "mm/mremap: resolve uffd state when the context is dropped, not during the move (5/7)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
-      - 71dbf5cdbb06 "mm/userfaultfd: check the hugetlb alignment of every VMA in the pre-scan (6/7)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-9-b617009d1a4a@columbia.edu
-    - series "mm: reworked AI-generated VMA and mremap fixes". (6)
-      - 1b89769a7fbc "mm/vma: error out on invalid bounds in unmapped_area_topdown() (0/6)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261121-some-more-ai-fixes-v1-0-236e925d9b64@kernel.org
-        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-1-236e925d9b64@kernel.org
-        - Link: : https://lore.kernel.org/179536291280.412063.6169498898856535364.b4-reply@b4
-      - 52d725971f91 "mm/vma: lock VMAs before taking mm_all_locks_mutex (1/6)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-2-236e925d9b64@kernel.org
-        - Link: : https://lore.kernel.org/179536280440.412063.5336368383648661511.b4-reply@b4
-      - ee0dac5e1b31 "mm/vma: fix uncharge after failed stack relocation (2/6)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-4-236e925d9b64@kernel.org
-        - Link: : https://lore.kernel.org/179536262938.412063.9413830491196612418.b4-reply@b4
-      - 7991d4948866 "mm/mremap: apply the mmap() offset limits on expansion (3/6)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-5-236e925d9b64@kernel.org
-        - Link: : https://lore.kernel.org/179536260304.412063.8485838901368834162.b4-reply@b4
-      - 750cf7fc0259 "mm/mremap: respect guard gaps on in-place expansion (4/6)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-6-236e925d9b64@kernel.org
-        - Link: : https://lore.kernel.org/179536256259.412063.8859349312024671580.b4-reply@b4
-      - 8922e6b13f44 "mm/vma: make brk mappings non-executable under MDWE (5/6)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-7-236e925d9b64@kernel.org
-        - Link: : https://lore.kernel.org/179536252140.412063.16869457803147347876.b4-reply@b4
-    - 85d9241f7186 "percpu: skip sidelined slot in pcpu_balance_populated()"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/18e88cd2a725491b.3137322e32332e3235332e313736.c1dd7.0000sendgmr@google.com
-    - 37c5b7afc880 "tools/mm/page_owner_sort: fix slab allocator labelling"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
-    - series "mm/mlock: make zero length requests a no-op and reject wrapping ranges". (3)
-      - b9c9c8f705fb "mm/mlock: make a zero length request a no-op whatever the alignment (0/3)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261102074412.189554-1-azpijr@gmail.com
-        - Link: https://patch.msgid.link/20261102074412.189554-2-azpijr@gmail.com
-        - Link: https://lore.kernel.org/all/179066531783.50175.13377521828379196177@dgu.ac.kr/ [1]
-      - 38a75cd96d40 "mm/mlock: reject ranges that cannot be represented (1/3)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261102074412.189554-3-azpijr@gmail.com
-    - 890dc639d8a3 "mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261125113518.1207280-1-hui.zhu@linux.dev
-- mm-new: 21 -> 10 commits
-  - series: 3 (13) -> 1 (3)
-    - no role, nobody: 6 -> 3 commits
-    - no role, no role : 5 -> 1 commits
+        - Link: https://lore.kernel.org/20261129190821.91390-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261129190821.91390-2-sj@kernel.org
+      - dc24f419144b "mm/damon/Kconfig: clarify kunit scope of kunit configs (1/2)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261129190821.91390-3-sj@kernel.org
+    - series "mm/damon: various improvements/cleanups for code, tests and comments". (7)
+      - 89febd1b2546 "mm/damon/vaddr: advance migration attempt in folio level for filter out (0/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://lore.kernel.org/20261129191416.92575-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261129191416.92575-2-sj@kernel.org
+      - 3ea31c7fba9c "mm/damon/vaddr: use damos->last_applied for migrate action (1/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261129191416.92575-3-sj@kernel.org
+      - 6dbe82fc2008 "mm/damon/vaddr: implement sz_filter_passed for migrate_{hot,cold} action (2/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261129191416.92575-4-sj@kernel.org
+      - b8cd0832223e "mm/damon/sysfs-schemes: drop redundant and racy zero target_value check (3/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261129191416.92575-5-sj@kernel.org
+        - Link: https://lore.kernel.org/20261021005234.94107-1-sj@kernel.org [1]
+      - a610f89071ae "mm/damon: update file intro comments to call DAMON just DAMON (6/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261129191416.92575-8-sj@kernel.org
+- mm-new: 10 -> 31 commits
+  - series: 1 (3) -> 3 (22)
+    - no role, nobody: 3 -> 12 commits
+    - no role, no role : 1 -> 8 commits
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 8 -> 3 commits
-    - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 0 -> 1 commits
+    - no role, maintainer: 3 -> 7 commits
+    - maintainer, nobody: 1 -> 2 commits
+    - maintainer, no role : 1 -> 1 commits (no change)
   - new commits
-    - b8bc65c1f49a "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
+    - 8ba9e957c3c9 "mm/hmm: refuse secretmem VMAs in hmm_range_fault()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261129-hmm_secretmem-v1-1-113c4f5e18a1@kernel.org
+    - b9981f5f063a "mm-hmm-refuse-secretmem-vmas-in-hmm_range_fault-fix"
       - Authored by a maintainer, reviewed by nobody
-    - series "mm: don't leak PFNs of CoW PFNMAP mappings to user space". (2)
-      - b0a577bafa0c "mm/memory: store the PFN of CoW PFNMAP mappings in the anon page offset (1/2)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261128-cow_pfnmap_pgoff-v1-2-ad3733299f24@kernel.org
-    - a97ad7310308 "mm/readahead: read folio order limits under the invalidate lock"
+    - series "mm/mglru: fix a few reclaim issues". (3)
+      - 21aa4a990413 "mm/mglru: count all generations as evictable (0/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261129143759.96221-1-baohua@kernel.org
+        - Link: https://patch.msgid.link/20261129143759.96221-2-baohua@kernel.org
+      - 38f49e1033af "mm/mglru: test PG_lru before taking a folio reference (1/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261129143759.96221-3-baohua@kernel.org
+      - 154c754ce21c "mm/mglru: report root reclaim to memory.pressure_level (2/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261129143759.96221-4-baohua@kernel.org
+    - 5f1c50ab5d7d "kfence: use a nofault store to zero the guard page"
       - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261127072340.73758-1-zhaogongyi@bytedance.com
-    - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2)
-      - 3de466ad2550 "mm/mglru: pass a seq range to lru_gen_add_folio() (0/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
-        - Link: https://patch.msgid.link/20261127031110.1034854-2-ridong.chen@linux.dev
-      - b7ee96f81dbc "mm/mglru: deactivate anon folios into the oldest generation (1/2)"
+      - Link: https://patch.msgid.link/20261129-kfence_guard_zero-v2-1-d99b004b1671@kernel.org
+    - series "mm/hugetlb: various fixes (2)". (20)
+      - 9f703e7d86bf "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (0/20)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
-  - changed commits
-    - f319299a772b "mm/vmscan: scope freeze writeback skip to the reclaim target"
-      - Authored by a maintainer, reviewed by no role player
-      - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-2-db27fd2f71a8@kernel.org
+      - 11f06fa9956c "mm/hugetlb: always mark new page cache folios migratable (1/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-3-db27fd2f71a8@kernel.org
+      - e77ce1debee6 "mm/memfd: mark new hugetlb folios migratable (2/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-4-db27fd2f71a8@kernel.org
+      - 1befd672dd0f "mm/hugetlb: free surplus folios of other nodes on free (3/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-5-db27fd2f71a8@kernel.org
+        - Link: : https://lore.kernel.org/411be3f3-4b35-4bd2-bacc-af5596aa98b3@kylinos.cn
+      - 1c7006505de1 "hugetlbfs: fix deadlock between hole punching and memory failure (4/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org
+      - 7ff36fc808b3 "mm/hugetlb: don't zap non-present entries when unmapping a folio (7/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-9-db27fd2f71a8@kernel.org
+      - 9c61aea9c47e "mm/hugetlb: only check PMD table sharing for PMD-sized folios (8/20)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-10-db27fd2f71a8@kernel.org
+      - 069f950dda41 "mm/migrate: check hugetlb PMD sharing in move_pages() (9/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-11-db27fd2f71a8@kernel.org
+      - 89aea246031c "mm/hugetlb: don't share page tables of a VMA during mprotect() (10/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-12-db27fd2f71a8@kernel.org
+      - 0c4196944bac "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (11/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-13-db27fd2f71a8@kernel.org
+      - 93a0232e024a "mm/hugetlb: count migration entries at fork and unmap (12/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org
+      - 4da9bb54ebca "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (13/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-15-db27fd2f71a8@kernel.org
+      - 49c2c1f37813 "mm/hugetlb_cgroup: track in-use folios per cgroup (14/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-16-db27fd2f71a8@kernel.org
+      - dfaac3b3f1d5 "mm/hugetlb: use the VMA lock to stabilize flags for PMD sharing (17/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-19-db27fd2f71a8@kernel.org
+      - 0c49cdf48187 "mm/hugetlb: resolve protnone faults without a uffd bit (18/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-20-db27fd2f71a8@kernel.org
+      - cb142c0bd509 "RFC: mm/hugetlb_cgroup: charge faults to mm->owner (19/20)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-21-db27fd2f71a8@kernel.org
+  - dropped commits
+    - 6d147514a35f "tmpfs: reset the memory policy on remount with mpol=default"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261127230015.30733-1-evanfengff@gmail.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 7 -> 7 commits (no change)
