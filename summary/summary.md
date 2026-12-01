@@ -1,38 +1,36 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-hotfixes-unstable: 18 total, 1 (1) series, 17 non-series commits
+- mm-hotfixes-unstable: 19 total, 1 (1) series, 18 non-series commits
   - author/reviewer role stat
     - no role, no role : 5 commits
     - no role, reviewer: 1 commits
-    - no role, maintainer: 6 commits
+    - no role, maintainer: 7 commits
     - maintainer, nobody: 5 commits
     - maintainer, no role : 1 commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 455 total, 63 (323) series, 132 non-series commits
+- mm-unstable: 473 total, 66 (330) series, 143 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 39 commits
-    - no role, no role : 142 commits
-    - no role, reviewer: 22 commits
-    - no role, maintainer: 116 commits
+    - no role, nobody: 42 commits
+    - no role, no role : 145 commits
+    - no role, reviewer: 23 commits
+    - no role, maintainer: 123 commits
     - reviewer, nobody: 1 commits
     - reviewer, maintainer: 3 commits
     - maintainer, nobody: 53 commits
-    - maintainer, no role : 57 commits
+    - maintainer, no role : 61 commits
     - maintainer, reviewer: 5 commits
     - maintainer, maintainer: 17 commits
-- mm-new: 41 total, 5 (30) series, 11 non-series commits
+- mm-new: 29 total, 5 (29) series, 0 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 16 commits
+    - no role, nobody: 13 commits
     - no role, no role : 13 commits
-    - no role, reviewer: 1 commits
-    - no role, maintainer: 7 commits
+    - no role, maintainer: 1 commits
     - maintainer, nobody: 2 commits
-    - maintainer, no role : 2 commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-unstable: 202 total, 20 (112) series, 90 non-series commits
+- mm-nonmm-unstable: 205 total, 21 (114) series, 91 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 58 commits
-    - no role, no role : 49 commits
+    - no role, nobody: 59 commits
+    - no role, no role : 50 commits
     - no role, reviewer: 11 commits
-    - no role, maintainer: 18 commits
+    - no role, maintainer: 19 commits
     - maintainer, nobody: 66 commits

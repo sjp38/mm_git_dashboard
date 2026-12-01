@@ -5,33 +5,51 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 32 -> 32 commits (no change)
-  - series: 3 (26) -> 3 (26) (no change)
+- mm-unstable: 32 -> 38 commits
+  - series: 3 (26) -> 5 (30)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 5 -> 5 commits (no change)
-    - no role, reviewer: 10 -> 10 commits (no change)
-    - no role, maintainer: 7 -> 7 commits (no change)
+    - no role, reviewer: 10 -> 11 commits
+    - no role, maintainer: 7 -> 11 commits
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 6 -> 6 commits (no change)
+    - maintainer, no role : 6 -> 7 commits
     - maintainer, reviewer: 1 -> 1 commits (no change)
-- mm-new: 3 -> 6 commits
-  - series: 1 (1) -> 2 (4)
-    - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 4 commits
-    - maintainer, no role : 1 -> 1 commits (no change)
-  - new commits
+  - changed commits
+    - 7dae269d0463 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
+      - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
+    - 996f6a390578 "mm/vmscan: scope freeze writeback skip to the reclaim target"
+      - Authored by a maintainer, reviewed by no role player
+      - branch: mm-new -> mm-unstable
+      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
+    - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2)
+      - 6fd1f9b954c0 "mm/mglru: pass a seq range to lru_gen_add_folio() (0/2)"
+        - Authored by no role player, reviewed by a reviewer
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
+        - Link: https://patch.msgid.link/20261127031110.1034854-2-ridong.chen@linux.dev
     - series "mm/mglru: fix a few reclaim issues". (3)
-      - 21aa4a990413 "mm/mglru: count all generations as evictable (0/3)"
+      - 6dd7d0fe92e8 "mm/mglru: count all generations as evictable (0/3)"
         - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
         - Link: https://lore.kernel.org/20261129143759.96221-1-baohua@kernel.org
         - Link: https://patch.msgid.link/20261129143759.96221-2-baohua@kernel.org
-      - 38f49e1033af "mm/mglru: test PG_lru before taking a folio reference (1/3)"
+      - f96b405d512e "mm/mglru: test PG_lru before taking a folio reference (1/3)"
         - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261129143759.96221-3-baohua@kernel.org
-      - 154c754ce21c "mm/mglru: report root reclaim to memory.pressure_level (2/3)"
+      - 70f968ae1c63 "mm/mglru: report root reclaim to memory.pressure_level (2/3)"
         - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261129143759.96221-4-baohua@kernel.org
+- mm-new: 6 -> 0 commits
+  - series: 2 (4) -> 0 (0)
+    - no role, reviewer: 1 -> 0 commits
+    - no role, maintainer: 4 -> 0 commits
+    - maintainer, no role : 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

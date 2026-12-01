@@ -5,17 +5,26 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 98 -> 98 commits (no change)
+- mm-unstable: 98 -> 100 commits
   - series: 9 (61) -> 9 (61) (no change)
-    - no role, nobody: 9 -> 9 commits (no change)
+    - no role, nobody: 9 -> 11 commits
     - no role, no role : 33 -> 33 commits (no change)
     - no role, maintainer: 26 -> 26 commits (no change)
     - maintainer, nobody: 19 -> 19 commits (no change)
     - maintainer, no role : 9 -> 9 commits (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
-- mm-new: 2 -> 2 commits (no change)
+  - changed commits
+    - aade31d15b73 "tools/mm: page-types: flush pending idle bitmap bits after walking"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261125091408.1584017-1-wangxuewen_ky@163.com
+    - 1e5c0b4d9aa3 "mm/page_owner: document shell usage of page_owner filters"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261126-page_owner_filter_shell-v1-1-cbbcff2fcb08@igalia.com
+- mm-new: 2 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 2 -> 2 commits (no change)
+    - no role, nobody: 2 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)

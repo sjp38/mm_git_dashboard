@@ -6,23 +6,41 @@
     - no role, maintainer: 2 -> 2 commits (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 23 -> 23 commits (no change)
-  - series: 2 (14) -> 2 (14) (no change)
-    - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 13 -> 13 commits (no change)
+- mm-unstable: 23 -> 26 commits
+  - series: 2 (14) -> 2 (16)
+    - no role, nobody: 1 -> 2 commits
+    - no role, no role : 13 -> 14 commits
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 6 -> 6 commits (no change)
+    - no role, maintainer: 6 -> 7 commits
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-- mm-new: 3 -> 4 commits
-  - series: 0 (2) -> 0 (3)
-    - no role, nobody: 1 -> 2 commits
-    - no role, no role : 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
-  - new commits
-    - series "mm/hugetlb: various fixes (2)". (20)
-      - 93a0232e024a "mm/hugetlb: count migration entries at fork and unmap (12/20)"
+  - changed commits
+    - 7dae269d0463 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
+      - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
+    - series "mm: don't leak PFNs of CoW PFNMAP mappings to user space". (2)
+      - b66a6e0989d2 "mm/memory: store the PFN of CoW PFNMAP mappings in the anon page offset (1/2)"
         - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261128-cow_pfnmap_pgoff-v1-2-ad3733299f24@kernel.org
+    - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2)
+      - 48d19abd83d3 "mm/mglru: deactivate anon folios into the oldest generation (1/2)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
+- mm-new: 4 -> 1 commits
+  - series: 0 (3) -> 0 (1)
+    - no role, nobody: 2 -> 1 commits
+    - no role, no role : 1 -> 0 commits
+    - no role, maintainer: 1 -> 0 commits
+  - changed commits
+    - series "mm/hugetlb: various fixes (2)". (20)
+      - 46240dfdc579 "mm/hugetlb: count migration entries at fork and unmap (12/20)"
+        - Authored by no role player, reviewed by nobody
+        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
+        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
