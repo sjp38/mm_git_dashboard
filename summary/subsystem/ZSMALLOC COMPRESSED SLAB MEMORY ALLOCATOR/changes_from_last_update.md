@@ -10,8 +10,14 @@
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, no role : 4 -> 4 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-- mm-new: 0 -> 0 commits (no change)
+- mm-new: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
+    - no role, maintainer: 0 -> 1 commits
+  - new commits
+    - 1a7610248a38 "mm/zsmalloc: remove shrinker"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/18ed2967f99a2eff.3137322e32332e3235332e313736.2c2157.0000sendgmr@google.com
+      - Link: https://lore.kernel.org/cover.1786003779.git.xueyuan.chen@vivo.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 2 -> 2 commits (no change)

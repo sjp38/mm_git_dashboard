@@ -11,13 +11,13 @@
     - no role, no role : 6 -> 6 commits (no change)
     - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 4 -> 4 commits (no change)
-- mm-new: 0 -> 1 commits
+- mm-new: 1 -> 2 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 0 -> 1 commits
+    - no role, reviewer: 1 -> 2 commits
   - new commits
-    - fe9b7b0807da "mm/page_owner: also check PageTail before reading memcg_data"
+    - 2a5248ecbf79 "mm/compaction: do not skip the free scanner's periodic lock drop"
       - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
+      - Link: https://patch.msgid.link/20261116125746.2897395-1-kas@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

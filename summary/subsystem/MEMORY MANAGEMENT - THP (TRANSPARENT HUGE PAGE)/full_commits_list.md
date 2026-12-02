@@ -10,68 +10,79 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - 9792e0a56418 "selftests/mm: skip collapse_compound_extreme() on THP allocation failure"
+    - 7064e2d458b4 "selftests/mm: skip collapse_compound_extreme() on THP allocation failure"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261028100119.11340-1-zenghui.yu@linux.dev
       - Link: https://lore.kernel.org/all/atiQmWnz8zx2AKI7@thinkstation
     - series "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro", v7. (3 commits)
-      - a1f1a3791edf "kselftest: mm: rename read_pmd_pagesize() to pmd_psize()" (0/3)
+      - c4dbcc6cf302 "kselftest: mm: rename read_pmd_pagesize() to pmd_psize()" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261013-fix_hpage_macro-v7-0-3d77129e0557@arm.com
         - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-1-3d77129e0557@arm.com
-      - 1f1e8fb80c45 "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro" (2/3)
+      - 2dde6a562f78 "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro" (2/3)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-2-3d77129e0557@arm.com
     - series "tools/mm/thpmaps: fix THP statistics and mapping names". (3 commits)
-      - 4e4ae9bc4954 "tools/mm/thpmaps: fix partial THP anon/file accounting" (0/3)
+      - c042d2187d79 "tools/mm/thpmaps: fix partial THP anon/file accounting" (0/3)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261027074904.3328878-1-tongweilin@linux.alibaba.com
         - Link: https://patch.msgid.link/20261027074904.3328878-2-tongweilin@linux.alibaba.com
-      - c00056b698e8 "tools/mm/thpmaps: fix missing order-1 file THP statistics" (1/3)
+      - 74026313e63c "tools/mm/thpmaps: fix missing order-1 file THP statistics" (1/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-3-tongweilin@linux.alibaba.com
-      - 835c4605006d "tools/mm/thpmaps: fix missing mapping names" (2/3)
+      - 0315c6411528 "tools/mm/thpmaps: fix missing mapping names" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
-    - 00bf7dc4e814 "selftests/mm: handle child status safely in khugepaged"
+    - bb9cee65a297 "selftests/mm: handle child status safely in khugepaged"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261102185130.30504-1-ampr.mhd@gmail.com
-    - c31542f9f22e "mm/userfaultfd: prevent poison marker loss"
+    - d51747a0d050 "mm/userfaultfd: prevent poison marker loss"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261116-b4-uffd_marker_loss-v2-1-0fe9c5d1b43a@kernel.org
-    - f55d43a4c4ff "mm/huge_memory: pass false to __tlb_remove_page_size()"
+    - ed4cb59d9fe8 "mm/huge_memory: pass false to __tlb_remove_page_size()"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-      - 6bdabb082d94 "mm/huge_memory: build the moved huge zero PMD from the destination VMA" (4/7)
+      - b2e366be1651 "mm/huge_memory: build the moved huge zero PMD from the destination VMA" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-6-b617009d1a4a@columbia.edu
-      - 6f625dcfa35b "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
+      - d0ff02b74a72 "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
-      - ca6efa9e5b08 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - ffc65943a192 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
-- mm-new: 2 total, 1 (2) series, 0 non-series commits
+- mm-new: 5 total, 1 (5) series, 0 non-series commits
   - author/reviewer role stat
-    - no role, maintainer: 1 commits
-    - maintainer, nobody: 1 commits
+    - no role, no role : 1 commits
+    - no role, maintainer: 2 commits
+    - maintainer, nobody: 2 commits
   - full commits list
     - series "mm: fix memcg_data reads during a THP split". (2 commits)
-      - c5865f6a6af0 "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
+      - 2647719a5125 "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
         - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
         - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-      - 2a6cdba065fb "mm/huge_memory: explain memcg_data ordering during a folio split" (1/2)
+      - 99dc48d89cff "mm/huge_memory: explain memcg_data ordering during a folio split" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
+      - e21fb0a356c2 "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-13-5965a96d86d0@tencent.com
+      - 31720ce2e3fc "mm: factor out folio_mark_accessed_vma()" (14/19)
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-15-5965a96d86d0@tencent.com
+        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
+      - 6422814813e0 "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-16-5965a96d86d0@tencent.com
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
     - no role, reviewer: 1 commits
   - full commits list
-    - 3d3060043cab "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
+    - 9649dd190f67 "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
       - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/

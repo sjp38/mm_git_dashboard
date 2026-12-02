@@ -14,147 +14,177 @@
     - maintainer, reviewer: 1 commits
   - full commits list
     - series "mm: multi-gen LRU: replace get_lruvec() with mem_cgroup_lruvec()", v2. (2 commits)
-      - 065d682c17c4 "mm: multi-gen LRU: use mem_cgroup_lruvec() in get_lruvec()" (0/2)
+      - 8bd04a24cf6c "mm: multi-gen LRU: use mem_cgroup_lruvec() in get_lruvec()" (0/2)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261026202313.63122-1-sidchintamaneni@gmail.com
         - Link: https://patch.msgid.link/20261026202313.63122-2-sidchintamaneni@gmail.com
         - Link: https://lore.kernel.org/linux-mm/20261017050928.128582-2-sidchintamaneni@gmail.com/ [1]
-      - 7a1fa40df330 "mm: multi-gen LRU: remove get_lruvec()" (1/2)
+      - f3fa4ab3ac9f "mm: multi-gen LRU: remove get_lruvec()" (1/2)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261026202313.63122-3-sidchintamaneni@gmail.com
     - series "mm/vmscan: remove obsolete offlined memcg reclaim handling". (2 commits)
-      - b2ed880f8bc6 "mm/vmscan: remove redundant !mem_cgroup_online() checks" (0/2)
+      - 9b689d998d2d "mm/vmscan: remove redundant !mem_cgroup_online() checks" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261028010611.3929937-1-tjmercier@google.com
         - Link: https://patch.msgid.link/20261028010611.3929937-2-tjmercier@google.com
-      - 6630a7e7305b "mm/mglru: stop rotating offlined memcgs to the old generation" (1/2)
+      - 8b18539ea64d "mm/mglru: stop rotating offlined memcgs to the old generation" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261028010611.3929937-3-tjmercier@google.com
-    - 1937272c7f22 "mm: split out memory-failure declarations from internal.h"
+    - 8e56a1106488 "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-    - 3660d2052f0d "mm/mglru: use a smaller batch in fill/drain_evictable()"
+    - 7808cc50c908 "mm/mglru: use a smaller batch in fill/drain_evictable()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261116061158.333826-1-hui.zhu@linux.dev
-    - 0b1a2906d255 "mm: mglru: use pte_table_clamped_end() helper to calculate the end"
+    - 6037d07c9cf9 "mm: mglru: use pte_table_clamped_end() helper to calculate the end"
       - Authored by a reviewer, reviewed by nobody
       - Link: https://patch.msgid.link/b2386c5da61f9a15e60daa421b033bc1e0bcdd41.1794481498.git.baolin.wang@linux.alibaba.com
-    - f1ddffb1127b "mm: workingset: compare shadow nodes node-wide without kmem accounting"
+    - 5d183fbd5610 "mm: workingset: compare shadow nodes node-wide without kmem accounting"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261106235904.1092712-1-tjmercier@google.com
-      - de4afe5215da "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
+      - 7909ee01c5dd "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-3-ridong.chen@linux.dev
-      - 9c1360e0c51d "mm/vmscan: move struct scan_control to a dedicated header" (2/7)
+      - 9a0a78ce38e2 "mm/vmscan: move struct scan_control to a dedicated header" (2/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-4-ridong.chen@linux.dev
-      - b81a687febfc "mm/vmscan: pass scan_control to the vmscan tracepoints" (3/7)
+      - 9663868d16c4 "mm/vmscan: pass scan_control to the vmscan tracepoints" (3/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-5-ridong.chen@linux.dev
-      - 5c64fc2b0367 "mm/mglru: add tracepoint for scan_folios()" (4/7)
+      - 356e4f209714 "mm/mglru: add tracepoint for scan_folios()" (4/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-6-ridong.chen@linux.dev
-      - 93dd0ebf8d4f "mm/mglru: add lruvec_gen_size() helper" (5/7)
+      - 12c21b01ee27 "mm/mglru: add lruvec_gen_size() helper" (5/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-7-ridong.chen@linux.dev
-      - 84e5e5696e28 "mm/mglru: add tracepoint for aging" (6/7)
+      - 5c11884d8b67 "mm/mglru: add tracepoint for aging" (6/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-8-ridong.chen@linux.dev
     - series "mm: mglru: fix swappiness behavior", v9. (16 commits)
-      - d4b5605c1105 "mm/mglru: report evictable sizes per type" (0/16)
+      - a0d8a332d1fe "mm/mglru: report evictable sizes per type" (0/16)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261114200803.23129-1-baohua@kernel.org
         - Link: https://patch.msgid.link/20261114200803.23129-2-baohua@kernel.org
         - Link: https://github.com/ryncsn/emm-test-project/tree/master/file-anon-mix-pressure [1]
         - Link: https://lore.kernel.org/all/20260318-mglru-reclaim-v1-0-2c46f9eb0508@tencent.com/ [2]
         - Link: https://lore.kernel.org/linux-mm/20260428-mglru-reclaim-v7-0-02fabb92dc43@tencent.com/ [3]
-      - 8fdece9936c8 "mm/mglru: extract lruvec_populated_min_seq() helper" (1/16)
+      - 663f1c35b451 "mm/mglru: extract lruvec_populated_min_seq() helper" (1/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-3-baohua@kernel.org
-      - 1124aa541ad2 "mm/mglru: reclaim from the oldest populated gen" (2/16)
+      - 3f54ec5872ce "mm/mglru: reclaim from the oldest populated gen" (2/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-4-baohua@kernel.org
         - Link: https://lore.kernel.org/linux-mm/20260726122123.7614-4-baohua@kernel.org/ [1]
-      - ee786b80cb8b "mm/mglru: lift the forced protection of reclaimer" (3/16)
+      - 3fc6b8d59ba5 "mm/mglru: lift the forced protection of reclaimer" (3/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-5-baohua@kernel.org
         - Link: https://github.com/ryncsn/emm-test-project/tree/master/file-anon-mix-pressure [1]
         - Link: https://lore.kernel.org/linux-mm/20260428-mglru-reclaim-v7-0-02fabb92dc43@tencent.com/ [2]
         - Link: https://lore.kernel.org/linux-mm/20260502-mglru-fg-v1-0-913619b014d9@tencent.com/ [3]
-      - 3ec47eef6823 "mm/mglru: skip zones above reclaim_idx instead of rotating them" (4/16)
+      - b2e2a2eada6a "mm/mglru: skip zones above reclaim_idx instead of rotating them" (4/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-6-baohua@kernel.org
-      - 3d404e3b1006 "mm/mglru: return for unavailable anon reclaim earlier" (5/16)
+      - a3a0e1344f83 "mm/mglru: return for unavailable anon reclaim earlier" (5/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-7-baohua@kernel.org
-      - f486424fbd86 "mm/mglru: balance anon and file scan budget by refault rate" (6/16)
+      - c572e84e4fad "mm/mglru: balance anon and file scan budget by refault rate" (6/16)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261114200803.23129-8-baohua@kernel.org
-      - ee1e9f5424a5 "mm/mglru: lift youngest gen protection for higher priority" (7/16)
+      - 00c38da75a9f "mm/mglru: lift youngest gen protection for higher priority" (7/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-9-baohua@kernel.org
-      - 560e18c33245 "mm/mglru: avoid placing rejected folios below populated gen" (8/16)
+      - 8db98e3ce70c "mm/mglru: avoid placing rejected folios below populated gen" (8/16)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261114200803.23129-10-baohua@kernel.org
-      - 64083f51a758 "mm/mglru: run aging when pages are rare outside the youngest gen" (9/16)
+      - c366570a051a "mm/mglru: run aging when pages are rare outside the youngest gen" (9/16)
         - Authored by no role player, reviewed by a maintainer
         - Link: : https://patch.msgid.link/20261116042556.42111-1-baohua@kernel.org
         - Link: https://patch.msgid.link/20261114200803.23129-11-baohua@kernel.org
-      - 3621aa63684f "mm/mglru: run aging when one type is drained" (10/16)
+      - 5a70cb052f88 "mm/mglru: run aging when one type is drained" (10/16)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-12-baohua@kernel.org
-      - 47013b225596 "fix-mm-mglru-Run-aging-when-one-type-is-drained.patch" (11/16)
+      - c3844f4b3bea "fix-mm-mglru-Run-aging-when-one-type-is-drained.patch" (11/16)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261114214438.70148-1-baohua@kernel.org
-      - ff149af83238 "mm/mglru: restrict eviction accounting to eligible zones" (12/16)
+      - cc34f95a1518 "mm/mglru: restrict eviction accounting to eligible zones" (12/16)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-13-baohua@kernel.org
-      - 8bc172639bd0 "mm/mglru: reduce LRU lock contention by shrinking folio batches in inc_min_seq" (13/16)
+      - 3312da015c66 "mm/mglru: reduce LRU lock contention by shrinking folio batches in inc_min_seq" (13/16)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261114200803.23129-14-baohua@kernel.org
-      - 38e8721efc78 "mm/mglru: avoid prolonged anon reclaim with swappiness=200" (14/16)
+      - 88cd055e0189 "mm/mglru: avoid prolonged anon reclaim with swappiness=200" (14/16)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-15-baohua@kernel.org
-      - 30e693e49ed8 "mm/mglru: make swappiness=1 file reclaim more aggressive" (15/16)
+      - 62b84a9c5c5e "mm/mglru: make swappiness=1 file reclaim more aggressive" (15/16)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-16-baohua@kernel.org
-    - 70c5a57be479 "mm/mglru: avoid scan anon while swapcache is low for GFP_NOIO allocation"
+    - 6db002295b11 "mm/mglru: avoid scan anon while swapcache is low for GFP_NOIO allocation"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261114200803.23129-17-baohua@kernel.org
       - Link: https://lore.kernel.org/linux-mm/179248830836.1744016.8424217811286616919.noio-mglru-rfc-v2@bytedance.com/ [1]
-    - ff0e2b4db487 "mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()"
+    - 1b1c8020c920 "mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261125113518.1207280-1-hui.zhu@linux.dev
-    - 1230b79062da "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
+    - d7735b592943 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
       - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-    - 34332cb46e75 "mm/vmscan: scope freeze writeback skip to the reclaim target"
+    - 9c2b09775168 "mm/vmscan: scope freeze writeback skip to the reclaim target"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
     - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2 commits)
-      - 3c6583265a07 "mm/mglru: pass a seq range to lru_gen_add_folio()" (0/2)
+      - fa4a17b74e38 "mm/mglru: pass a seq range to lru_gen_add_folio()" (0/2)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261127031110.1034854-2-ridong.chen@linux.dev
     - series "mm/mglru: fix a few reclaim issues". (3 commits)
-      - 101a0372c072 "mm/mglru: count all generations as evictable" (0/3)
+      - c41699d39692 "mm/mglru: count all generations as evictable" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261129143759.96221-1-baohua@kernel.org
         - Link: https://patch.msgid.link/20261129143759.96221-2-baohua@kernel.org
-      - bb4c69475eef "mm/mglru: test PG_lru before taking a folio reference" (1/3)
+      - 85484cda555c "mm/mglru: test PG_lru before taking a folio reference" (1/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261129143759.96221-3-baohua@kernel.org
-      - 88fed8dc8819 "mm/mglru: report root reclaim to memory.pressure_level" (2/3)
+      - d150219a94d1 "mm/mglru: report root reclaim to memory.pressure_level" (2/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261129143759.96221-4-baohua@kernel.org
-- mm-new: 1 total, 0 (0) series, 1 non-series commits
+- mm-new: 10 total, 0 (9) series, 1 non-series commits
   - author/reviewer role stat
-    - no role, reviewer: 1 commits
+    - no role, reviewer: 5 commits
+    - no role, maintainer: 1 commits
+    - maintainer, no role : 3 commits
+    - maintainer, reviewer: 1 commits
   - full commits list
-    - 4b11f11e4def "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
+    - c71d8a1bad79 "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261130064652.184634-1-zelin.deng@linux.alibaba.com
+      - a415cc52c16e "mm/mglru: make generation page counters atomic" (3/19)
+        - Authored by a maintainer, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-4-5965a96d86d0@tencent.com
+      - 091d6896b19c "mm/mglru: skip the flags cmpxchg when nothing changes" (5/19)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-6-5965a96d86d0@tencent.com
+      - dac83949cfa9 "mm/mglru: frequency guided workingset promotion (MGLRU-FG)" (6/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-7-5965a96d86d0@tencent.com
+      - 97dd4d68e0ca "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com
+      - b763dbdf7777 "mm/mglru: make folio_inc_lru_refs lruvec lockless" (18/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-19-5965a96d86d0@tencent.com
+      - f9ce94ecc48a "mm/vmscan: move code to lru_gen_{add,del}_memcg()" (1/5)
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261123135200.4086519-3-max.kellermann@ionos.com
+      - 6a14dfa23a91 "mm/mglru: cache the last memcg node, make tail insertion constant time" (2/5)
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
+      - 2507dd730e66 "mm/mglru: avoid redundant rotations of young memcgs" (3/5)
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261123135200.4086519-5-max.kellermann@ionos.com
+      - 73675cc5f66b "mm/mglru: reschedule between memcg reclaim attempts" (4/5)
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261123135200.4086519-6-max.kellermann@ionos.com
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

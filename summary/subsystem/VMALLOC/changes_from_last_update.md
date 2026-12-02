@@ -1,23 +1,20 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 0 -> 0 commits (no change)
+- mm-hotfixes-stable: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
-- mm-hotfixes-unstable: 2 -> 2 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 0 -> 1 commits
-    - no role, no role : 2 -> 1 commits
+    - no role, no role : 0 -> 1 commits
   - changed commits
-    - 264b6e18f328 "mm/vmalloc: bail out if in softirq context"
-      - Authored by no role player, reviewed by nobody
-      - added "Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com"
-      - added "Cc: Baoquan He <baoquan.he@linux.dev>"
-      - dropped "Link: https://patch.msgid.link/20261026102503.30860-1-urezki@gmail.com"
-      - dropped "Cc: <stable@vger.kernel.org>"
-      - dropped "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
-      - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
+    - dbbff8e499fc "mm/vmalloc: use dedicated unbound workqueues for vmap drain"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
+      - Link: https://patch.msgid.link/20260905152717.11711-1-urezki@gmail.com
+- mm-hotfixes-unstable: 2 -> 1 commits
+  - series: 0 (0) -> 0 (0) (no change)
+    - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 1 -> 0 commits
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-unstable: 11 -> 11 commits (no change)
-  - series: 1 (8) -> 1 (8) (no change)
+  - series: 1 (8) -> 1 (9)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 10 -> 10 commits (no change)
 - mm-new: 0 -> 0 commits (no change)

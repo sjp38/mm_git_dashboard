@@ -5,20 +5,12 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 2 -> 3 commits
-  - series: 0 (0) -> 0 (1)
-    - no role, nobody: 1 -> 2 commits
+- mm-unstable: 3 -> 3 commits (no change)
+  - series: 0 (1) -> 0 (1) (no change)
+    - no role, nobody: 2 -> 2 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-  - changed commits
-    - series "mm/hugetlb: various fixes (2)". (19)
-      - 465fb1ce0349 "hugetlbfs: fix deadlock between hole punching and memory failure (4/19)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org
-- mm-new: 1 -> 0 commits
-  - series: 0 (1) -> 0 (0)
-    - no role, nobody: 1 -> 0 commits
+- mm-new: 0 -> 0 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

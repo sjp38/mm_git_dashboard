@@ -1,9 +1,15 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 0 -> 0 commits (no change)
+- mm-hotfixes-stable: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
-- mm-hotfixes-unstable: 1 -> 1 commits (no change)
+    - maintainer, no role : 0 -> 1 commits
+  - changed commits
+    - bd33a71136e1 "memcg: free the private ID of a memcg that never comes online"
+      - Authored by a maintainer, reviewed by no role player
+      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
+      - Link: https://patch.msgid.link/20261124000439.967403-1-shakeel.butt@linux.dev
+- mm-hotfixes-unstable: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, no role : 1 -> 1 commits (no change)
+    - maintainer, no role : 1 -> 0 commits
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-unstable: 20 -> 20 commits (no change)
@@ -14,21 +20,18 @@
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
-- mm-new: 0 -> 2 commits
-  - series: 0 (0) -> 1 (1)
-    - no role, maintainer: 0 -> 2 commits
+- mm-new: 2 -> 4 commits
+  - series: 1 (1) -> 1 (3)
+    - no role, no role : 0 -> 2 commits
+    - no role, maintainer: 2 -> 2 commits (no change)
   - new commits
-    - series "mm: fix memcg_data reads during a THP split". (2)
-      - c5865f6a6af0 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
-        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
-        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-    - f2c86d2b7f00 "mm/bpf: always flush memcg stats when explicitly requested"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
-      - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v7. (19)
+      - 041a84198519 "mm/memcontrol: avoid potential counter leak when reparenting local stats (2/19)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-3-5965a96d86d0@tencent.com
+      - 52f89d414e7d "mm/memcg: add folio-based lruvec live helper (4/19)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-5-5965a96d86d0@tencent.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

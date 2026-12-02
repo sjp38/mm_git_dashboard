@@ -15,20 +15,71 @@
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 7 -> 7 commits (no change)
     - maintainer, reviewer: 1 -> 1 commits (no change)
-  - changed commits
-    - series "mm/mglru: fix a few reclaim issues". (3)
-      - bb4c69475eef "mm/mglru: test PG_lru before taking a folio reference (1/3)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
-        - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
-        - Link: https://patch.msgid.link/20261129143759.96221-3-baohua@kernel.org
-- mm-new: 0 -> 1 commits
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 0 -> 1 commits
+- mm-new: 1 -> 18 commits
+  - series: 0 (0) -> 1 (17)
+    - no role, reviewer: 1 -> 6 commits
+    - no role, maintainer: 0 -> 1 commits
+    - maintainer, nobody: 0 -> 1 commits
+    - maintainer, no role : 0 -> 8 commits
+    - maintainer, reviewer: 0 -> 2 commits
   - new commits
-    - 4b11f11e4def "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261130064652.184634-1-zelin.deng@linux.alibaba.com
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v7. (19)
+      - 6ca88087b1f0 "mm/mglru: rename the generation offset in lru_gen_folio_seq() (0/19)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://lore.kernel.org/20261202-mglru-fg-v7-0-5965a96d86d0@tencent.com
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-1-5965a96d86d0@tencent.com
+      - 6bac8f8d5364 "mm/memcontrol: allow update of LRU statistic without holding LRU lock (1/19)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-2-5965a96d86d0@tencent.com
+        - Link: https://lore.kernel.org/20261029204157.117879-1-joannelkoong@gmail.com [1]
+        - Link: https://lore.kernel.org/linux-mm/387237c3-c2f8-4782-9ba6-481f459cf7f2@linux.dev/
+      - a415cc52c16e "mm/mglru: make generation page counters atomic (3/19)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-4-5965a96d86d0@tencent.com
+      - 091d6896b19c "mm/mglru: skip the flags cmpxchg when nothing changes (5/19)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-6-5965a96d86d0@tencent.com
+      - dac83949cfa9 "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-7-5965a96d86d0@tencent.com
+      - 6d75076742e3 "mm/mglru: make folio lru referenced times count a generic API (7/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-8-5965a96d86d0@tencent.com
+      - 1dcee19d4718 "mm/mglru: move add/del LRU size accounting out of lru_gen_update_size() (8/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-9-5965a96d86d0@tencent.com
+      - fb8e657f57c8 "mm/mglru, gup: mark folios referenced via a fast helper (9/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-10-5965a96d86d0@tencent.com
+      - f9a685c36716 "mm/mglru, smaps: convert to LRU refs based operations for MGLRU (10/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-11-5965a96d86d0@tencent.com
+      - 31720ce2e3fc "mm: factor out folio_mark_accessed_vma() (14/19)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-15-5965a96d86d0@tencent.com
+        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
+      - f646e0ad8787 "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-17-5965a96d86d0@tencent.com
+      - 97dd4d68e0ca "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com
+      - b763dbdf7777 "mm/mglru: make folio_inc_lru_refs lruvec lockless (18/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-19-5965a96d86d0@tencent.com
+    - series "mm: multi-gen LRU: reduce memcg rotation overhead", v4. (5)
+      - f9ce94ecc48a "mm/vmscan: move code to lru_gen_{add,del}_memcg() (1/5)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261123135200.4086519-3-max.kellermann@ionos.com
+      - 6a14dfa23a91 "mm/mglru: cache the last memcg node, make tail insertion constant time (2/5)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
+      - 2507dd730e66 "mm/mglru: avoid redundant rotations of young memcgs (3/5)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261123135200.4086519-5-max.kellermann@ionos.com
+      - 73675cc5f66b "mm/mglru: reschedule between memcg reclaim attempts (4/5)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261123135200.4086519-6-max.kellermann@ionos.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

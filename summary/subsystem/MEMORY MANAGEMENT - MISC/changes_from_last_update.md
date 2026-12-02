@@ -10,53 +10,18 @@
     - no role, nobody: 11 -> 11 commits (no change)
     - no role, no role : 33 -> 33 commits (no change)
     - no role, maintainer: 26 -> 26 commits (no change)
-    - maintainer, nobody: 19 -> 10 commits
+    - maintainer, nobody: 10 -> 10 commits (no change)
     - maintainer, no role : 9 -> 9 commits (no change)
-    - maintainer, maintainer: 2 -> 11 commits
-  - changed commits
-    - 34ab506bbb89 "selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-    - 288c39f1fcac "selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-    - 5fc8152c9238 "selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-    - 6d8cfb80784d "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-    - c0216321c8eb "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-    - 5fee25ffece6 "selftests/mm/memory-failure: close dirty page-cache files before unlinking them"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-    - 172d073d8c6e "selftests/mm/memory-failure: extend page-cache test files with pwrite()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-    - 0c0572453984 "selftests/mm/memory-failure: write the whole page-cache test file for OMFS"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-    - f23609410fe2 "selftests/mm/memory-failure: accept EIO from close after poisoning dirty data"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-- mm-new: 0 -> 1 commits
-  - series: 0 (0) -> 0 (1)
-    - no role, reviewer: 0 -> 1 commits
+    - maintainer, maintainer: 11 -> 11 commits (no change)
+- mm-new: 1 -> 2 commits
+  - series: 0 (1) -> 0 (2)
+    - no role, reviewer: 1 -> 1 commits (no change)
+    - maintainer, no role : 0 -> 1 commits
   - new commits
-    - series "mm: AI-generated fixes for coda, madvise, mprotect and PAGEMAP_SCAN". (4)
-      - 986c8e9998b8 "fs/proc/task_mmu: write-protect only with ptrace attach (3/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-4-e46b2b1eb435@kernel.org
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v7. (19)
+      - 97dd4d68e0ca "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)

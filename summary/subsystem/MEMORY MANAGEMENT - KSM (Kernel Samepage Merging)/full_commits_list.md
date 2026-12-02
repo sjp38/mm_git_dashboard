@@ -7,11 +7,11 @@
     - no role, reviewer: 1 commits
     - no role, maintainer: 1 commits
   - full commits list
-    - 1937272c7f22 "mm: split out memory-failure declarations from internal.h"
+    - 8e56a1106488 "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-      - ca6efa9e5b08 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - ffc65943a192 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

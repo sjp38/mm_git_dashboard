@@ -11,102 +11,102 @@
     - maintainer, maintainer: 3 commits
   - full commits list
     - series "zram: redesign zcomp and rework backends", v7. (15 commits)
-      - 8430ae5a3f99 "zram: prefix backends printk-s" (0/15)
+      - 36fd8916911a "zram: prefix backends printk-s" (0/15)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://lore.kernel.org/20261025021839.1542805-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261025021839.1542805-2-senozhatsky@chromium.org
-      - 354f6404c5e8 "zram: remove debugfs entry on init failure" (1/15)
+      - 4cfa1ff36133 "zram: remove debugfs entry on init failure" (1/15)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261025021839.1542805-3-senozhatsky@chromium.org
-      - 371938eb0cfa "zram: reset writeback state in zram_reset_device()" (2/15)
+      - bf76b4443649 "zram: reset writeback state in zram_reset_device()" (2/15)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261025021839.1542805-4-senozhatsky@chromium.org
-      - 264b6068e030 "zram: move mark_slot_accessed() under existing slot lock sections" (3/15)
+      - 599ee9c8c01a "zram: move mark_slot_accessed() under existing slot lock sections" (3/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-5-senozhatsky@chromium.org
-      - c45f108cdf36 "zram: remove stale WARN_ON() from zram_read_page()" (4/15)
+      - 54987f3882db "zram: remove stale WARN_ON() from zram_read_page()" (4/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-6-senozhatsky@chromium.org
-      - dc08610642e6 "zram: zstd: do not allocate empty C/D-dictionaries" (5/15)
+      - 02853b08cdad "zram: zstd: do not allocate empty C/D-dictionaries" (5/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-7-senozhatsky@chromium.org
-      - 5fd1ebe8e4d1 "zram: lz4hc: pre-initialize dictionary stream in setup_params" (6/15)
+      - 1dd14aa99b70 "zram: lz4hc: pre-initialize dictionary stream in setup_params" (6/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-8-senozhatsky@chromium.org
-      - 3cf5f0e186a8 "zram: lz4: use LZ4_decompress_safe_usingDict()" (7/15)
+      - 6d53f8bb359d "zram: lz4: use LZ4_decompress_safe_usingDict()" (7/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-9-senozhatsky@chromium.org
-      - a00c94113e7d "zram: lz4hc: use LZ4_decompress_safe_usingDict()" (8/15)
+      - 95ceb06d430f "zram: lz4hc: use LZ4_decompress_safe_usingDict()" (8/15)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261025021839.1542805-10-senozhatsky@chromium.org
-      - 2021b54aee3b "zram: zstd: do not use kvzalloc() for zstd allocations" (9/15)
+      - 707aa6bf7dd3 "zram: zstd: do not use kvzalloc() for zstd allocations" (9/15)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261025021839.1542805-11-senozhatsky@chromium.org
-      - 9918566b4090 "zram: split zcomp into separate R/W streams" (10/15)
+      - 2be27ce9b0f3 "zram: split zcomp into separate R/W streams" (10/15)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261025021839.1542805-12-senozhatsky@chromium.org
-      - ce1e151586ad "zram: introduce shared decompression streams" (11/15)
+      - 68a15c05d6fd "zram: introduce shared decompression streams" (11/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-13-senozhatsky@chromium.org
-      - 22d41d4c77c0 "zram: allocate bounce buffer for spanning objects" (12/15)
+      - f4f13fc4ba66 "zram: allocate bounce buffer for spanning objects" (12/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-14-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/linux-kernel/20261014153603.1365617-1-zhangbo56@xiaomi.com [1]
         - Link: https://lore.kernel.org/linux-kernel/20261016134847.1620103-1-zhangbo0325@gmail.com [2]
-      - acb09fcfc859 "zram: borrow idle decompression streams in exclusive mode" (13/15)
+      - 3fd54abef53c "zram: borrow idle decompression streams in exclusive mode" (13/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-15-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/linux-kernel/20261015112440.1491168-1-zhangbo56@xiaomi.com [1]
         - Link: https://lore.kernel.org/linux-kernel/20261016134847.1620103-1-zhangbo0325@gmail.com [2]
-      - 3fcfdafc09a8 "zram: use a singleton compression context for recompression" (14/15)
+      - 3e471e825551 "zram: use a singleton compression context for recompression" (14/15)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261025021839.1542805-16-senozhatsky@chromium.org
     - series "zsmalloc: redesign object alloc API", v3. (11 commits)
-      - d63672a72910 "zram: drop stale comment in write_incompressible_page()" (0/11)
+      - 95d9bb0c02e4 "zram: drop stale comment in write_incompressible_page()" (0/11)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261111064707.2568433-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261111064707.2568433-2-senozhatsky@chromium.org
-      - f3fc06b73123 "zram: drop get_slot_handle() and set_slot_handle()" (1/11)
+      - fbc878d2625a "zram: drop get_slot_handle() and set_slot_handle()" (1/11)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261111064707.2568433-3-senozhatsky@chromium.org
-      - 4e9ef6a5339c "zsmalloc: switch handle type to struct zs_handle" (3/11)
+      - c8fd597ca8b2 "zsmalloc: switch handle type to struct zs_handle" (3/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-5-senozhatsky@chromium.org
-      - 557449dd8694 "zram: check mem_limit before allocating zsmalloc object" (4/11)
+      - dbfca47c0939 "zram: check mem_limit before allocating zsmalloc object" (4/11)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261111064707.2568433-6-senozhatsky@chromium.org
-      - de5739bbcd92 "zram: allocate zsmalloc object under slot lock" (5/11)
+      - 17ef99f90f9d "zram: allocate zsmalloc object under slot lock" (5/11)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261111064707.2568433-7-senozhatsky@chromium.org
-      - f96beda1ae96 "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
+      - 51477e0f12de "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-10-senozhatsky@chromium.org
-      - 396cea20ba76 "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
+      - aa3b38eb7a26 "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-11-senozhatsky@chromium.org
-    - 68c9fbbe2829 "zram: fix quadratic writeback bitmap search"
+    - e9da6f2110d2 "zram: fix quadratic writeback bitmap search"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://patch.msgid.link/20da9e9a5ffefd1e6875e311d3740b9f3c1061f3.1793333729.git.senozhatsky@chromium.org
-    - 3ccfdf02c28e "zram: lz4/lz4hc: accept dictionaries of more than 64 KiB"
+    - 35cb0a851ac9 "zram: lz4/lz4hc: accept dictionaries of more than 64 KiB"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/f2ac22a731e507e90217a5e9cf29c987ec24e2b0.1793333729.git.senozhatsky@chromium.org
-    - 09ed3af18d8a "zram: avoid duplicate slots in batched writeback"
+    - 73bdbcaef58e "zram: avoid duplicate slots in batched writeback"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/F24EF6333964B482%2B20261110061830.272091-1-raoxu@uniontech.com
-      - 30b6379c3c53 "zram: keep the hot statistics per CPU" (1/2)
+      - 8dd1d7bad902 "zram: keep the hot statistics per CPU" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261123054746.2579253-3-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/20261017031542.3504947-1-hongfengchen@xiaomi.com [1]
-    - 5cafd1f69b09 "zram: do not modify cont sysfs store buffers"
+    - 48a4a932cd53 "zram: do not modify cont sysfs store buffers"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://patch.msgid.link/20261126014518.1318583-1-senozhatsky@chromium.org
       - Link: https://lore.kernel.org/all/awcpkJD6K1xtx_Pe@devuan/
     - series "zram: fix pCPU stream access vs CPU-hotplug races". (2 commits)
-      - 8850587258e9 "zram: avoid rollback UAF in zcomp_cpu_up_prepare()" (0/2)
+      - 93a7f15cc446 "zram: avoid rollback UAF in zcomp_cpu_up_prepare()" (0/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261130045410.68479-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261130045410.68479-2-senozhatsky@chromium.org
-      - 4bffe3da0065 "zram: publish streams under lock in zcomp_cpu_up_prepare()" (1/2)
+      - e685fdf67323 "zram: publish streams under lock in zcomp_cpu_up_prepare()" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261130045410.68479-3-senozhatsky@chromium.org
 - mm-new: 7 total, 1 (7) series, 0 non-series commits
@@ -114,26 +114,26 @@
     - maintainer, nobody: 7 commits
   - full commits list
     - series "zram: a set of trivial code cleanups and tweaks". (7 commits)
-      - 3e0a3208a2bc "zram: allocate comp only if it is supported" (0/7)
+      - 21d4475a57f5 "zram: allocate comp only if it is supported" (0/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261201090703.1040645-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261201090703.1040645-2-senozhatsky@chromium.org
-      - f3a3bb9e2446 "zram: validate level before allocation in zstd_setup_params()" (1/7)
+      - c235a6baf2e0 "zram: validate level before allocation in zstd_setup_params()" (1/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-3-senozhatsky@chromium.org
-      - eca53c521932 "zram: defer wb_ctl allocation in writeback_store()" (2/7)
+      - 7bc3ef9a7efb "zram: defer wb_ctl allocation in writeback_store()" (2/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-4-senozhatsky@chromium.org
-      - d2eda42d203f "zram: remove out label in recompress_store()" (3/7)
+      - db80c884d531 "zram: remove out label in recompress_store()" (3/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-5-senozhatsky@chromium.org
-      - 83ae585ac614 "zram: create debugfs dir after register_blkdev() in zram_init()" (4/7)
+      - b5aa52a2408e "zram: create debugfs dir after register_blkdev() in zram_init()" (4/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-6-senozhatsky@chromium.org
-      - 69265467dd2a "zram: respect 80-cols limit in zram_meta_alloc()" (5/7)
+      - 2f99df5e583f "zram: respect 80-cols limit in zram_meta_alloc()" (5/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-7-senozhatsky@chromium.org
-      - 670b3004900f "zram: rename mark_idle() to mark_slots_idle()" (6/7)
+      - a6fb8ad4fb00 "zram: rename mark_idle() to mark_slots_idle()" (6/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-8-senozhatsky@chromium.org
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
@@ -141,6 +141,6 @@
   - author/reviewer role stat
     - maintainer, nobody: 1 commits
   - full commits list
-    - b954d2e0bc33 "zram: use SPDX license identifier"
+    - 3fdbb5f901fe "zram: use SPDX license identifier"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://patch.msgid.link/80d88d3679dd0b67afe634562e1520aac6686a91.1795061575.git.senozhatsky@chromium.org
