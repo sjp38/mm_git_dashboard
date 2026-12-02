@@ -4,11 +4,11 @@
   - author/reviewer role stat
     - no role, maintainer: 2 commits
   - full commits list
-    - dce2be29b126 "mm/vma: drop mm asynchronously in vma_start_read()"
+    - fe857a7475a9 "mm/vma: drop mm asynchronously in vma_start_read()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261124-vma-read-lock-mmdrop-async-v1-1-257f99f551de@kernel.org
       - Link: https://lore.kernel.org/all/DN267JUKDRNS.2VMV07CQ58R4X@gmail.com/
-    - 876510f95e8c "mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()"
+    - 0a9dedb52d1b "mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261105-swapin-large-unmapped-v3-1-d5906e4cf18d@columbia.edu
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
@@ -21,99 +21,93 @@
     - maintainer, nobody: 1 commits
     - maintainer, no role : 1 commits
   - full commits list
-    - 34674e71193f "mm/vmstat: annotate data race in zone_page_state_snapshot()"
+    - a066b34df8fe "mm/vmstat: annotate data race in zone_page_state_snapshot()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261028100549.70689-1-hui.zhu@linux.dev
-      - 83cc1b0e8add "mm/hugetlb_vmemmap: remove vmemmap_wrprotect_hvo()" (2/4)
+      - c15f32bc28ac "mm/hugetlb_vmemmap: remove vmemmap_wrprotect_hvo()" (2/4)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261019090830.1917657-4-songmuchun@bytedance.com
     - series "mm: Remove pagetable_dtor_free()". (2 commits)
-      - 26eea1ca81d6 "mm: remove pagetable_dtor_free()" (0/2)
+      - 77d1d5b0858a "mm: remove pagetable_dtor_free()" (0/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261030083800.599152-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261030083800.599152-2-songmuchun@bytedance.com
         - Link: https://lore.kernel.org/r/20261023063428.3658761-1-songmuchun@bytedance.com [1]
-    - ca1f81e3b601 "mm: bypass swap readahead for zswap"
+    - 9ad1d7ffd0dc "mm: bypass swap readahead for zswap"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261102144835.304017-1-alex@ghiti.fr
     - series "mm/vmscan: remove obsolete offlined memcg reclaim handling". (2 commits)
-      - 1eb64376c202 "mm/vmscan: remove redundant !mem_cgroup_online() checks" (0/2)
+      - b2ed880f8bc6 "mm/vmscan: remove redundant !mem_cgroup_online() checks" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261028010611.3929937-1-tjmercier@google.com
         - Link: https://patch.msgid.link/20261028010611.3929937-2-tjmercier@google.com
-      - 5bfa700703ba "mm/mglru: stop rotating offlined memcgs to the old generation" (1/2)
+      - 6630a7e7305b "mm/mglru: stop rotating offlined memcgs to the old generation" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261028010611.3929937-3-tjmercier@google.com
-      - 3d6cffbfefab "mm, swap: fix large swap-in across swap file extents" (1/4)
+      - c9da9b1a6e01 "mm, swap: fix large swap-in across swap file extents" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261104-swap-fixes-v2-2-204be064be5b@tencent.com
-    - df10392ec435 "mm: split out memory-failure declarations from internal.h"
+    - 1937272c7f22 "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-      - dd99553ee846 "mm/sparse-vmemmap: drop vmemmap_can_optimize()" (3/5)
+      - f9808a4ce260 "mm/sparse-vmemmap: drop vmemmap_can_optimize()" (3/5)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261107043122.25650-5-songmuchun@bytedance.com
-      - 36c79205e714 "mm/sparse-vmemmap: drop @pgmap from vmemmap population APIs" (4/5)
+      - 07570c5f9850 "mm/sparse-vmemmap: drop @pgmap from vmemmap population APIs" (4/5)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261107043122.25650-6-songmuchun@bytedance.com
-      - 7246bd8590fc "mm/vmalloc: use vmap_pte_set_huge()/vmap_pte_clear_huge() for PTE-level block mappings" (2/10)
+      - 26318f6fb7f7 "mm/vmalloc: use vmap_pte_set_huge()/vmap_pte_clear_huge() for PTE-level block mappings" (2/10)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261107134953.748622-4-jiangwenxiaomi@gmail.com
-    - e3043e431157 "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
+    - dc595516c182 "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-zsmalloc_stat-v4-1-fa9197a2e580@gmail.com
-    - bdc29546ca2c "mm/userfaultfd: prevent poison marker loss"
+    - c31542f9f22e "mm/userfaultfd: prevent poison marker loss"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261116-b4-uffd_marker_loss-v2-1-0fe9c5d1b43a@kernel.org
-      - 221fcbfcb41a "mm: gup: allow long-term pins of CMA-allocated HugeTLB folios" (1/3)
+      - 223b9f84362d "mm: gup: allow long-term pins of CMA-allocated HugeTLB folios" (1/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/295af6601ce79f2c2b3dc4352a3279f0e6ac513e.1794907279.git.zhengqi.arch@bytedance.com
         - Link: : https://lore.kernel.org/20261119004339.98c7e39ba863695691c7b921@linux-foundation.org
-    - 44fc914407ba "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
+    - be9654e41ca2 "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-    - fc4ee72418a1 "mm: vmstat_kunit: add synthetic benchmark for mm stats"
+    - 01f7cbe4e70f "mm: vmstat_kunit: add synthetic benchmark for mm stats"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com
-    - 71bf829e048c "mm/vmstat_kunit: avoid sparse warning in vm event cleanup"
+    - 0a32a01c7bb9 "mm/vmstat_kunit: avoid sparse warning in vm event cleanup"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://lore.kernel.org/r/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com
-      - dd8f71817337 "mm/mm_init: factor out common struct page initialization" (1/11)
+      - 95783edd0252 "mm/mm_init: factor out common struct page initialization" (1/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-3-songmuchun@bytedance.com
-      - 2b61af4df355 "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
+      - 47e68c3b8378 "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-8-songmuchun@bytedance.com
-    - 1777d39e6d4d "mm/vmpressure: exclude costly-order reclaim from socket pressure accounting"
+    - 6421554f2bfd "mm/vmpressure: exclude costly-order reclaim from socket pressure accounting"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261127-socket_pressure-v1-1-1d3a60c1dbb7@gmail.com
-      - 7dbb65cbcbc1 "fs/proc/task_mmu: downgrade writable migration entries in PAGEMAP_SCAN write-protect" (2/7)
+      - a3641f729d19 "fs/proc/task_mmu: downgrade writable migration entries in PAGEMAP_SCAN write-protect" (2/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-3-b617009d1a4a@columbia.edu
-      - 9879353b0f4c "mm/mremap: apply the mmap() offset limits on expansion" (3/6)
+      - 179a2e19d54f "mm/mremap: apply the mmap() offset limits on expansion" (3/6)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-5-236e925d9b64@kernel.org
         - Link: : https://lore.kernel.org/179536260304.412063.8485838901368834162.b4-reply@b4
-      - 1525bf51b079 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
+      - c28197307fae "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
-    - 7dae269d0463 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
+    - 1230b79062da "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
       - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-      - b66a6e0989d2 "mm/memory: store the PFN of CoW PFNMAP mappings in the anon page offset" (1/2)
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261128-cow_pfnmap_pgoff-v1-2-ad3733299f24@kernel.org
-      - 48d19abd83d3 "mm/mglru: deactivate anon folios into the oldest generation" (1/2)
+      - ce79d60d8943 "mm/mglru: deactivate anon folios into the oldest generation" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
-- mm-new: 1 total, 0 (1) series, 0 non-series commits
-  - author/reviewer role stat
-    - no role, nobody: 1 commits
-  - full commits list
-      - 46240dfdc579 "mm/hugetlb: count migration entries at fork and unmap" (12/20)
+      - 87db112e025c "mm/hugetlb: count migration entries at fork and unmap" (12/19)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org
+- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

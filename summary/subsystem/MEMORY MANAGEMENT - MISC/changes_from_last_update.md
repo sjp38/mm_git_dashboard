@@ -5,26 +5,58 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 98 -> 100 commits
+- mm-unstable: 100 -> 100 commits (no change)
   - series: 9 (61) -> 9 (61) (no change)
-    - no role, nobody: 9 -> 11 commits
+    - no role, nobody: 11 -> 11 commits (no change)
     - no role, no role : 33 -> 33 commits (no change)
     - no role, maintainer: 26 -> 26 commits (no change)
-    - maintainer, nobody: 19 -> 19 commits (no change)
+    - maintainer, nobody: 19 -> 10 commits
     - maintainer, no role : 9 -> 9 commits (no change)
-    - maintainer, maintainer: 2 -> 2 commits (no change)
+    - maintainer, maintainer: 2 -> 11 commits
   - changed commits
-    - aade31d15b73 "tools/mm: page-types: flush pending idle bitmap bits after walking"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261125091408.1584017-1-wangxuewen_ky@163.com
-    - 1e5c0b4d9aa3 "mm/page_owner: document shell usage of page_owner filters"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261126-page_owner_filter_shell-v1-1-cbbcff2fcb08@igalia.com
-- mm-new: 2 -> 0 commits
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 2 -> 0 commits
+    - 34ab506bbb89 "selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+    - 288c39f1fcac "selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+    - 5fc8152c9238 "selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+    - 6d8cfb80784d "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+    - c0216321c8eb "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+    - 5fee25ffece6 "selftests/mm/memory-failure: close dirty page-cache files before unlinking them"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+    - 172d073d8c6e "selftests/mm/memory-failure: extend page-cache test files with pwrite()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+    - 0c0572453984 "selftests/mm/memory-failure: write the whole page-cache test file for OMFS"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+    - f23609410fe2 "selftests/mm/memory-failure: accept EIO from close after poisoning dirty data"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+- mm-new: 0 -> 1 commits
+  - series: 0 (0) -> 0 (1)
+    - no role, reviewer: 0 -> 1 commits
+  - new commits
+    - series "mm: AI-generated fixes for coda, madvise, mprotect and PAGEMAP_SCAN". (4)
+      - 986c8e9998b8 "fs/proc/task_mmu: write-protect only with ptrace attach (3/4)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-4-e46b2b1eb435@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)

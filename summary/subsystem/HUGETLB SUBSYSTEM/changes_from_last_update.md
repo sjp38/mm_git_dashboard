@@ -5,107 +5,132 @@
   - series: 0 (0) -> 0 (0) (no change)
     - no role, no role : 1 -> 1 commits (no change)
   - changed commits
-    - cc18fd912a9d "mm/hugetlb: charge the copy made at fork to the parent"
+    - 7a069de63d04 "mm/hugetlb: charge the copy made at fork to the parent"
       - Authored by no role player, reviewed by no role player
-      - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+      - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
       - Link: https://lore.kernel.org/20261125-hugetlb_fixes_2-v1-0-db27fd2f71a8@kernel.org
       - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-1-db27fd2f71a8@kernel.org
       - Link: : https://lore.kernel.org/5dc5ea66-ba09-48d3-8c72-bcc5c141b6d9@kylinos.cn
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 56 -> 56 commits (no change)
-  - series: 4 (33) -> 4 (33) (no change)
-    - no role, nobody: 6 -> 6 commits (no change)
-    - no role, no role : 20 -> 20 commits (no change)
+- mm-unstable: 56 -> 71 commits
+  - series: 4 (33) -> 5 (48)
+    - no role, nobody: 6 -> 16 commits
+    - no role, no role : 20 -> 25 commits
     - no role, maintainer: 13 -> 13 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, maintainer: 13 -> 13 commits (no change)
-- mm-new: 16 -> 16 commits (no change)
-  - series: 1 (16) -> 1 (16) (no change)
-    - no role, nobody: 11 -> 11 commits (no change)
-    - no role, no role : 5 -> 5 commits (no change)
   - changed commits
-    - series "mm/hugetlb: various fixes (2)". (20)
-      - faa88f0bac46 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (0/20)"
+    - series "mm/hugetlb: various fixes (2)". (19)
+      - a270fee57d59 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (0/19)"
         - Authored by no role player, reviewed by no role player
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-2-db27fd2f71a8@kernel.org
-      - 0f83012c8382 "mm/hugetlb: always mark new page cache folios migratable (1/20)"
+      - 2cdcc847b850 "mm/hugetlb: always mark new page cache folios migratable (1/19)"
         - Authored by no role player, reviewed by no role player
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-3-db27fd2f71a8@kernel.org
-      - 3a6ac63c8424 "mm/hugetlb: free surplus folios of other nodes on free (3/20)"
+      - 4f6f5f8b2508 "mm/hugetlb: free surplus folios of other nodes on free (3/19)"
         - Authored by no role player, reviewed by no role player
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-5-db27fd2f71a8@kernel.org
         - Link: : https://lore.kernel.org/411be3f3-4b35-4bd2-bacc-af5596aa98b3@kylinos.cn
-      - fd78fa2d1cef "hugetlbfs: fix deadlock between hole punching and memory failure (4/20)"
+      - 465fb1ce0349 "hugetlbfs: fix deadlock between hole punching and memory failure (4/19)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org
-      - fc838456c1d6 "hugetlbfs: don't zero poisoned pages in a hole punch (5/20)"
+      - 7a966c585f38 "hugetlbfs: don't zero poisoned pages in a hole punch (5/19)"
         - Authored by no role player, reviewed by no role player
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - added "Reviewed-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-7-db27fd2f71a8@kernel.org
-      - 594a9e262e7d "hugetlbfs: recheck the vma range after the lock wait (6/20)"
+      - 8a9e440b9e1b "hugetlbfs: recheck the vma range after the lock wait (6/19)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-8-db27fd2f71a8@kernel.org
-      - a5cfcf91151f "mm/hugetlb: don't zap non-present entries when unmapping a folio (7/20)"
+      - e4dad9355a02 "mm/hugetlb: don't zap non-present entries when unmapping a folio (7/19)"
         - Authored by no role player, reviewed by no role player
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-9-db27fd2f71a8@kernel.org
-      - 6f9c2696ea6b "mm/hugetlb: don't share page tables of a VMA during mprotect() (10/20)"
+      - 7b4443dcd1a2 "mm/hugetlb: don't share page tables of a VMA during mprotect() (10/19)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-12-db27fd2f71a8@kernel.org
-      - 5fe6a7477326 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (11/20)"
+      - e4f82b30c015 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (11/19)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-13-db27fd2f71a8@kernel.org
-      - 46240dfdc579 "mm/hugetlb: count migration entries at fork and unmap (12/20)"
+      - 87db112e025c "mm/hugetlb: count migration entries at fork and unmap (12/19)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org
-      - a68d9ec04806 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (13/20)"
+      - ea7f4e1badc9 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (13/19)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-15-db27fd2f71a8@kernel.org
-      - 59d261d1f49b "mm/hugetlb_cgroup: track in-use folios per cgroup (14/20)"
+      - 2c64255cfd4b "mm/hugetlb_cgroup: track in-use folios per cgroup (14/19)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-16-db27fd2f71a8@kernel.org
-      - d011365b8651 "hugetlbfs: seal SHM_HUGETLB files against growth (15/20)"
+      - 06653034ac74 "hugetlbfs: seal SHM_HUGETLB files against growth (15/19)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-17-db27fd2f71a8@kernel.org
+      - 9da4134a414a "mm/hugetlb: resolve protnone faults without a uffd bit (17/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-20-db27fd2f71a8@kernel.org
+      - 05224aee4b55 "RFC: mm/hugetlb_cgroup: charge faults to mm->owner (18/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-21-db27fd2f71a8@kernel.org
+- mm-new: 16 -> 6 commits
+  - series: 1 (16) -> 1 (6)
+    - no role, nobody: 11 -> 0 commits
+    - no role, no role : 5 -> 6 commits
+  - new commits
+    - series "mm: Simplify HugeTLB vmemmap optimization code", v2. (6)
+      - f3dbaa9d8f61 "mm/hugetlb_vmemmap: remove the vmemmap savings boot message (0/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261201095840.3034368-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261201095840.3034368-2-songmuchun@bytedance.com
+      - 132c48330f83 "mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers (1/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-3-songmuchun@bytedance.com
+      - 251bbf90d656 "mm/hugetlb_vmemmap: drop the redundant hstate argument (2/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-4-songmuchun@bytedance.com
+      - 2e14dbba76ea "mm/hugetlb_vmemmap: open-code free_vmemmap_page() (3/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-5-songmuchun@bytedance.com
+      - 90a41085cbac "mm/hugetlb_vmemmap: drop obsolete restore refcount warning (4/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-6-songmuchun@bytedance.com
+      - 4c508ea2c29a "mm/vmemmap-optimization: centralize the vmemmap optimization support check (5/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-7-songmuchun@bytedance.com
+  - dropped commits
+    - series "mm/hugetlb: various fixes (2)". (20)
       - 9f2d4980f9f3 "mm/hugetlb: use the VMA lock to stabilize flags for PMD sharing (17/20)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-19-db27fd2f71a8@kernel.org
-      - 1447be7a2708 "mm/hugetlb: resolve protnone faults without a uffd bit (18/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-20-db27fd2f71a8@kernel.org
-      - 6ce09cf1c139 "RFC: mm/hugetlb_cgroup: charge faults to mm->owner (19/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-21-db27fd2f71a8@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

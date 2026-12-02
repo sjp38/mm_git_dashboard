@@ -1,212 +1,226 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-hotfixes-unstable: 17 -> 18 commits
+- mm-hotfixes-unstable: 18 -> 18 commits (no change)
   - series: 1 (1) -> 1 (1) (no change)
-    - no role, no role : 4 -> 4 commits (no change)
+    - no role, nobody: 0 -> 1 commits
+    - no role, no role : 4 -> 3 commits
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 6 -> 7 commits
+    - no role, maintainer: 7 -> 7 commits (no change)
     - maintainer, nobody: 5 -> 5 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-  - new commits
-    - d5261c1848de "mm/damon/sysfs: skip registration if DAMON core init fails"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261130150729.88226-1-sj@kernel.org
   - changed commits
-    - cc18fd912a9d "mm/hugetlb: charge the copy made at fork to the parent"
+    - 7a069de63d04 "mm/hugetlb: charge the copy made at fork to the parent"
       - Authored by no role player, reviewed by no role player
-      - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
+      - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
       - Link: https://lore.kernel.org/20261125-hugetlb_fixes_2-v1-0-db27fd2f71a8@kernel.org
       - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-1-db27fd2f71a8@kernel.org
       - Link: : https://lore.kernel.org/5dc5ea66-ba09-48d3-8c72-bcc5c141b6d9@kylinos.cn
+    - 264b6e18f328 "mm/vmalloc: bail out if in softirq context"
+      - Authored by no role player, reviewed by nobody
+      - added "Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com"
+      - added "Cc: Baoquan He <baoquan.he@linux.dev>"
+      - dropped "Link: https://patch.msgid.link/20261026102503.30860-1-urezki@gmail.com"
+      - dropped "Cc: <stable@vger.kernel.org>"
+      - dropped "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
+      - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 273 -> 288 commits
-  - series: 38 (191) -> 40 (197)
-    - no role, nobody: 18 -> 20 commits
-    - no role, no role : 83 -> 85 commits
-    - no role, reviewer: 19 -> 20 commits
-    - no role, maintainer: 76 -> 83 commits
+- mm-unstable: 288 -> 305 commits
+  - series: 40 (197) -> 43 (214)
+    - no role, nobody: 20 -> 29 commits
+    - no role, no role : 85 -> 93 commits
+    - no role, reviewer: 20 -> 20 commits (no change)
+    - no role, maintainer: 83 -> 83 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
-    - maintainer, nobody: 14 -> 15 commits
-    - maintainer, no role : 37 -> 39 commits
+    - maintainer, nobody: 15 -> 12 commits
+    - maintainer, no role : 39 -> 42 commits
     - maintainer, reviewer: 5 -> 5 commits (no change)
     - maintainer, maintainer: 17 -> 17 commits (no change)
   - changed commits
     - series "mm/damon: various improvements/cleanups for code, tests and comments". (7)
-      - 5fb3f5f4f2bc "mm/damon: update file intro comments to call DAMON just DAMON (6/7)"
+      - f7b0602019c6 "mm/damon/vaddr: advance migration attempt in folio level for filter out (0/7)"
         - Authored by a maintainer, reviewed by no role player
         - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
-        - Link: https://patch.msgid.link/20261129191416.92575-8-sj@kernel.org
-    - aade31d15b73 "tools/mm: page-types: flush pending idle bitmap bits after walking"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261125091408.1584017-1-wangxuewen_ky@163.com
-    - 0094af8211a6 "mm/memcontrol: expose anon and file reclaim statistics in memory.stat"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261124-memcg-reclain-stat-v1-1-c6cb14b0d917@gmail.com
-    - 7dae269d0463 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
-      - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-    - 996f6a390578 "mm/vmscan: scope freeze writeback skip to the reclaim target"
-      - Authored by a maintainer, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
-    - 245e23ad4d77 "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
-      - Authored by a maintainer, reviewed by nobody
-      - branch: mm-new -> mm-unstable
-    - series "mm: don't leak PFNs of CoW PFNMAP mappings to user space". (2)
-      - b66a6e0989d2 "mm/memory: store the PFN of CoW PFNMAP mappings in the anon page offset (1/2)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261128-cow_pfnmap_pgoff-v1-2-ad3733299f24@kernel.org
-    - 09238df8de3a "mm/readahead: read folio order limits under the invalidate lock"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261127072340.73758-1-zhaogongyi@bytedance.com
-    - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2)
-      - 6fd1f9b954c0 "mm/mglru: pass a seq range to lru_gen_add_folio() (0/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
-        - Link: https://patch.msgid.link/20261127031110.1034854-2-ridong.chen@linux.dev
-      - 48d19abd83d3 "mm/mglru: deactivate anon folios into the oldest generation (1/2)"
+        - Link: https://lore.kernel.org/20261129191416.92575-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261129191416.92575-2-sj@kernel.org
+      - 22f9105791f6 "mm/damon/vaddr: use damos->last_applied for migrate action (1/7)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
+        - Link: https://patch.msgid.link/20261129191416.92575-3-sj@kernel.org
+      - ac7013ca4467 "mm/damon/sysfs-schemes: drop redundant and racy zero target_value check (3/7)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
+        - Link: https://patch.msgid.link/20261129191416.92575-5-sj@kernel.org
+        - Link: https://lore.kernel.org/20261021005234.94107-1-sj@kernel.org [1]
+    - series "mm/mglru: fix a few reclaim issues". (3)
+      - bb4c69475eef "mm/mglru: test PG_lru before taking a folio reference (1/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
+        - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
+        - Link: https://patch.msgid.link/20261129143759.96221-3-baohua@kernel.org
+    - series "mm/hugetlb: various fixes (2)". (19)
+      - a270fee57d59 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (0/19)"
         - Authored by no role player, reviewed by no role player
         - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
-    - 895223ff22be "mm/hmm: refuse secretmem VMAs in hmm_range_fault()"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - added "Reviewed-by: Jason Gunthorpe <jgg@nvidia.com>"
-      - dropped "Cc: Jason Gunthorpe <jgg@ziepe.ca>"
-      - Link: https://patch.msgid.link/20261129-hmm_secretmem-v1-1-113c4f5e18a1@kernel.org
-    - 6571511d58af "mm-hmm-refuse-secretmem-vmas-in-hmm_range_fault-fix"
-      - Authored by a maintainer, reviewed by nobody
-      - branch: mm-new -> mm-unstable
-    - series "mm/mglru: fix a few reclaim issues". (3)
-      - 6dd7d0fe92e8 "mm/mglru: count all generations as evictable (0/3)"
-        - Authored by no role player, reviewed by a maintainer
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-2-db27fd2f71a8@kernel.org
+      - 2cdcc847b850 "mm/hugetlb: always mark new page cache folios migratable (1/19)"
+        - Authored by no role player, reviewed by no role player
         - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261129143759.96221-1-baohua@kernel.org
-        - Link: https://patch.msgid.link/20261129143759.96221-2-baohua@kernel.org
-      - f96b405d512e "mm/mglru: test PG_lru before taking a folio reference (1/3)"
-        - Authored by no role player, reviewed by a maintainer
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-3-db27fd2f71a8@kernel.org
+      - 2d82ccce7bf6 "mm/memfd: mark new hugetlb folios migratable (2/19)"
+        - Authored by no role player, reviewed by no role player
         - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261129143759.96221-3-baohua@kernel.org
-      - 70f968ae1c63 "mm/mglru: report root reclaim to memory.pressure_level (2/3)"
-        - Authored by no role player, reviewed by a maintainer
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-4-db27fd2f71a8@kernel.org
+      - 4f6f5f8b2508 "mm/hugetlb: free surplus folios of other nodes on free (3/19)"
+        - Authored by no role player, reviewed by no role player
         - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261129143759.96221-4-baohua@kernel.org
-    - d2e5fd433042 "kfence: use a nofault store to zero the guard page"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261129-kfence_guard_zero-v2-1-d99b004b1671@kernel.org
-- mm-new: 31 -> 19 commits
-  - series: 3 (22) -> 3 (19)
-    - no role, nobody: 12 -> 11 commits
-    - no role, no role : 8 -> 8 commits (no change)
-    - no role, reviewer: 1 -> 0 commits
-    - no role, maintainer: 7 -> 0 commits
-    - maintainer, nobody: 2 -> 0 commits
-    - maintainer, no role : 1 -> 0 commits
-  - new commits
-    - series "mm/filemap: two smaller fixes". (2)
-      - 17a5aa89b319 "mm/filemap: avoid retrying faults on uffd-wp markers (0/2)"
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-5-db27fd2f71a8@kernel.org
+        - Link: : https://lore.kernel.org/411be3f3-4b35-4bd2-bacc-af5596aa98b3@kylinos.cn
+      - 465fb1ce0349 "hugetlbfs: fix deadlock between hole punching and memory failure (4/19)"
         - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org
+      - e4dad9355a02 "mm/hugetlb: don't zap non-present entries when unmapping a folio (7/19)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-9-db27fd2f71a8@kernel.org
+      - d2eb923ac8bd "mm/hugetlb: only check PMD table sharing for PMD-sized folios (8/19)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-10-db27fd2f71a8@kernel.org
+      - 144f88b5dc94 "mm/migrate: check hugetlb PMD sharing in move_pages() (9/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-11-db27fd2f71a8@kernel.org
+      - 7b4443dcd1a2 "mm/hugetlb: don't share page tables of a VMA during mprotect() (10/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-12-db27fd2f71a8@kernel.org
+      - e4f82b30c015 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (11/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-13-db27fd2f71a8@kernel.org
+      - 87db112e025c "mm/hugetlb: count migration entries at fork and unmap (12/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org
+      - ea7f4e1badc9 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (13/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-15-db27fd2f71a8@kernel.org
+      - 2c64255cfd4b "mm/hugetlb_cgroup: track in-use folios per cgroup (14/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-16-db27fd2f71a8@kernel.org
+      - 9da4134a414a "mm/hugetlb: resolve protnone faults without a uffd bit (17/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-20-db27fd2f71a8@kernel.org
+      - 05224aee4b55 "RFC: mm/hugetlb_cgroup: charge faults to mm->owner (18/19)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - dropped "Cc: Wanpeng Li <liwp.linux@gmail.com>"
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-21-db27fd2f71a8@kernel.org
+    - series "mm/filemap: two smaller fixes". (2)
+      - 081c52d2d599 "mm/filemap: avoid retrying faults on uffd-wp markers (0/2)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
         - Link: https://lore.kernel.org/20261129-filemap_fixes-v1-0-1546675e3c97@kernel.org
         - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-1-1546675e3c97@kernel.org
     - series "mm/userfaultfd: fixes for unmap and fork events". (2)
-      - 086258acdd8b "mm/userfaultfd: account memory allocated for unmap events (0/2)"
+      - fbcedf1a10b4 "mm/userfaultfd: account memory allocated for unmap events (0/2)"
         - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
         - Link: https://lore.kernel.org/20261129-fixes-uffd-fork-acct-v1-0-f39cc449d92c@kernel.org
         - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-1-f39cc449d92c@kernel.org
-      - af4152c36acb "mm/userfaultfd: drop fork context reference outside event_wqh.lock (1/2)"
+      - 95f13bf8129c "mm/userfaultfd: drop fork context reference outside event_wqh.lock (1/2)"
         - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-2-f39cc449d92c@kernel.org
-  - changed commits
+  - dropped commits
+    - series "mm: don't leak PFNs of CoW PFNMAP mappings to user space". (2)
+      - b66a6e0989d2 "mm/memory: store the PFN of CoW PFNMAP mappings in the anon page offset (1/2)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261128-cow_pfnmap_pgoff-v1-2-ad3733299f24@kernel.org
+- mm-new: 19 -> 14 commits
+  - series: 3 (19) -> 2 (9)
+    - no role, nobody: 11 -> 0 commits
+    - no role, no role : 8 -> 8 commits (no change)
+    - no role, reviewer: 0 -> 3 commits
+    - no role, maintainer: 0 -> 2 commits
+    - maintainer, nobody: 0 -> 1 commits
+  - new commits
+    - series "mm: fix memcg_data reads during a THP split". (2)
+      - c5865f6a6af0 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
+        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
+        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
+        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
+      - 2a6cdba065fb "mm/huge_memory: explain memcg_data ordering during a folio split (1/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
+    - fe9b7b0807da "mm/page_owner: also check PageTail before reading memcg_data"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
+    - f2c86d2b7f00 "mm/bpf: always flush memcg stats when explicitly requested"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
+      - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
+    - 4b11f11e4def "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261130064652.184634-1-zelin.deng@linux.alibaba.com
+    - series "mm: AI-generated fixes for coda, madvise, mprotect and PAGEMAP_SCAN". (4)
+      - 92e5b7d083ca "mm/madvise: don't declare OOM for MADV_WILLNEED swapin (1/4)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-2-e46b2b1eb435@kernel.org
+      - acb8fe7935c2 "mm/mprotect: fix unpaired notifier start at address 0 (2/4)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-3-e46b2b1eb435@kernel.org
+    - 597046a5ea20 "mm/secretmem: keep locked memory accounting until inode eviction"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/179600882107.30666.13893484586058179051.c113-v4-resend@gmail.com
+    - 3f8eac79149b "mm/hmm: fix premature -EBUSY in hmm_range_fault_unlocked_timeout()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261201130627.3544416-2-nitin.r.gote@intel.com
+    - series "mm: Simplify HugeTLB vmemmap optimization code", v2. (6)
+      - f3dbaa9d8f61 "mm/hugetlb_vmemmap: remove the vmemmap savings boot message (0/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261201095840.3034368-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261201095840.3034368-2-songmuchun@bytedance.com
+      - 132c48330f83 "mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers (1/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-3-songmuchun@bytedance.com
+      - 251bbf90d656 "mm/hugetlb_vmemmap: drop the redundant hstate argument (2/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-4-songmuchun@bytedance.com
+      - 2e14dbba76ea "mm/hugetlb_vmemmap: open-code free_vmemmap_page() (3/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-5-songmuchun@bytedance.com
+      - 90a41085cbac "mm/hugetlb_vmemmap: drop obsolete restore refcount warning (4/6)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-6-songmuchun@bytedance.com
+  - dropped commits
     - series "mm/hugetlb: various fixes (2)". (20)
-      - faa88f0bac46 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (0/20)"
-        - Authored by no role player, reviewed by no role player
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-2-db27fd2f71a8@kernel.org
-      - 0f83012c8382 "mm/hugetlb: always mark new page cache folios migratable (1/20)"
-        - Authored by no role player, reviewed by no role player
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-3-db27fd2f71a8@kernel.org
-      - c93429d06369 "mm/memfd: mark new hugetlb folios migratable (2/20)"
-        - Authored by no role player, reviewed by no role player
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-4-db27fd2f71a8@kernel.org
-      - 3a6ac63c8424 "mm/hugetlb: free surplus folios of other nodes on free (3/20)"
-        - Authored by no role player, reviewed by no role player
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-5-db27fd2f71a8@kernel.org
-        - Link: : https://lore.kernel.org/411be3f3-4b35-4bd2-bacc-af5596aa98b3@kylinos.cn
-      - fd78fa2d1cef "hugetlbfs: fix deadlock between hole punching and memory failure (4/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org
-      - a5cfcf91151f "mm/hugetlb: don't zap non-present entries when unmapping a folio (7/20)"
-        - Authored by no role player, reviewed by no role player
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-9-db27fd2f71a8@kernel.org
-      - 9ba29dfa0aa0 "mm/hugetlb: only check PMD table sharing for PMD-sized folios (8/20)"
-        - Authored by no role player, reviewed by no role player
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-10-db27fd2f71a8@kernel.org
-      - e57b6d44291d "mm/migrate: check hugetlb PMD sharing in move_pages() (9/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-11-db27fd2f71a8@kernel.org
-      - 6f9c2696ea6b "mm/hugetlb: don't share page tables of a VMA during mprotect() (10/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-12-db27fd2f71a8@kernel.org
-      - 5fe6a7477326 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (11/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-13-db27fd2f71a8@kernel.org
-      - 46240dfdc579 "mm/hugetlb: count migration entries at fork and unmap (12/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org
-      - a68d9ec04806 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (13/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-15-db27fd2f71a8@kernel.org
-      - 59d261d1f49b "mm/hugetlb_cgroup: track in-use folios per cgroup (14/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-16-db27fd2f71a8@kernel.org
       - 9f2d4980f9f3 "mm/hugetlb: use the VMA lock to stabilize flags for PMD sharing (17/20)"
         - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
         - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-19-db27fd2f71a8@kernel.org
-      - 1447be7a2708 "mm/hugetlb: resolve protnone faults without a uffd bit (18/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-20-db27fd2f71a8@kernel.org
-      - 6ce09cf1c139 "RFC: mm/hugetlb_cgroup: charge faults to mm->owner (19/20)"
-        - Authored by no role player, reviewed by nobody
-        - dropped "Cc: Mike Kravetz <mike.kravetz@oracle.com>"
-        - dropped "Cc: "Oscar Salvador (SUSE)" <osalvador@kernel.org>"
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-21-db27fd2f71a8@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 7 -> 7 commits (no change)

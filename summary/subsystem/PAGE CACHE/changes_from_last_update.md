@@ -6,33 +6,26 @@
     - no role, maintainer: 1 -> 1 commits (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 8 -> 10 commits
-  - series: 1 (1) -> 1 (1) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
-    - no role, maintainer: 6 -> 8 commits
-  - changed commits
-    - 7dae269d0463 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
-      - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-    - 09238df8de3a "mm/readahead: read folio order limits under the invalidate lock"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261127072340.73758-1-zhaogongyi@bytedance.com
-- mm-new: 2 -> 2 commits (no change)
-  - series: 0 (0) -> 1 (2)
+- mm-unstable: 10 -> 12 commits
+  - series: 1 (1) -> 2 (3)
     - no role, nobody: 0 -> 1 commits
-    - no role, maintainer: 2 -> 1 commits
-  - new commits
+    - no role, no role : 2 -> 2 commits (no change)
+    - no role, maintainer: 8 -> 9 commits
+  - changed commits
     - series "mm/filemap: two smaller fixes". (2)
-      - 17a5aa89b319 "mm/filemap: avoid retrying faults on uffd-wp markers (0/2)"
+      - 081c52d2d599 "mm/filemap: avoid retrying faults on uffd-wp markers (0/2)"
         - Authored by no role player, reviewed by nobody
+        - branch: mm-new -> mm-unstable
         - Link: https://lore.kernel.org/20261129-filemap_fixes-v1-0-1546675e3c97@kernel.org
         - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-1-1546675e3c97@kernel.org
-      - ef23d561cb2a "mm/filemap: update the folio order range atomically (1/2)"
+      - 541bcdac34ea "mm/filemap: update the folio order range atomically (1/2)"
         - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-2-1546675e3c97@kernel.org
+- mm-new: 2 -> 0 commits
+  - series: 1 (2) -> 0 (0)
+    - no role, nobody: 1 -> 0 commits
+    - no role, maintainer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)

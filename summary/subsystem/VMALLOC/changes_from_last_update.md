@@ -3,7 +3,17 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
+    - no role, nobody: 0 -> 1 commits
+    - no role, no role : 2 -> 1 commits
+  - changed commits
+    - 264b6e18f328 "mm/vmalloc: bail out if in softirq context"
+      - Authored by no role player, reviewed by nobody
+      - added "Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com"
+      - added "Cc: Baoquan He <baoquan.he@linux.dev>"
+      - dropped "Link: https://patch.msgid.link/20261026102503.30860-1-urezki@gmail.com"
+      - dropped "Cc: <stable@vger.kernel.org>"
+      - dropped "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
+      - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-unstable: 11 -> 11 commits (no change)
