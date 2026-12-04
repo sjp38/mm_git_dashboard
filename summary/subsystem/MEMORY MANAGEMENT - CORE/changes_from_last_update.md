@@ -1,64 +1,129 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 0 -> 2 commits
+- mm-hotfixes-stable: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 0 -> 2 commits
-  - changed commits
-    - 44926897b6c2 "mm/vma: drop mm asynchronously in vma_start_read()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
-      - added "[akpm@linux-foundation.org: tweak comment, per Lorenzo]"
-      - added "[akpm@linux-foundation.org: comment fixup, per Suren]"
-      - added "Link: : https://lore.kernel.org/CAJuCfpEmFEX5iqLw_c94a97rVrC+xBWpKnO4rVpeDgkUfAPq7Q@mail.gmail.com"
-      - added "Link: : https://lore.kernel.org/awXHR007d8MlhJUC@gremlin"
-      - Link: : https://lore.kernel.org/awXHR007d8MlhJUC@gremlin
-      - Link: : https://lore.kernel.org/CAJuCfpEmFEX5iqLw_c94a97rVrC+xBWpKnO4rVpeDgkUfAPq7Q@mail.gmail.com
-      - Link: https://patch.msgid.link/20261124-vma-read-lock-mmdrop-async-v1-1-257f99f551de@kernel.org
-      - Link: https://lore.kernel.org/all/DN267JUKDRNS.2VMV07CQ58R4X@gmail.com/
-    - 65f208e1e608 "mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
-      - Link: https://patch.msgid.link/20261105-swapin-large-unmapped-v3-1-d5906e4cf18d@columbia.edu
-- mm-hotfixes-unstable: 2 -> 0 commits
+    - no role, maintainer: 2 -> 2 commits (no change)
+- mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 2 -> 0 commits
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 26 -> 26 commits (no change)
-  - series: 2 (16) -> 2 (16) (no change)
+- mm-unstable: 26 -> 32 commits
+  - series: 2 (16) -> 2 (23)
     - no role, nobody: 2 -> 2 commits (no change)
-    - no role, no role : 14 -> 14 commits (no change)
-    - no role, reviewer: 1 -> 1 commits (no change)
+    - no role, no role : 14 -> 15 commits
+    - no role, reviewer: 1 -> 2 commits
     - no role, maintainer: 7 -> 7 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 1 -> 1 commits (no change)
-- mm-new: 0 -> 6 commits
-  - series: 0 (0) -> 0 (6)
-    - no role, reviewer: 0 -> 1 commits
-    - maintainer, nobody: 0 -> 1 commits
-    - maintainer, no role : 0 -> 3 commits
+    - maintainer, no role : 1 -> 4 commits
     - maintainer, reviewer: 0 -> 1 commits
   - new commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v7. (19)
-      - a415cc52c16e "mm/mglru: make generation page counters atomic (3/19)"
+    - 67f86eeb5eec "mm/maccess: check nmi_uaccess_okay() in user nofault helpers"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261201211926.3463573-1-jthoughton@google.com
+  - changed commits
+    - 1592935e60fe "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
+      - Authored by no role player, reviewed by nobody
+      - added "[akpm@linux-foundation.org: pass false to __tlb_remove_page_size()]"
+      - added "[akpm@linux-foundation.org: use tlb_can_delay_rmap() when unmapping]"
+      - added "Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org"
+      - added "Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org"
+      - Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+      - Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+    - c9b750ca6a16 "mm: vmstat_kunit: add synthetic benchmark for mm stats"
+      - Authored by no role player, reviewed by no role player
+      - added "[akpm@linux-foundation.org: avoid sparse warning in vm event cleanup]"
+      - added "Link: : https://lore.kernel.org/r/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com"
+      - Link: : https://lore.kernel.org/r/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com
+      - Link: https://patch.msgid.link/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com
+    - series "mm/hugetlb: various fixes (2)", v2. (34)
+      - 544f389df659 "mm/hugetlb: count migration entries at fork and unmap (30/34)"
+        - Authored by no role player, reviewed by nobody
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
+      - 8a13b5aa2e28 "mm/mglru: make generation page counters atomic (4/19)"
         - Authored by a maintainer, reviewed by a reviewer
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-4-5965a96d86d0@tencent.com
-      - dac83949cfa9 "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-5-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-4-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-5-64f81c876c15@tencent.com
+      - 9c6f463518fe "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
         - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-7-5965a96d86d0@tencent.com
-      - 31720ce2e3fc "mm: factor out folio_mark_accessed_vma() (14/19)"
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-7-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com
+      - 10bcc33c9544 "mm: factor out folio_mark_accessed_vma() (14/19)"
         - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-15-5965a96d86d0@tencent.com
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-15-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-15-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-15-64f81c876c15@tencent.com
         - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - 97dd4d68e0ca "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
+      - 0f0d3114e14d "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
         - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com
-      - b763dbdf7777 "mm/mglru: make folio_inc_lru_refs lruvec lockless (18/19)"
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com
+      - 956ea643e709 "mm/mglru: make folio_inc_lru_refs lruvec lockless (18/19)"
         - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-19-5965a96d86d0@tencent.com
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-19-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-19-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-19-64f81c876c15@tencent.com
     - series "mm: multi-gen LRU: reduce memcg rotation overhead", v4. (5)
-      - 6a14dfa23a91 "mm/mglru: cache the last memcg node, make tail insertion constant time (2/5)"
+      - 8185692a7a65 "mm/mglru: cache the last memcg node, make tail insertion constant time (2/5)"
         - Authored by no role player, reviewed by a reviewer
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
+  - dropped commits
+    - 60059ba3d543 "mm/vmstat_kunit: avoid sparse warning in vm event cleanup"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com
+- mm-new: 6 -> 0 commits
+  - series: 0 (6) -> 0 (0)
+    - no role, reviewer: 1 -> 0 commits
+    - maintainer, nobody: 1 -> 0 commits
+    - maintainer, no role : 3 -> 0 commits
+    - maintainer, reviewer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

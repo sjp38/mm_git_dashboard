@@ -8,51 +8,44 @@
     - maintainer, no role : 4 commits
     - maintainer, maintainer: 3 commits
   - full commits list
-      - 89ffb4ef3edc "zsmalloc: return handle from obj_allocated()" (2/11)
+      - f5dd04c79129 "zsmalloc: return handle from obj_allocated()" (2/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-4-senozhatsky@chromium.org
-      - c8fd597ca8b2 "zsmalloc: switch handle type to struct zs_handle" (3/11)
+      - a19cf25533fa "zsmalloc: switch handle type to struct zs_handle" (3/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-5-senozhatsky@chromium.org
-      - 33c2275c63c9 "zsmalloc: encode 1-based obj_idx so valid obj is never 0" (7/11)
+      - c4442cdea6f7 "zsmalloc: encode 1-based obj_idx so valid obj is never 0" (7/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-9-senozhatsky@chromium.org
-      - 51477e0f12de "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
+      - 3f7896f714b6 "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-10-senozhatsky@chromium.org
-      - aa3b38eb7a26 "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
+      - d495315cd3bf "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-11-senozhatsky@chromium.org
-      - a52d316bd97d "zsmalloc: populate new zspage outside class->lock in zs_store()" (10/11)
+      - 971b6870f599 "zsmalloc: populate new zspage outside class->lock in zs_store()" (10/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-12-senozhatsky@chromium.org
-    - 4eee7773dff1 "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
+    - 4dc28db7a530 "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-zsmalloc_stat-v4-1-fa9197a2e580@gmail.com
     - series "zram: zsmalloc: speed up zspage free path", v3. (2 commits)
-      - 0f207188cd03 "zsmalloc: free a zspage's pages in one batch" (0/2)
+      - 928bb9c584ec "zsmalloc: free a zspage's pages in one batch" (0/2)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://lore.kernel.org/20261123054746.2579253-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261123054746.2579253-2-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/all/20261016120927.3191690-1-hongfengchen@xiaomi.com/ [1]
         - Link: https://lore.kernel.org/20261109105957.2577351-1-chenhongfeng0212@gmail.com [2]
-- mm-new: 1 total, 0 (0) series, 1 non-series commits
-  - author/reviewer role stat
-    - no role, maintainer: 1 commits
-  - full commits list
-    - 1a7610248a38 "mm/zsmalloc: remove shrinker"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/18ed2967f99a2eff.3137322e32332e3235332e313736.2c2157.0000sendgmr@google.com
-      - Link: https://lore.kernel.org/cover.1786003779.git.xueyuan.chen@vivo.com
+- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 2 total, 0 (1) series, 1 non-series commits
   - author/reviewer role stat
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - 4ca979669e87 "zsmalloc: fix SPDX license identifier"
+    - 43f0eed41d90 "zsmalloc: fix SPDX license identifier"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://patch.msgid.link/39f6056e0c8834fc3eca2001fcb44f3b6048f74d.1795061575.git.senozhatsky@chromium.org
-      - 5c5b755899d5 "mm/zsmalloc: remove unused zpdesc_lock()" (3/5)
+      - 612ea8f6f64b "mm/zsmalloc: remove unused zpdesc_lock()" (3/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-4-2f845e94dd50@amd.com

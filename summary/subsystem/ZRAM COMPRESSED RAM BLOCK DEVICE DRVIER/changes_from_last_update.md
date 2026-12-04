@@ -5,16 +5,47 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 29 -> 29 commits (no change)
-  - series: 3 (25) -> 3 (25) (no change)
+- mm-unstable: 29 -> 36 commits
+  - series: 3 (25) -> 4 (32)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, nobody: 17 -> 17 commits (no change)
+    - maintainer, nobody: 17 -> 24 commits
     - maintainer, no role : 7 -> 7 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-- mm-new: 7 -> 7 commits (no change)
-  - series: 1 (7) -> 1 (7) (no change)
-    - maintainer, nobody: 7 -> 7 commits (no change)
+  - changed commits
+    - series "zram: a set of trivial code cleanups and tweaks". (7)
+      - 2f779bd32df1 "zram: allocate comp only if it is supported (0/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261201090703.1040645-1-senozhatsky@chromium.org
+        - Link: https://patch.msgid.link/20261201090703.1040645-2-senozhatsky@chromium.org
+      - ade7236acb20 "zram: validate level before allocation in zstd_setup_params() (1/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201090703.1040645-3-senozhatsky@chromium.org
+      - dc39bca2ee86 "zram: defer wb_ctl allocation in writeback_store() (2/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201090703.1040645-4-senozhatsky@chromium.org
+      - 715f71faa86b "zram: remove out label in recompress_store() (3/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201090703.1040645-5-senozhatsky@chromium.org
+      - 362cb7ca6386 "zram: create debugfs dir after register_blkdev() in zram_init() (4/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201090703.1040645-6-senozhatsky@chromium.org
+      - 7217344a1566 "zram: respect 80-cols limit in zram_meta_alloc() (5/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201090703.1040645-7-senozhatsky@chromium.org
+      - 8406994d64b5 "zram: rename mark_idle() to mark_slots_idle() (6/7)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201090703.1040645-8-senozhatsky@chromium.org
+- mm-new: 7 -> 0 commits
+  - series: 1 (7) -> 0 (0)
+    - maintainer, nobody: 7 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)

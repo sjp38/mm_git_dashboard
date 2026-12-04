@@ -1,37 +1,56 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 0 -> 1 commits
+- mm-hotfixes-stable: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, no role : 0 -> 1 commits
-  - changed commits
-    - bd33a71136e1 "memcg: free the private ID of a memcg that never comes online"
-      - Authored by a maintainer, reviewed by no role player
-      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
-      - Link: https://patch.msgid.link/20261124000439.967403-1-shakeel.butt@linux.dev
-- mm-hotfixes-unstable: 1 -> 0 commits
+    - maintainer, no role : 1 -> 1 commits (no change)
+- mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, no role : 1 -> 0 commits
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 20 -> 20 commits (no change)
-  - series: 5 (16) -> 5 (16) (no change)
+- mm-unstable: 20 -> 24 commits
+  - series: 5 (16) -> 6 (19)
     - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 0 -> 2 commits
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 10 -> 10 commits (no change)
+    - no role, maintainer: 10 -> 12 commits
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
-- mm-new: 2 -> 4 commits
-  - series: 1 (1) -> 1 (3)
-    - no role, no role : 0 -> 2 commits
-    - no role, maintainer: 2 -> 2 commits (no change)
-  - new commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v7. (19)
-      - 041a84198519 "mm/memcontrol: avoid potential counter leak when reparenting local stats (2/19)"
+  - changed commits
+    - series "mm: fix memcg_data reads during a THP split". (2)
+      - a14cc75ba1f1 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - added "[akpm@linux-foundation.org: update comment, per Zi]"
+        - added "Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com"
+        - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
+        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
+        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
+        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
+        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
+    - 6df7188ba522 "mm/bpf: always flush memcg stats when explicitly requested"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
+      - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
+      - 86efbfbfdb31 "mm/memcontrol: avoid potential counter leak when reparenting local stats (1/19)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-3-5965a96d86d0@tencent.com
-      - 52f89d414e7d "mm/memcg: add folio-based lruvec live helper (4/19)"
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-3-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com
+      - 8c7c61ef4702 "mm/memcg: add folio-based lruvec live helper (2/19)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-5-5965a96d86d0@tencent.com
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-3-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-5-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-3-64f81c876c15@tencent.com
+- mm-new: 4 -> 0 commits
+  - series: 1 (3) -> 0 (0)
+    - no role, no role : 2 -> 0 commits
+    - no role, maintainer: 2 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

@@ -5,32 +5,86 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 12 -> 12 commits (no change)
-  - series: 2 (8) -> 2 (8) (no change)
-    - no role, nobody: 2 -> 2 commits (no change)
-    - no role, no role : 7 -> 7 commits (no change)
-    - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
+- mm-unstable: 12 -> 17 commits
+  - series: 2 (8) -> 3 (12)
+    - no role, nobody: 2 -> 3 commits
+    - no role, no role : 7 -> 8 commits
+    - no role, reviewer: 1 -> 2 commits
+    - no role, maintainer: 1 -> 3 commits
     - maintainer, nobody: 1 -> 1 commits (no change)
-- mm-new: 2 -> 5 commits
-  - series: 1 (2) -> 1 (5)
-    - no role, no role : 0 -> 1 commits
-    - no role, maintainer: 1 -> 2 commits
-    - maintainer, nobody: 1 -> 2 commits
-  - new commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v7. (19)
-      - e21fb0a356c2 "mm/khugepaged: convert to LRU refs based operations for MGLRU (12/19)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-13-5965a96d86d0@tencent.com
-      - 31720ce2e3fc "mm: factor out folio_mark_accessed_vma() (14/19)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-15-5965a96d86d0@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - 6422814813e0 "mm/huge_memory: mark folio as accessed more accurately on split (15/19)"
+  - changed commits
+    - f3866f9be23e "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-nonmm-unstable -> mm-unstable
+      - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
+      - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
+    - 1592935e60fe "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
+      - Authored by no role player, reviewed by nobody
+      - added "[akpm@linux-foundation.org: pass false to __tlb_remove_page_size()]"
+      - added "[akpm@linux-foundation.org: use tlb_can_delay_rmap() when unmapping]"
+      - added "Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org"
+      - added "Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org"
+      - Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+      - Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+    - series "mm: fix memcg_data reads during a THP split". (2)
+      - a14cc75ba1f1 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
         - Authored by no role player, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-16-5965a96d86d0@tencent.com
+        - branch: mm-new -> mm-unstable
+        - added "[akpm@linux-foundation.org: update comment, per Zi]"
+        - added "Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com"
+        - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
+        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
+        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
+        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
+        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
+      - 72f91dbd38d7 "mm/khugepaged: convert to LRU refs based operations for MGLRU (12/19)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-13-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-13-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-13-64f81c876c15@tencent.com
+      - 10bcc33c9544 "mm: factor out folio_mark_accessed_vma() (14/19)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-15-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-15-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-15-64f81c876c15@tencent.com
+        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
+      - 138d120db6a5 "mm/huge_memory: mark folio as accessed more accurately on split (15/19)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-16-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-16-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-16-64f81c876c15@tencent.com
+  - dropped commits
+    - ed4cb59d9fe8 "mm/huge_memory: pass false to __tlb_remove_page_size()"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+- mm-new: 5 -> 2 commits
+  - series: 1 (5) -> 0 (1)
+    - no role, no role : 1 -> 2 commits
+    - no role, maintainer: 2 -> 0 commits
+    - maintainer, nobody: 2 -> 0 commits
+  - new commits
+    - 6e3b91f4235d "mm: use softleaf_migration_mkreadable() in change_protection()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
+    - series "userfaultfd: fixes for sashiko reports", v2. (4)
+      - 23ebb76fc478 "userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty (2/4)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-3-308ce557a7b6@kernel.org
+  - dropped commits
+    - series "mm: fix memcg_data reads during a THP split". (2)
+      - 99dc48d89cff "mm/huge_memory: explain memcg_data ordering during a folio split (1/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-nonmm-unstable: 1 -> 1 commits (no change)
+- mm-nonmm-unstable: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 1 -> 1 commits (no change)
+    - no role, reviewer: 1 -> 0 commits

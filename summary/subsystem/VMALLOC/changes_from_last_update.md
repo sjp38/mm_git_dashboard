@@ -1,22 +1,53 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 0 -> 1 commits
+- mm-hotfixes-stable: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 1 commits
-  - changed commits
-    - dbbff8e499fc "mm/vmalloc: use dedicated unbound workqueues for vmap drain"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
-      - Link: https://patch.msgid.link/20260905152717.11711-1-urezki@gmail.com
-- mm-hotfixes-unstable: 2 -> 1 commits
+    - no role, no role : 1 -> 1 commits (no change)
+- mm-hotfixes-unstable: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 1 -> 0 commits
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-unstable: 11 -> 11 commits (no change)
-  - series: 1 (8) -> 1 (9)
+  - series: 1 (9) -> 1 (9) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 10 -> 10 commits (no change)
+  - changed commits
+    - series "mm/vmalloc: Speed up ioremap, vmalloc and vmap with contiguous memory", v12. (10)
+      - 5adcb8e74232 "mm/vmalloc: extract vmap_set_ptes() to consolidate PTE mapping logic (5/10)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: : https://lore.kernel.org/20261107134953.748622-7-jiangwenxiaomi@gmail.com"
+        - Link: https://patch.msgid.link/20261107134953.748622-7-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-7-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-7-jiangwenxiaomi@gmail.com
+      - 7aa93a4c79b2 "mm/vmalloc: extend page table walk to support larger page_shift sizes and eliminate page table rewalk (6/10)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com"
+        - Link: https://patch.msgid.link/20261107134953.748622-8-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com
+      - 1792d2eaa286 "mm-vmalloc-extend-page-table-walk-to-support-larger-page_shift-sizes-and-eliminate-page-table-rewalk-fix (7/10)"
+        - Authored by no role player, reviewed by nobody
+        - added "Cc: Wen Jiang <jiangwenxiaomi@gmail.com>"
+        - Link: https://patch.msgid.link/20261111030920.1297625-1-jiangwenxiaomi@gmail.com
+      - 47ea04747361 "mm/vmalloc: extract vm_shift() to consolidate mapping shift selection (8/10)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: : https://lore.kernel.org/20261107134953.748622-9-jiangwenxiaomi@gmail.com"
+        - Link: https://patch.msgid.link/20261107134953.748622-9-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-9-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-9-jiangwenxiaomi@gmail.com
+      - 2f894554bcf1 "mm/vmalloc: map contiguous pages in batches for vmap() if possible (9/10)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: : https://lore.kernel.org/20261107134953.748622-10-jiangwenxiaomi@gmail.com"
+        - added "Fixes: b944afc9d64d ("mm: add a VM_MAP_PUT_PAGES flag for vmap")"
+        - Link: https://patch.msgid.link/20261107134953.748622-10-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-10-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-10-jiangwenxiaomi@gmail.com
+    - 0fc6234ee5f8 "mm/vmalloc: align vm_area so vmap() can batch mappings"
+      - Authored by no role player, reviewed by no role player
+      - added "Link: : https://lore.kernel.org/20261107134953.748622-11-jiangwenxiaomi@gmail.com"
+      - Link: https://patch.msgid.link/20261107134953.748622-11-jiangwenxiaomi@gmail.com
+      - Link: : https://lore.kernel.org/20261107134953.748622-11-jiangwenxiaomi@gmail.com
+      - Link: : https://lore.kernel.org/20261107134953.748622-11-jiangwenxiaomi@gmail.com
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

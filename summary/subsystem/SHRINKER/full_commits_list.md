@@ -6,14 +6,14 @@
   - author/reviewer role stat
     - no role, reviewer: 3 commits
   - full commits list
-    - 4af52e72aa08 "mm/list_lru: fix potential infinite loop on xa node allocation failure"
+    - 00373a4715be "mm/list_lru: fix potential infinite loop on xa node allocation failure"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261122031143.3639941-1-songmuchun@bytedance.com
       - Link: : https://lore.kernel.org/awPVQ3aJxojMSEhb@chrisdown.name
-    - 25c8c6923d0c "mm: shrinker: stop counting when the seq buffer overflows"
+    - f1fb84566f3c "mm: shrinker: stop counting when the seq buffer overflows"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261123055020.287151-1-wangxuewen_ky@163.com
-      - 7909ee01c5dd "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
+      - d4d624cf81c8 "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-3-ridong.chen@linux.dev
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

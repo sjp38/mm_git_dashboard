@@ -1,30 +1,29 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 0 -> 1 commits
+- mm-hotfixes-stable: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 0 -> 1 commits
-  - changed commits
-    - a0b98d51112d "mm: report all-zero cachestat for DAX mappings"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
-      - Link: https://patch.msgid.link/20261125030432.274396-1-bsdhenrymartin@gmail.com
-- mm-hotfixes-unstable: 1 -> 0 commits
+    - no role, maintainer: 1 -> 1 commits (no change)
+- mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 1 -> 0 commits
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 12 -> 12 commits (no change)
-  - series: 2 (3) -> 2 (3) (no change)
+- mm-unstable: 12 -> 13 commits
+  - series: 2 (3) -> 2 (5)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 2 -> 2 commits (no change)
     - no role, maintainer: 9 -> 9 commits (no change)
-- mm-new: 0 -> 1 commits
-  - series: 0 (0) -> 0 (1)
     - maintainer, no role : 0 -> 1 commits
-  - new commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v7. (19)
-      - f646e0ad8787 "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
+  - changed commits
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
+      - 2d0477c93779 "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
         - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-17-5965a96d86d0@tencent.com
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-17-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com
+- mm-new: 1 -> 0 commits
+  - series: 0 (1) -> 0 (0)
+    - maintainer, no role : 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)

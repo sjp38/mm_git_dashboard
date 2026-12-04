@@ -8,44 +8,44 @@
     - maintainer, maintainer: 3 commits
   - full commits list
     - series "mm: zswap: reduce request contention on loads", v4. (3 commits)
-      - f9928263e61a "mm: zswap: use separate compression and decompression requests" (0/3)
+      - 38db715dfba3 "mm: zswap: use separate compression and decompression requests" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261017160918.2738626-1-usama.arif@linux.dev
         - Link: https://patch.msgid.link/20261017160918.2738626-2-usama.arif@linux.dev
         - Link: https://lore.kernel.org/all/20261005122036.718976-10-senozhatsky@chromium.org/ [1]
-      - 9c08585dbb25 "mm: zswap: use stack requests for synchronous decompression" (2/3)
+      - c06dc75ddade "mm: zswap: use stack requests for synchronous decompression" (2/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261017160918.2738626-4-usama.arif@linux.dev
     - series "mm/zswap: batch the writeback IO". (2 commits)
-      - 14360c567520 "mm/zswap: batch the writeback IO of consecutive entries" (0/2)
+      - bb8050f8cf70 "mm/zswap: batch the writeback IO of consecutive entries" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261007153507.50715-1-alex@ghiti.fr
         - Link: https://patch.msgid.link/20261007153507.50715-2-alex@ghiti.fr
-      - c70a2825f275 "mm/zswap: plug the writeback IO of an LRU walk" (1/2)
+      - fa537f0ecd5a "mm/zswap: plug the writeback IO of an LRU walk" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261007153507.50715-3-alex@ghiti.fr
-    - c5e8d8c2f4f2 "mm: bypass swap readahead for zswap"
+    - b1d26a54c936 "mm: bypass swap readahead for zswap"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261102144835.304017-1-alex@ghiti.fr
-    - 44a9594e4e1d "mm/zswap: validate dlen and normalize comp_ret on compression success"
+    - 5b200ee03b05 "mm/zswap: validate dlen and normalize comp_ret on compression success"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261022232734.496064-1-suseendranb@google.com
-    - c1c0b9da32c1 "selftests/cgroup: test_zswap: check malloc() return value"
+    - 251e6b0f2c72 "selftests/cgroup: test_zswap: check malloc() return value"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104095315.2326-1-zhangchujun@cmss.chinamobile.com
-      - c8fd597ca8b2 "zsmalloc: switch handle type to struct zs_handle" (3/11)
+      - a19cf25533fa "zsmalloc: switch handle type to struct zs_handle" (3/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-5-senozhatsky@chromium.org
-      - 30968d905a87 "zswap: do not free the entry if its pool is NULL" (6/11)
+      - 722944f98441 "zswap: do not free the entry if its pool is NULL" (6/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-8-senozhatsky@chromium.org
-      - 51477e0f12de "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
+      - 3f7896f714b6 "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-10-senozhatsky@chromium.org
-      - aa3b38eb7a26 "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
+      - d495315cd3bf "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-11-senozhatsky@chromium.org
-    - 0fd59489ce41 "mm: zswap: remove dead length check in zswap_store_page()"
+    - 5f70bebb05e3 "mm: zswap: remove dead length check in zswap_store_page()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261123032512.6119-1-raizudeen.kerneldev@gmail.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

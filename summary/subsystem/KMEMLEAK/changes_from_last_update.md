@@ -5,11 +5,30 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 3 -> 3 commits (no change)
+- mm-unstable: 3 -> 2 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 3 -> 3 commits (no change)
-- mm-new: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
+    - no role, maintainer: 3 -> 2 commits
+  - dropped commits
+    - 56d6a9c133ad "mm: kmemleak: serialize disable-time cleanup"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com
+- mm-new: 0 -> 3 commits
+  - series: 0 (0) -> 1 (3)
+    - maintainer, nobody: 0 -> 3 commits
+  - new commits
+    - series "mm: kmemleak: fix the disable-time cleanup races". (3)
+      - 9fb4f9c47b71 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup (0/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
+        - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
+        - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
+        - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
+      - 59f4e1914a4e "mm: kmemleak: do not hex dump objects once free tracking has stopped (1/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
+      - d5d0f7dd085d "mm: kmemleak: annotate the lockless accesses to the enable flags (2/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

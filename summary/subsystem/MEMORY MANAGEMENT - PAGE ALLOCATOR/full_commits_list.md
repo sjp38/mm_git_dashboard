@@ -2,61 +2,58 @@
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 12 total, 1 (7) series, 5 non-series commits
+- mm-unstable: 12 total, 1 (8) series, 4 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
     - no role, no role : 6 commits
     - no role, reviewer: 1 commits
     - no role, maintainer: 4 commits
   - full commits list
-    - 6b0aa3499684 "mm/page_alloc: remove unneeded forward declaration of __free_pages_ok()"
+    - 42782b0562b0 "mm/page_alloc: remove unneeded forward declaration of __free_pages_ok()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261022124504.75642-1-zenghui.yu@linux.dev
-    - cc02d6a0c279 "mm/compaction: annotate data race for zone->free_area[order].nr_free"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261102081919.80625-1-hui.zhu@linux.dev
-    - a5805a447b4d "mm: page_owner: use %u to print the stack depot handle"
+    - 2cc1ecd800c8 "mm: page_owner: use %u to print the stack depot handle"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104073328.1737-1-zhangchujun@cmss.chinamobile.com
-    - 8e56a1106488 "mm: split out memory-failure declarations from internal.h"
+    - db8d5140be0b "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-      - 5f39e7a484b6 "mm/page_ext: fix client data alignment" (1/7)
+      - 87494ef60d31 "mm/page_ext: fix client data alignment" (1/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-3-songmuchun@bytedance.com
-      - f1fa803fac1b "mm/page_ext: always use vmalloc for section page extensions" (2/7)
+      - 6aad4993ebf4 "mm/page_ext: always use vmalloc for section page extensions" (2/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-4-songmuchun@bytedance.com
-      - 6b520c88fd0e "mm/page_ext: use common allocation and initialization entry points" (3/7)
+      - 65658481389b "mm/page_ext: use common allocation and initialization entry points" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-5-songmuchun@bytedance.com
-      - 0444e582b527 "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
+      - ef790aef91a3 "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-6-songmuchun@bytedance.com
-      - a14baf62bc90 "mm/page_ext: inline unchecked page extension lookup" (5/7)
+      - f6a1e3996526 "mm/page_ext: inline unchecked page extension lookup" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-7-songmuchun@bytedance.com
-      - 7c38ee503608 "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
+      - 7a99e235268c "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-8-songmuchun@bytedance.com
-    - c71efa2ee7ee "tools/mm/page_owner_sort: fix slab allocator labelling"
+    - ba056836a309 "tools/mm/page_owner_sort: fix slab allocator labelling"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
+      - 961ee5459f08 "mm/page_owner: also check PageTail before reading memcg_data" (1/2)
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - 8ad74907f8e9 "alloc_tag: add trace events for tracing allocations" (0/5)
+      - f1c3160d7fa9 "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
-- mm-new: 2 total, 0 (0) series, 2 non-series commits
+- mm-new: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
-    - no role, reviewer: 2 commits
+    - no role, reviewer: 1 commits
   - full commits list
-    - ef7ffe1de73d "mm/page_owner: also check PageTail before reading memcg_data"
+    - 4c347f7f3df6 "mm/compaction: annotate data race for zone->free_area[order].nr_free"
       - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
-    - 2a5248ecbf79 "mm/compaction: do not skip the free scanner's periodic lock drop"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261116125746.2897395-1-kas@kernel.org
+      - Link: https://patch.msgid.link/20261102081919.80625-1-hui.zhu@linux.dev
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

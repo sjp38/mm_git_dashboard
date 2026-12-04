@@ -1,34 +1,660 @@
 - baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 0 -> 1 commits
+- mm-hotfixes-stable: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 1 commits
-  - changed commits
-    - 858187069c79 "mm/hugetlb: charge the copy made at fork to the parent"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
-      - Link: https://lore.kernel.org/20261125-hugetlb_fixes_2-v1-0-db27fd2f71a8@kernel.org
-      - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-1-db27fd2f71a8@kernel.org
-      - Link: : https://lore.kernel.org/5dc5ea66-ba09-48d3-8c72-bcc5c141b6d9@kylinos.cn
-- mm-hotfixes-unstable: 1 -> 0 commits
+    - no role, no role : 1 -> 1 commits (no change)
+- mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 0 commits
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 71 -> 71 commits (no change)
-  - series: 5 (48) -> 5 (48) (no change)
-    - no role, nobody: 16 -> 16 commits (no change)
-    - no role, no role : 25 -> 25 commits (no change)
+- mm-unstable: 71 -> 91 commits
+  - series: 5 (48) -> 6 (69)
+    - no role, nobody: 16 -> 17 commits
+    - no role, no role : 25 -> 45 commits
     - no role, maintainer: 13 -> 13 commits (no change)
-    - maintainer, nobody: 1 -> 1 commits (no change)
+    - maintainer, nobody: 1 -> 0 commits
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, maintainer: 13 -> 13 commits (no change)
-- mm-new: 6 -> 7 commits
-  - series: 1 (6) -> 1 (6) (no change)
-    - no role, no role : 6 -> 7 commits
   - new commits
-    - c6e527656eb8 "mm/hugetlb: serialize subpool release with folio reserve restoration"
+    - series "mm/hugetlb: various fixes (2)", v2. (34)
+      - ed24ba30bb76 "mm/hugetlb: restore the reservation if vma_needs_reservation() fails (0/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261203-hugetlb_fixes_2-v2-0-9bbeabb555d2@kernel.org
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-2-9bbeabb555d2@kernel.org
+      - 4717baadafdc "mm/hugetlb: restore the reservation when racing with another reservation (1/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-3-9bbeabb555d2@kernel.org
+      - d06c3ef64211 "mm/hugetlb: return the reservation to the subpool on error (2/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-4-9bbeabb555d2@kernel.org
+      - e6aa75438b03 "mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages() (3/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-5-9bbeabb555d2@kernel.org
+      - 18f412815ef4 "mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking (4/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-6-9bbeabb555d2@kernel.org
+      - 75b435389c1a "mm/hugetlb: wait for deferred frees before failing an allocation (8/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-10-9bbeabb555d2@kernel.org
+      - 7cd4daebf1a7 "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it (9/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-11-9bbeabb555d2@kernel.org
+      - ea28c3955492 "hugetlbfs: fix integer overflow when punching holes (12/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-14-9bbeabb555d2@kernel.org
+      - 3f47ca78e7ef "hugetlbfs: don't overflow the pseudo VMA address in fallocate() (15/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-17-9bbeabb555d2@kernel.org
+      - 2ae3ac543580 "hugetlbfs: don't overflow the end of the unmap range on 32-bit (16/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-18-9bbeabb555d2@kernel.org
+      - 49f587d56ba9 "hugetlbfs: correct the offset overflow comment (17/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/r/20261203-hugetlb_fixes_2-v2-18-9bbeabb555d2@kernel.org
+        - Link: https://lore.kernel.org/r/sashiko-outbox-247741@kernel.org
+      - 1338a7abf3e9 "hugetlbfs: don't skip private VMAs when unmapping on truncation (20/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-21-9bbeabb555d2@kernel.org
+      - 195e1450310d "mm/hugetlb: serialize private faults with truncation (21/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
+      - 4221a59efdd1 "mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON (22/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-23-9bbeabb555d2@kernel.org
+      - f6fcb5162ab9 "hugetlbfs: zero all hugetlbfs-specific fields of new inodes (24/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-25-9bbeabb555d2@kernel.org
+      - f1c1b6bcc820 "mm/hugetlb_cgroup: charge faults to mm->owner (33/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-34-9bbeabb555d2@kernel.org
+  - changed commits
+    - 6440a713d221 "mm/hugetlb_cgroup: prevent use-after-free during cgroup offlining"
       - Authored by no role player, reviewed by no role player
+      - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
+      - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
+      - Link: https://lore.kernel.org/20261022022146.506005-1-4ncienth@gmail.com
+      - Link: https://lore.kernel.org/20261106060347.637480-1-4ncienth@gmail.com
+    - 76ffc2bf8d9b "mm/hugetlb: account temporary folios separately"
+      - Authored by no role player, reviewed by a maintainer
+      - added "[david@kernel.org: fix boot issue]"
+      - added "Link: : https://patch.msgid.link/45997a78-95bd-4e50-b433-f64237f9ec1a@kernel.org"
+      - Link: : https://patch.msgid.link/45997a78-95bd-4e50-b433-f64237f9ec1a@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-4-4dd9e94ea9ac@kernel.org
+      - Link: : https://lore.kernel.org/179490324902.482102.8381563244741940633.b4-reply@b4
+    - f7721b29db42 "mm/hugetlb: serialize page-cache allocations with truncation"
+      - Authored by no role player, reviewed by no role player
+      - added "[david@kernel.org: update documented locking order in mm/rmap.c]"
+      - added "Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org"
+      - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
+    - 1592935e60fe "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
+      - Authored by no role player, reviewed by nobody
+      - added "[akpm@linux-foundation.org: pass false to __tlb_remove_page_size()]"
+      - added "[akpm@linux-foundation.org: use tlb_can_delay_rmap() when unmapping]"
+      - added "Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org"
+      - added "Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org"
+      - Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+      - Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+    - series "mm: Simplify HugeTLB vmemmap optimization code", v2. (6)
+      - 7f987b88a96c "mm/hugetlb_vmemmap: remove the vmemmap savings boot message (0/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261201095840.3034368-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261201095840.3034368-2-songmuchun@bytedance.com
+      - a08d2af99e07 "mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers (1/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201095840.3034368-3-songmuchun@bytedance.com
+      - 8a5eb945e6b8 "mm/hugetlb_vmemmap: drop the redundant hstate argument (2/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201095840.3034368-4-songmuchun@bytedance.com
+      - d870386fdb35 "mm/hugetlb_vmemmap: open-code free_vmemmap_page() (3/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201095840.3034368-5-songmuchun@bytedance.com
+      - 8e3db835600d "mm/hugetlb_vmemmap: drop obsolete restore refcount warning (4/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201095840.3034368-6-songmuchun@bytedance.com
+      - 6f9d0df23335 "mm/vmemmap-optimization: centralize the vmemmap optimization support check (5/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261201095840.3034368-7-songmuchun@bytedance.com
+    - series "mm/hugetlb: various fixes (2)", v2. (34)
+      - 3bbf0eb6e474 "mm/hugetlb: always mark new page cache folios migratable (5/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-7-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-3-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-7-9bbeabb555d2@kernel.org
+      - 88d3767c1276 "mm/hugetlb: free surplus folios of other nodes on free (7/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-9-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: : https://lore.kernel.org/411be3f3-4b35-4bd2-bacc-af5596aa98b3@kylinos.cn"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-5-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-9-9bbeabb555d2@kernel.org
+      - dcbb277393c7 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (10/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-12-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-2-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-12-9bbeabb555d2@kernel.org
+      - 996305ff6030 "hugetlbfs: don't zero poisoned pages in a hole punch (13/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-15-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-7-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-15-9bbeabb555d2@kernel.org
+      - 2dbf5e49b799 "hugetlbfs: fix deadlock between hole punching and memory failure (14/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org"
+        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org
+      - 65791346458f "hugetlbfs: recheck the vma range after the lock wait (18/34)"
+        - Authored by no role player, reviewed by nobody
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-19-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-8-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-19-9bbeabb555d2@kernel.org
+      - 7942af6a4b69 "mm/hugetlb: don't zap non-present entries when unmapping a folio (19/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-20-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-9-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-20-9bbeabb555d2@kernel.org
+      - 897179009953 "hugetlbfs: seal SHM_HUGETLB files against growth (23/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-24-9bbeabb555d2@kernel.org"
+        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-17-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-24-9bbeabb555d2@kernel.org
+      - 7b587e5c701c "mm/hugetlb: don't share page tables of a VMA during mprotect() (28/34)"
+        - Authored by no role player, reviewed by nobody
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-29-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-12-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-29-9bbeabb555d2@kernel.org
+      - 76490baa49bc "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (29/34)"
+        - Authored by no role player, reviewed by nobody
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-30-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-13-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-30-9bbeabb555d2@kernel.org
+      - 544f389df659 "mm/hugetlb: count migration entries at fork and unmap (30/34)"
+        - Authored by no role player, reviewed by nobody
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org
+      - 31dc6735a079 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (31/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-32-9bbeabb555d2@kernel.org"
+        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-15-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-32-9bbeabb555d2@kernel.org
+      - 75ff074f4043 "mm/hugetlb_cgroup: track in-use folios per cgroup (32/34)"
+        - Authored by no role player, reviewed by nobody
+        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-33-9bbeabb555d2@kernel.org"
+        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Mel Gorman <mgorman@suse.de>"
+        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+        - added "Cc: Andy Whitcroft <apw@canonical.com>"
+        - added "Cc: Peter Xu <peterx@redhat.com>"
+        - added "Cc: Mina Almasry <almasrymina@google.com>"
+        - added "Cc: Sasha Levin <sashal@kernel.org>"
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+        - added "Cc: Joern Engel <joern@lazybastard.org>"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-16-db27fd2f71a8@kernel.org"
+        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+        - dropped "Cc: Joern Engel <joern@logfs.org>"
+        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-33-9bbeabb555d2@kernel.org
+    - 7b5a8ef48673 "mm/hugetlb: resolve protnone faults without a uffd bit"
+      - Authored by no role player, reviewed by no role player
+      - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-35-9bbeabb555d2@kernel.org"
+      - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
+      - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
+      - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+      - added "Cc: Mel Gorman <mgorman@suse.de>"
+      - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
+      - added "Cc: Christian Brauner <brauner@kernel.org>"
+      - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
+      - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
+      - added "Cc: Andy Whitcroft <apw@canonical.com>"
+      - added "Cc: Peter Xu <peterx@redhat.com>"
+      - added "Cc: Mina Almasry <almasrymina@google.com>"
+      - added "Cc: Sasha Levin <sashal@kernel.org>"
+      - added "Cc: Barry Song <baohua@kernel.org>"
+      - added "Cc: Oscar Salvador <osalvador@kernel.org>"
+      - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
+      - added "Cc: Joern Engel <joern@lazybastard.org>"
+      - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+      - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-20-db27fd2f71a8@kernel.org"
+      - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
+      - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
+      - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+      - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
+      - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
+      - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
+      - dropped "Cc: Adam Litke <agl@us.ibm.com>"
+      - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
+      - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
+      - dropped "Cc: Joern Engel <joern@logfs.org>"
+      - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
+      - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
+      - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
+      - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
+      - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
+      - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
+      - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-35-9bbeabb555d2@kernel.org
+    - ddc01e98165f "mm/hugetlb: serialize subpool release with folio reserve restoration"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-new -> mm-unstable
       - Link: https://patch.msgid.link/20261125-hugetlb-subpool-release-v1-1-7398c24d09b0@gmail.com
+  - dropped commits
+    - 0ebf3ad072f7 "mm-hugetlb-account-temporary-folios-separately-fix"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/45997a78-95bd-4e50-b433-f64237f9ec1a@kernel.org
+    - d5061368c816 "mm/hugetlb: use tlb_can_delay_rmap() when unmapping"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+    - series "mm/hugetlb: various fixes (2)". (19)
+      - 3dc24789ed56 "RFC: mm/hugetlb_cgroup: charge faults to mm->owner (18/19)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-21-db27fd2f71a8@kernel.org
+- mm-new: 7 -> 1 commits
+  - series: 1 (6) -> 0 (0)
+    - no role, no role : 7 -> 1 commits
+  - new commits
+    - 6e3b91f4235d "mm: use softleaf_migration_mkreadable() in change_protection()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

@@ -8,44 +8,44 @@
     - no role, no role : 10 commits
     - maintainer, maintainer: 1 commits
   - full commits list
-      - 07640a65c428 "mm: hugetlb_vmemmap: simplify shared tail page handling" (7/13)
+      - 68c7198341e4 "mm: hugetlb_vmemmap: simplify shared tail page handling" (7/13)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261107022756.77731-9-songmuchun@bytedance.com
-    - 2e6c97b8426f "arch_numa: fix broken NUMA emulation with dummy_numa_init()"
+    - 9447d16e1184 "arch_numa: fix broken NUMA emulation with dummy_numa_init()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261114132625.1710476-1-ekffu200098@gmail.com
     - series "mm: Unify memmap initialization for compound pages", v3. (11 commits)
-      - d50f3c3657e3 "mm/mm_init: verify zones for template-initialized pages" (0/11)
+      - e83462a2a519 "mm/mm_init: verify zones for template-initialized pages" (0/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261120100856.16929-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261120100856.16929-2-songmuchun@bytedance.com
         - Link: https://lore.kernel.org/20260513130542.35604-1-songmuchun@bytedance.com/ [1]
         - Link: https://lore.kernel.org/20261112112816.55095-1-lizhe.67@bytedance.com/ [2]
-      - 7c48a331f95a "mm/mm_init: factor out common struct page initialization" (1/11)
+      - 2ae370b587a0 "mm/mm_init: factor out common struct page initialization" (1/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-3-songmuchun@bytedance.com
-      - c85eea6fde97 "mm/mm_init: simplify zone device page initialization" (2/11)
+      - 329d6fac5909 "mm/mm_init: simplify zone device page initialization" (2/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-4-songmuchun@bytedance.com
-      - 6328b9593a9b "mm/mm_init: factor out compound page initialization" (3/11)
+      - 5b2f84370223 "mm/mm_init: factor out compound page initialization" (3/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-5-songmuchun@bytedance.com
-      - c1cdcad51769 "mm/hugetlb: use common compound page initialization helper" (6/11)
+      - 8d5baef26b86 "mm/hugetlb: use common compound page initialization helper" (6/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-8-songmuchun@bytedance.com
-      - e4ba8e0f0de3 "mm/mm_init: make __init_single_page() static" (7/11)
+      - 9141534ebe2e "mm/mm_init: make __init_single_page() static" (7/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-9-songmuchun@bytedance.com
-      - 8bd18f26b085 "mm/cma: localize init_cma_pageblock() to cma.c" (9/11)
+      - 64e42fba0886 "mm/cma: localize init_cma_pageblock() to cma.c" (9/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-11-songmuchun@bytedance.com
-      - 67cfccbe9e1b "mm/mm_init: move pageblock migratetype init to memmap helpers" (10/11)
+      - 4cef9f69a48a "mm/mm_init: move pageblock migratetype init to memmap helpers" (10/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-12-songmuchun@bytedance.com
-      - 6b520c88fd0e "mm/page_ext: use common allocation and initialization entry points" (3/7)
+      - 65658481389b "mm/page_ext: use common allocation and initialization entry points" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-5-songmuchun@bytedance.com
-      - 0444e582b527 "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
+      - ef790aef91a3 "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-6-songmuchun@bytedance.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

@@ -2,52 +2,50 @@
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 15 total, 2 (3) series, 12 non-series commits
+- mm-unstable: 14 total, 2 (2) series, 12 non-series commits
   - author/reviewer role stat
     - no role, maintainer: 4 commits
-    - maintainer, nobody: 2 commits
+    - maintainer, nobody: 1 commits
     - maintainer, maintainer: 9 commits
   - full commits list
-    - ebccb3c6472e "tools/mm: add hwpoison-panic tool"
+    - ea3f95cbeb14 "tools/mm: add hwpoison-panic tool"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20260813-memory_failure_rewrite_test-v3-1-f9fb6542cbff@debian.org
-    - 8e56a1106488 "mm: split out memory-failure declarations from internal.h"
+    - db8d5140be0b "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
     - series "mm/hugetlb_vmemmap: Fix HVO races and deadlock", v3. (3 commits)
-      - 6f65f89802d6 "mm/hugetlb_vmemmap: fix HWPoison state races during optimization" (0/3)
+      - 218ebdc96fa2 "mm/hugetlb_vmemmap: fix HWPoison state races during optimization" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261114112523.75208-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261114112523.75208-2-songmuchun@bytedance.com
         - Link: : https://lore.kernel.org/20261119090050.6858fd2871d2756c6d3c809a@linux-foundation.org
     - series "mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio", v2. (2 commits)
-      - 53c12d9d4b87 "mm/memory-failure: don't unpoison a leaked raw_hwp_unreliable folio" (0/2)
+      - d1cdff227b2a "mm/memory-failure: don't unpoison a leaked raw_hwp_unreliable folio" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261103-hugetlb-hwpoison-leak-v2-0-98085750c145@columbia.edu
         - Link: https://patch.msgid.link/20261103-hugetlb-hwpoison-leak-v2-1-98085750c145@columbia.edu
         - Link: https://lore.kernel.org/all/20261102024910.31486-3-kaitao.cheng@linux.dev/ [1]
-      - 260a12344452 "mm-memory-failure-dont-unpoison-a-leaked-raw_hwp_unreliable-folio-fix" (1/2)
-        - Authored by a maintainer, reviewed by nobody
-    - 070e85da4334 "selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache"
+    - a778733abda6 "selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache"
       - Authored by a maintainer, reviewed by a maintainer
-    - 40bc608b895d "selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown"
+    - 182ef9f67d7d "selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown"
       - Authored by a maintainer, reviewed by a maintainer
-    - 708f512e824e "selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2"
+    - 94648c019af3 "selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2"
       - Authored by a maintainer, reviewed by a maintainer
-    - 080d02504171 "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
+    - f913851ee5a1 "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
       - Authored by a maintainer, reviewed by a maintainer
-    - a40ff785b902 "selftests/mm/memory-failure: clean up page-cache files after failed assertions"
+    - b91546c00125 "selftests/mm/memory-failure: clean up page-cache files after failed assertions"
       - Authored by a maintainer, reviewed by nobody
-    - f4c976b19de7 "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
+    - 6afb61c4287f "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
       - Authored by a maintainer, reviewed by a maintainer
-    - b63c31d046c5 "selftests/mm/memory-failure: close dirty page-cache files before unlinking them"
+    - e6e118adc56e "selftests/mm/memory-failure: close dirty page-cache files before unlinking them"
       - Authored by a maintainer, reviewed by a maintainer
-    - 1eda0beb12be "selftests/mm/memory-failure: extend page-cache test files with pwrite()"
+    - ff31032916d6 "selftests/mm/memory-failure: extend page-cache test files with pwrite()"
       - Authored by a maintainer, reviewed by a maintainer
-    - e33033a32038 "selftests/mm/memory-failure: write the whole page-cache test file for OMFS"
+    - cad065a46c81 "selftests/mm/memory-failure: write the whole page-cache test file for OMFS"
       - Authored by a maintainer, reviewed by a maintainer
-    - 2f790f3d803e "selftests/mm/memory-failure: accept EIO from close after poisoning dirty data"
+    - a61551538753 "selftests/mm/memory-failure: accept EIO from close after poisoning dirty data"
       - Authored by a maintainer, reviewed by a maintainer
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

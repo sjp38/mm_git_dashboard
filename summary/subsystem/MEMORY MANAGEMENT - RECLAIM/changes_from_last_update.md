@@ -5,52 +5,85 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 38 -> 38 commits (no change)
-  - series: 5 (30) -> 5 (30) (no change)
+- mm-unstable: 38 -> 49 commits
+  - series: 5 (30) -> 5 (40)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 5 -> 5 commits (no change)
-    - no role, reviewer: 11 -> 11 commits (no change)
-    - no role, maintainer: 11 -> 11 commits (no change)
+    - no role, reviewer: 11 -> 17 commits
+    - no role, maintainer: 11 -> 12 commits
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 7 -> 7 commits (no change)
-    - maintainer, reviewer: 1 -> 1 commits (no change)
-- mm-new: 1 -> 10 commits
-  - series: 0 (0) -> 0 (9)
-    - no role, reviewer: 1 -> 5 commits
-    - no role, maintainer: 0 -> 1 commits
-    - maintainer, no role : 0 -> 3 commits
-    - maintainer, reviewer: 0 -> 1 commits
+    - maintainer, no role : 7 -> 10 commits
+    - maintainer, reviewer: 1 -> 2 commits
   - new commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v7. (19)
-      - a415cc52c16e "mm/mglru: make generation page counters atomic (3/19)"
+    - d267a70239dd "mm/mglru: remove the unused scan_control argument of isolate_folio()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261202135055.5703-1-hanchuanhua@xiaomi.com
+      - Link: https://lore.kernel.org/20261203022545.505520-1-hanchuanhua802@gmail.com
+  - changed commits
+    - c0a47bf148a3 "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261130064652.184634-1-zelin.deng@linux.alibaba.com
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
+      - 8a13b5aa2e28 "mm/mglru: make generation page counters atomic (4/19)"
         - Authored by a maintainer, reviewed by a reviewer
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-4-5965a96d86d0@tencent.com
-      - 091d6896b19c "mm/mglru: skip the flags cmpxchg when nothing changes (5/19)"
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-5-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-4-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-5-64f81c876c15@tencent.com
+      - 0e1f0368e973 "mm/mglru: skip the flags cmpxchg when nothing changes (5/19)"
         - Authored by no role player, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-6-5965a96d86d0@tencent.com
-      - dac83949cfa9 "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-6-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-6-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-6-64f81c876c15@tencent.com
+      - 9c6f463518fe "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
         - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-7-5965a96d86d0@tencent.com
-      - 97dd4d68e0ca "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-7-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com
+      - 0f0d3114e14d "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
         - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com
-      - b763dbdf7777 "mm/mglru: make folio_inc_lru_refs lruvec lockless (18/19)"
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com
+      - 956ea643e709 "mm/mglru: make folio_inc_lru_refs lruvec lockless (18/19)"
         - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-mglru-fg-v7-19-5965a96d86d0@tencent.com
+        - branch: mm-new -> mm-unstable
+        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-19-64f81c876c15@tencent.com"
+        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-19-5965a96d86d0@tencent.com"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-19-64f81c876c15@tencent.com
     - series "mm: multi-gen LRU: reduce memcg rotation overhead", v4. (5)
-      - f9ce94ecc48a "mm/vmscan: move code to lru_gen_{add,del}_memcg() (1/5)"
+      - 0981175edf43 "mm/vmscan: move code to lru_gen_{add,del}_memcg() (1/5)"
         - Authored by no role player, reviewed by a reviewer
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261123135200.4086519-3-max.kellermann@ionos.com
-      - 6a14dfa23a91 "mm/mglru: cache the last memcg node, make tail insertion constant time (2/5)"
+      - 8185692a7a65 "mm/mglru: cache the last memcg node, make tail insertion constant time (2/5)"
         - Authored by no role player, reviewed by a reviewer
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
-      - 2507dd730e66 "mm/mglru: avoid redundant rotations of young memcgs (3/5)"
+      - 40b814c805be "mm/mglru: avoid redundant rotations of young memcgs (3/5)"
         - Authored by no role player, reviewed by a reviewer
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261123135200.4086519-5-max.kellermann@ionos.com
-      - 73675cc5f66b "mm/mglru: reschedule between memcg reclaim attempts (4/5)"
+      - aed592b885fa "mm/mglru: reschedule between memcg reclaim attempts (4/5)"
         - Authored by no role player, reviewed by a reviewer
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261123135200.4086519-6-max.kellermann@ionos.com
+- mm-new: 10 -> 0 commits
+  - series: 0 (9) -> 0 (0)
+    - no role, reviewer: 5 -> 0 commits
+    - no role, maintainer: 1 -> 0 commits
+    - maintainer, no role : 3 -> 0 commits
+    - maintainer, reviewer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)
