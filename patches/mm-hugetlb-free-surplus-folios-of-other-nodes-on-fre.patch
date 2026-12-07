@@ -53,6 +53,7 @@ Signed-off-by: Andrew Morton <akpm@linux-foundation.org>
 Reported-by: Chris Mason <mason@kernel.org>
 Tested-by: Hongfu Li <lihongfu@kylinos.cn>
 Reviewed-by: Hongfu Li <lihongfu@kylinos.cn>
+Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>
 Cc: Muchun Song <muchun.song@linux.dev>
 Cc: Oscar Salvador <osalvador@kernel.org>
 Cc: Jinmeng Zhou <jinmengzhou22@gmail.com>
@@ -118,7 +119,7 @@ Cc: <stable@vger.kernel.org>
  1 file changed, 25 insertions(+), 6 deletions(-)
 
 diff --git a/mm/hugetlb.c b/mm/hugetlb.c
-index ba73b1a60173..82e4a46bc586 100644
+index 9f754bac4968..7f24bf4ae527 100644
 --- a/mm/hugetlb.c
 +++ b/mm/hugetlb.c
 @@ -142,6 +142,8 @@ static void hugetlb_unmap_range(struct mmu_gather *tlb,

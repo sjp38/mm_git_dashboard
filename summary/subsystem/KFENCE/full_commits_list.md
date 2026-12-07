@@ -7,14 +7,14 @@
     - no role, maintainer: 3 commits
   - full commits list
     - series "kfence: fix pool allocation failure handling", v2. (3 commits)
-      - a13fc4f8eca3 "kfence: fix pool cleanup on metadata allocation failure" (0/3)
+      - 4ae321b59efd "kfence: fix pool cleanup on metadata allocation failure" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793242457.git.liuyun01@kylinos.cn
         - Link: https://patch.msgid.link/7e0fc28c73fbb594c296f6121ca506392511ba5e.1793242457.git.liuyun01@kylinos.cn
-      - 7f8dce458d3d "kfence: clear the pool pointer before freeing pages" (1/3)
+      - 6c68313e4a89 "kfence: clear the pool pointer before freeing pages" (1/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/2fab8aaa82ab2004e706fd7ec8dac20427976457.1793242457.git.liuyun01@kylinos.cn
-    - b16da6be113e "kfence: use a nofault store to zero the guard page"
+    - d952e83c302e "kfence: use a nofault store to zero the guard page"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261129-kfence_guard_zero-v2-1-d99b004b1671@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
@@ -23,6 +23,6 @@
   - author/reviewer role stat
     - no role, no role : 1 commits
   - full commits list
-      - 2f9057a9f5ab "hibernation, KFENCE: explicitly map/unmap KFENCE pages" (3/5)
+      - ca100f059e1c "hibernation, KFENCE: explicitly map/unmap KFENCE pages" (3/5)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20260926-hibernation-v2-4-235f69f3ab2a@kernel.org

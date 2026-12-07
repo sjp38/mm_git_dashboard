@@ -19,45 +19,56 @@
     - reviewer, maintainer: 3 commits
     - maintainer, no role : 1 commits
   - full commits list
-    - b1d26a54c936 "mm: bypass swap readahead for zswap"
+    - 03a382169760 "mm: bypass swap readahead for zswap"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261102144835.304017-1-alex@ghiti.fr
     - series "mm, swap: keep hibernation swap slots out of the swap cache", v4. (3 commits)
-      - c04db1e98935 "mm, swap: only allow swapped-out slots into the swap cache" (0/3)
+      - 37355b260ddd "mm, swap: only allow swapped-out slots into the swap cache" (0/3)
         - Authored by a reviewer, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261104-swap-hibernation-slots-v4-0-0ba9393609e1@tencent.com
         - Link: https://lore.kernel.org/20261104-swap-hibernation-slots-v4-1-0ba9393609e1@tencent.com
-      - cfd5729bfa10 "mm, swap: give hibernation swap slots their own swap table entry type" (1/3)
+      - 6d7b44b2a0f6 "mm, swap: give hibernation swap slots their own swap table entry type" (1/3)
         - Authored by a reviewer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261104-swap-hibernation-slots-v4-2-0ba9393609e1@tencent.com
         - Link: https://lore.kernel.org/linux-mm/abp7aDgYLrxF3Me8@KASONG-MC4/
-      - eb519bd38901 "mm, swap: drop the swap cache guard and reclaim in swap_free_hibernation_slot()" (2/3)
+      - 7952285c39fa "mm, swap: drop the swap cache guard and reclaim in swap_free_hibernation_slot()" (2/3)
         - Authored by a reviewer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261104-swap-hibernation-slots-v4-3-0ba9393609e1@tencent.com
     - series "mm/swap, zswap: fix stale zswap data and swap-in bugs", v2. (4 commits)
-      - 2ed7abfc0627 "mm/zswap: drop the stale zswap entry of a zero folio" (0/4)
+      - 63454b75d090 "mm/zswap: drop the stale zswap entry of a zero folio" (0/4)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104-swap-fixes-v2-0-204be064be5b@tencent.com
         - Link: https://patch.msgid.link/20261104-swap-fixes-v2-1-204be064be5b@tencent.com
-      - 545859655373 "mm/swap: account synchronous swap reads as memory stall" (2/4)
+      - 62e4b4c1dbbc "mm/swap: account synchronous swap reads as memory stall" (2/4)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104-swap-fixes-v2-3-204be064be5b@tencent.com
-      - 4eed3b112af0 "mm/swap: keep the swap-in pressure window open across a batch" (3/4)
+      - 152d451bbd76 "mm/swap: keep the swap-in pressure window open across a batch" (3/4)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104-swap-fixes-v2-4-204be064be5b@tencent.com
         - Link: https://lore.kernel.org/linux-mm/auOz00OGB_8dgniC@cmpxchg.org/
-      - 2d0477c93779 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - 2369ae5f9a52 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 2 total, 0 (0) series, 2 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 1 commits
+    - no role, maintainer: 1 commits
+  - full commits list
+    - b64b6e9e23b4 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
+    - 94a80710182d "mm: list_lru: charge per-memcg lists and XArray nodes"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 2 total, 0 (2) series, 0 non-series commits
   - author/reviewer role stat
     - no role, reviewer: 2 commits
   - full commits list
-      - 526808541498 "mm/swapops: remove unused make_guard_swp_entry()" (1/5)
+      - 291c9a725c30 "mm/swapops: remove unused make_guard_swp_entry()" (1/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-2-2f845e94dd50@amd.com
-      - 1e594cc4a950 "mm/swap: remove unused folio_to_swp_tb()" (2/5)
+      - 12e30d18ffbd "mm/swap: remove unused folio_to_swp_tb()" (2/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-3-2f845e94dd50@amd.com

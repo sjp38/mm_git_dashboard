@@ -5,25 +5,26 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 15 -> 14 commits
-  - series: 2 (3) -> 2 (2)
+- mm-unstable: 14 -> 14 commits (no change)
+  - series: 2 (2) -> 2 (2) (no change)
     - no role, maintainer: 4 -> 4 commits (no change)
-    - maintainer, nobody: 2 -> 1 commits
+    - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, maintainer: 9 -> 9 commits (no change)
   - changed commits
-    - series "mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio", v2. (2)
-      - d1cdff227b2a "mm/memory-failure: don't unpoison a leaked raw_hwp_unreliable folio (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "[akpm@linux-foundation.org: add a unpoison_pr_info message. per Miaohe]"
-        - Link: https://lore.kernel.org/20261103-hugetlb-hwpoison-leak-v2-0-98085750c145@columbia.edu
-        - Link: https://patch.msgid.link/20261103-hugetlb-hwpoison-leak-v2-1-98085750c145@columbia.edu
-        - Link: https://lore.kernel.org/all/20261102024910.31486-3-kaitao.cheng@linux.dev/ [1]
-  - dropped commits
-    - series "mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio", v2. (2)
-      - 260a12344452 "mm-memory-failure-dont-unpoison-a-leaked-raw_hwp_unreliable-folio-fix (1/2)"
-        - Authored by a maintainer, reviewed by nobody
-- mm-new: 0 -> 0 commits (no change)
+    - edcceca26281 "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
+      - Authored by a maintainer, reviewed by a maintainer
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+- mm-new: 0 -> 2 commits
   - series: 0 (0) -> 0 (0) (no change)
+    - no role, no role : 0 -> 1 commits
+    - maintainer, no role : 0 -> 1 commits
+  - new commits
+    - 7d22ed37c147 "mm/memory-failure: fix races when handling free HugeTLB folios"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
+      - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
+    - b5f1a6b5b6c7 "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
+      - Authored by a maintainer, reviewed by no role player
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

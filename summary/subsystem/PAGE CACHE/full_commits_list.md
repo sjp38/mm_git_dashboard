@@ -8,61 +8,64 @@
       - Link: https://patch.msgid.link/20261125030432.274396-1-bsdhenrymartin@gmail.com
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 13 total, 2 (5) series, 8 non-series commits
+- mm-unstable: 14 total, 2 (7) series, 7 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 1 commits
+    - no role, nobody: 2 commits
     - no role, no role : 2 commits
     - no role, maintainer: 9 commits
     - maintainer, no role : 1 commits
   - full commits list
-    - 9e7ac6b6e780 "mm/filemap: clear page cache marks once when removing a folio"
+    - b0aba1b59896 "mm/filemap: clear page cache marks once when removing a folio"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261102-bug-mm-filemap-init-marks-once-v2-1-985753b11173@gmail.com
-    - c7b8700b4d86 "mm/page-writeback: avoid overflow when reporting BDI byte limits"
+    - d20d5b8aa256 "mm/page-writeback: avoid overflow when reporting BDI byte limits"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261103193627.71959-1-dennylin0707@gmail.com
-    - fcc0e73417b9 "mm/page-writeback: avoid unnecessary strictlimit background wakeups"
+    - 4cc6876cb386 "mm/page-writeback: avoid unnecessary strictlimit background wakeups"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261108085456.2093096-2-thnkslprpt@gmail.com
-    - a7fb163eccd2 "mm: skip empty finite ranges in truncate_pagecache_range"
+    - f3d57725d0c8 "mm: skip empty finite ranges in truncate_pagecache_range"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://lore.kernel.org/20261104182700.88789-1-dennylin0707@gmail.com
       - Link: https://lore.kernel.org/r/20261027211505.22044-1-dennylin0707@gmail.com
-    - 23d8faa2a390 "mm/readahead: don't skip the fallback after aligning index down"
+    - 5dbe43ee8017 "mm/readahead: don't skip the fallback after aligning index down"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261113072711.235264-1-gopalmalaviya53@gmail.com
       - Link: https://sashiko.dev/#/bug/linux-da6e8836-f808-4b39-9f04-de52995a0162 [1]
-    - d297a8feebb3 "mm: cachestat: count each page only once"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-2-50a2ed382b61@kernel.org
-      - Link: : https://lore.kernel.org/20261114115635.8346206195d50372@chrisdown.name
-    - 54e54051b51a "mm: cachestat: restart the walk after each entry"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-3-50a2ed382b61@kernel.org
-      - Link: : https://lore.kernel.org/20261114115640.c707f5c9496fcea4@chrisdown.name
-    - 97d71ea81aa7 "mm/readahead: read folio order limits under the invalidate lock"
+    - e1b5e1c990d2 "mm/readahead: read folio order limits under the invalidate lock"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261127072340.73758-1-zhaogongyi@bytedance.com
     - series "mm/filemap: two smaller fixes". (2 commits)
-      - aa7051d36390 "mm/filemap: avoid retrying faults on uffd-wp markers" (0/2)
+      - f9bd1afea052 "mm/filemap: avoid retrying faults on uffd-wp markers" (0/2)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261129-filemap_fixes-v1-0-1546675e3c97@kernel.org
         - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-1-1546675e3c97@kernel.org
-      - cce04dfb9ad9 "mm/filemap: update the folio order range atomically" (1/2)
+      - 0f5eb3fce5ce "mm/filemap: update the folio order range atomically" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-2-1546675e3c97@kernel.org
+      - c600e0ce61eb "mm: cachestat: count each page only once" (1/6)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-2-50a2ed382b61@kernel.org
+        - Link: : https://lore.kernel.org/20261114115635.8346206195d50372@chrisdown.name
+      - d92ad0d79494 "mm: cachestat: restart the walk after each entry" (2/6)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-3-50a2ed382b61@kernel.org
+        - Link: : https://lore.kernel.org/20261114115640.c707f5c9496fcea4@chrisdown.name
     - series "mm: continue vma_flags_t conversion", v2. (11 commits)
-      - c2df9348f5c3 "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
+      - ae5152e47eee "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261124-late-2026-vma-flags-v2-0-bf3fade93064@kernel.org
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-1-bf3fade93064@kernel.org
-      - 6f862d767f06 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
+      - 2fad270a8c4d "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
         - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-      - 2d0477c93779 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - 2369ae5f9a52 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com
+    - 529140cf5534 "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/tencent_8B77365D820A03A16DF87AB48716BB531C07@qq.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 1 total, 1 (1) series, 0 non-series commits
@@ -70,7 +73,7 @@
     - no role, no role : 1 commits
   - full commits list
     - series "mm: remove unused functions", v2. (5 commits)
-      - 4301f8470537 "mm: remove unused helpers from pagemap.h" (0/5)
+      - 19f80c7fd72f "mm: remove unused helpers from pagemap.h" (0/5)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261117-unused-sym-mm-v2-0-2f845e94dd50@amd.com
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-1-2f845e94dd50@amd.com

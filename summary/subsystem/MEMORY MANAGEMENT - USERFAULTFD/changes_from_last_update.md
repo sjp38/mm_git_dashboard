@@ -5,39 +5,26 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 13 -> 13 commits (no change)
-  - series: 3 (7) -> 3 (7) (no change)
-    - no role, no role : 12 -> 12 commits (no change)
+- mm-unstable: 13 -> 15 commits
+  - series: 3 (7) -> 4 (9)
+    - no role, no role : 12 -> 14 commits
     - no role, maintainer: 1 -> 1 commits (no change)
   - changed commits
-    - series "mm/userfaultfd: fixes for unmap and fork events". (2)
-      - 037284a3e775 "mm/userfaultfd: account memory allocated for unmap events (0/2)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/axCm0wXyMbYOTHys@chrisdown.name"
-        - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-        - added "Tested-by: Chris Down <chris@chrisdown.name>"
-        - Link: https://lore.kernel.org/20261129-fixes-uffd-fork-acct-v1-0-f39cc449d92c@kernel.org
-        - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-1-f39cc449d92c@kernel.org
-        - Link: : https://lore.kernel.org/axCm0wXyMbYOTHys@chrisdown.name
-      - 80516f22d321 "mm/userfaultfd: drop fork context reference outside event_wqh.lock (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/axCm1YqglJLIJp2r@chrisdown.name"
-        - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-        - added "Tested-by: Chris Down <chris@chrisdown.name>"
-        - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-2-f39cc449d92c@kernel.org
-        - Link: : https://lore.kernel.org/axCm1YqglJLIJp2r@chrisdown.name
-- mm-new: 0 -> 2 commits
-  - series: 0 (0) -> 1 (2)
-    - no role, no role : 0 -> 2 commits
-  - new commits
     - series "userfaultfd: fixes for sashiko reports", v2. (4)
-      - 2cd3c587a520 "userfaultfd: write-lock the VMA before clearing its uffd state (0/4)"
+      - a010760bd742 "userfaultfd: write-lock the VMA before clearing its uffd state (0/4)"
         - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
         - Link: https://lore.kernel.org/20261203-fixes-uffd-sashiko-v2-0-308ce557a7b6@kernel.org
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-1-308ce557a7b6@kernel.org
-      - 57572586596a "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty (1/4)"
+      - 04b1f99db86c "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty (1/4)"
         - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
+- mm-new: 2 -> 0 commits
+  - series: 1 (2) -> 0 (0)
+    - no role, no role : 2 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

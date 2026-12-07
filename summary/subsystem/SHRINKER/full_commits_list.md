@@ -6,16 +6,42 @@
   - author/reviewer role stat
     - no role, reviewer: 3 commits
   - full commits list
-    - 00373a4715be "mm/list_lru: fix potential infinite loop on xa node allocation failure"
+    - 9d405b29d90d "mm/list_lru: fix potential infinite loop on xa node allocation failure"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261122031143.3639941-1-songmuchun@bytedance.com
       - Link: : https://lore.kernel.org/awPVQ3aJxojMSEhb@chrisdown.name
-    - f1fb84566f3c "mm: shrinker: stop counting when the seq buffer overflows"
+    - f758cdb1d720 "mm: shrinker: stop counting when the seq buffer overflows"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261123055020.287151-1-wangxuewen_ky@163.com
-      - d4d624cf81c8 "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
+      - 5f423f9f9b89 "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-3-ridong.chen@linux.dev
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 4 total, 1 (2) series, 2 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 4 commits
+  - full commits list
+    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4 commits)
+      - 2e7f3781a5eb "mm: list_lru: index per-memcg lists by memory CSS ID" (0/4)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
+        - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/lkml/20260904033503.4067283-1-qinyuntan@linux.alibaba.com/ [1]
+        - Link: https://sashiko.dev/#/patchset/20260904033503.4067283-1-qinyuntan@linux.alibaba.com [2]
+        - Link: https://lore.kernel.org/lkml/20260910080722.3961351-1-qinyuntan@linux.alibaba.com/ [3]
+        - Link: https://lore.kernel.org/lkml/arNK64PxTXbVEhis@gourry-fedora-PF4VCD3F/ [4]
+        - Link: https://lore.kernel.org/lkml/20260907110111.2286932-1-qinyuntan@linux.alibaba.com/ [5]
+        - Link: https://lore.kernel.org/lkml/20261013031221.1997194-1-qinyuntan@linux.alibaba.com/ [6]
+        - Link: https://lore.kernel.org/lkml/20261120191122.f31167fc1c987196e5a0b86b@linux-foundation.org/ [7]
+      - e865dccdbcb1 "mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus" (1/4)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261123105334.2524066-3-qinyuntan@linux.alibaba.com
+    - 2ba64733be33 "mm: list_lru: fix XArray node leak at destroy"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204173929.2355221-1-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXizDYakr9fde5J@chrisdown.name
+    - 94a80710182d "mm: list_lru: charge per-memcg lists and XArray nodes"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

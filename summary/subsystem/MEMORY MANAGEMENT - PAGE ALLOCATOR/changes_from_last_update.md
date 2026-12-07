@@ -6,29 +6,18 @@
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-unstable: 12 -> 12 commits (no change)
-  - series: 1 (7) -> 1 (8)
+  - series: 1 (8) -> 1 (8) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 6 -> 6 commits (no change)
     - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 4 -> 4 commits (no change)
-  - changed commits
-    - series "mm: fix memcg_data reads during a THP split". (2)
-      - 961ee5459f08 "mm/page_owner: also check PageTail before reading memcg_data (1/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
-- mm-new: 2 -> 1 commits
+- mm-new: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 2 -> 1 commits
-  - changed commits
+    - no role, reviewer: 1 -> 0 commits
+  - dropped commits
     - 4c347f7f3df6 "mm/compaction: annotate data race for zone->free_area[order].nr_free"
       - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-new
       - Link: https://patch.msgid.link/20261102081919.80625-1-hui.zhu@linux.dev
-  - dropped commits
-    - 2a5248ecbf79 "mm/compaction: do not skip the free scanner's periodic lock drop"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261116125746.2897395-1-kas@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

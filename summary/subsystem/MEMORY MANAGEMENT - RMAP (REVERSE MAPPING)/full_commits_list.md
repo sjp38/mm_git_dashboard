@@ -4,25 +4,24 @@
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-unstable: 5 total, 0 (3) series, 2 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 1 commits
-    - no role, no role : 3 commits
+    - no role, no role : 4 commits
     - no role, maintainer: 1 commits
   - full commits list
-    - db8d5140be0b "mm: split out memory-failure declarations from internal.h"
+    - e6225f746e65 "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-    - f7721b29db42 "mm/hugetlb: serialize page-cache allocations with truncation"
+    - 6e6589e2797d "mm/hugetlb: serialize page-cache allocations with truncation"
       - Authored by no role player, reviewed by no role player
       - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
-      - 2dbf5e49b799 "hugetlbfs: fix deadlock between hole punching and memory failure" (14/34)
+      - b01f37fc8b98 "hugetlbfs: fix deadlock between hole punching and memory failure" (14/34)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org
-      - 195e1450310d "mm/hugetlb: serialize private faults with truncation" (21/34)
-        - Authored by no role player, reviewed by nobody
+      - d39ae42533cb "mm/hugetlb: serialize private faults with truncation" (21/34)
+        - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
-      - 0f54ca243b67 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (25/34)
+      - 58ecea92b11e "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (25/34)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-26-9bbeabb555d2@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

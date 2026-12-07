@@ -5,69 +5,25 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 3 -> 5 commits
-  - series: 0 (1) -> 0 (3)
-    - no role, nobody: 2 -> 1 commits
-    - no role, no role : 0 -> 3 commits
+- mm-unstable: 5 -> 5 commits (no change)
+  - series: 0 (3) -> 0 (3) (no change)
+    - no role, nobody: 1 -> 0 commits
+    - no role, no role : 3 -> 4 commits
     - no role, maintainer: 1 -> 1 commits (no change)
-  - new commits
-    - series "mm/hugetlb: various fixes (2)", v2. (34)
-      - 195e1450310d "mm/hugetlb: serialize private faults with truncation (21/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
-      - 0f54ca243b67 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs (25/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-26-9bbeabb555d2@kernel.org
   - changed commits
-    - f7721b29db42 "mm/hugetlb: serialize page-cache allocations with truncation"
-      - Authored by no role player, reviewed by no role player
-      - added "[david@kernel.org: update documented locking order in mm/rmap.c]"
-      - added "Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org"
-      - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
-      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
     - series "mm/hugetlb: various fixes (2)", v2. (34)
-      - 2dbf5e49b799 "hugetlbfs: fix deadlock between hole punching and memory failure (14/34)"
+      - b01f37fc8b98 "hugetlbfs: fix deadlock between hole punching and memory failure (14/34)"
         - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org"
-        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
         - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org
-  - dropped commits
-    - dacd1fc695f4 "fixup: mm/hugetlb: serialize page-cache allocations with truncation"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
+      - d39ae42533cb "mm/hugetlb: serialize private faults with truncation (21/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
+      - 58ecea92b11e "mm/rmap: don't fail unmapping hugetlb folios from private VMAs (25/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-26-9bbeabb555d2@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

@@ -41,6 +41,7 @@ Signed-off-by: David Hildenbrand (Arm) <david@kernel.org>
 Signed-off-by: Andrew Morton <akpm@linux-foundation.org>
 Reported-by: Sashiko <sashiko-bot@kernel.org>
 Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>
+Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>
 Cc: Oscar Salvador <osalvador@kernel.org>
 Cc: Hongfu Li <lihongfu@kylinos.cn>
 Cc: Jinmeng Zhou <jinmengzhou22@gmail.com>
@@ -107,10 +108,10 @@ Cc: <stable@vger.kernel.org>
  1 file changed, 8 insertions(+), 3 deletions(-)
 
 diff --git a/mm/hugetlb.c b/mm/hugetlb.c
-index cdd4dee9b2e6..49fc13bb1658 100644
+index 66dade11c20d..e41ad4b11e56 100644
 --- a/mm/hugetlb.c
 +++ b/mm/hugetlb.c
-@@ -6882,9 +6882,9 @@ long hugetlb_change_protection(struct vm_area_struct *vma,
+@@ -6871,9 +6871,9 @@ long hugetlb_change_protection(struct vm_area_struct *vma,
  /*
   * Update the reservation map for the range [from, to].
   *
@@ -123,7 +124,7 @@ index cdd4dee9b2e6..49fc13bb1658 100644
   */
  
  long hugetlb_reserve_pages(struct inode *inode,
-@@ -7027,6 +7027,11 @@ long hugetlb_reserve_pages(struct inode *inode,
+@@ -7016,6 +7016,11 @@ long hugetlb_reserve_pages(struct inode *inode,
  			rsv_adjust = hugepage_subpool_put_pages(spool,
  								chg - add);
  			hugetlb_acct_memory(h, -rsv_adjust);

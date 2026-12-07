@@ -54,6 +54,7 @@ Fixes: 39dde65c9940 ("[PATCH] shared page table for hugetlb page")
 Signed-off-by: David Hildenbrand (Arm) <david@kernel.org>
 Signed-off-by: Andrew Morton <akpm@linux-foundation.org>
 Reported-by: Chris Mason <mason@kernel.org>
+Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>
 Cc: Muchun Song <muchun.song@linux.dev>
 Cc: Oscar Salvador <osalvador@kernel.org>
 Cc: Hongfu Li <lihongfu@kylinos.cn>
@@ -120,10 +121,10 @@ Cc: <stable@vger.kernel.org>
  1 file changed, 11 insertions(+), 3 deletions(-)
 
 diff --git a/mm/hugetlb.c b/mm/hugetlb.c
-index ae860f8d657a..3db42f6253a0 100644
+index fc154b406ccf..9600bcc3c0f4 100644
 --- a/mm/hugetlb.c
 +++ b/mm/hugetlb.c
-@@ -7278,15 +7278,23 @@ pte_t *huge_pmd_share(struct mm_struct *mm, struct vm_area_struct *vma,
+@@ -7267,15 +7267,23 @@ pte_t *huge_pmd_share(struct mm_struct *mm, struct vm_area_struct *vma,
  		if (svma == vma)
  			continue;
  

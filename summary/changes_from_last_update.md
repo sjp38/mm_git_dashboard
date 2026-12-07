@@ -6,38 +6,335 @@
     - no role, maintainer: 6 -> 6 commits (no change)
     - maintainer, nobody: 3 -> 3 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-- mm-hotfixes-unstable: 2 -> 4 commits
-  - series: 0 (0) -> 1 (2)
-    - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 0 -> 2 commits
+- mm-hotfixes-unstable: 4 -> 4 commits (no change)
+  - series: 1 (2) -> 1 (2) (no change)
+    - no role, nobody: 1 -> 0 commits
+    - no role, no role : 2 -> 3 commits
     - no role, maintainer: 1 -> 1 commits (no change)
-  - new commits
+  - changed commits
     - series "page_alloc,memcg: add myself as reviewer". (2)
-      - 26a16057de28 "MAINTAINERS: add Harry as reviewer for the page allocator (0/2)"
+      - f15c0ccd75bf "MAINTAINERS: add Harry as reviewer for the page allocator (0/2)"
         - Authored by no role player, reviewed by no role player
+        - added "Acked-by: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Acked-by: Shakeel Butt <shakeel.butt@linux.dev>"
+        - added "Acked-by: Dev Jain <dev.jain@arm.com>"
+        - dropped "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - dropped "Cc: Shakeel Butt <shakeel.butt@linux.dev>"
         - Link: https://lore.kernel.org/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-0-afaab853ab3a@kernel.org
         - Link: https://patch.msgid.link/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-1-afaab853ab3a@kernel.org
-      - 87a7a91153e2 "MAINTAINERS: add Harry as reviewer for memcg (1/2)"
+      - c7fb3c95d84c "MAINTAINERS: add Harry as reviewer for memcg (1/2)"
         - Authored by no role player, reviewed by no role player
+        - added "Acked-by: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Acked-by: Shakeel Butt <shakeel.butt@linux.dev>"
+        - added "Acked-by: Michal Hocko <mhocko@suse.com>"
+        - dropped "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - dropped "Cc: Shakeel Butt <shakeel.butt@linux.dev>"
         - Link: https://patch.msgid.link/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-2-afaab853ab3a@kernel.org
+    - 9095e74135e9 "mm/vmalloc: bail out if in softirq context"
+      - Authored by no role player, reviewed by no role player
+      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
+      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
+      - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 497 -> 558 commits
-  - series: 70 (355) -> 77 (417)
-    - no role, nobody: 53 -> 52 commits
-    - no role, no role : 157 -> 190 commits
-    - no role, reviewer: 23 -> 34 commits
-    - no role, maintainer: 122 -> 128 commits
+- mm-unstable: 558 -> 574 commits
+  - series: 77 (417) -> 81 (431)
+    - no role, nobody: 52 -> 41 commits
+    - no role, no role : 190 -> 205 commits
+    - no role, reviewer: 34 -> 35 commits
+    - no role, maintainer: 128 -> 131 commits
     - reviewer, nobody: 1 -> 1 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
-    - maintainer, nobody: 42 -> 43 commits
-    - maintainer, no role : 65 -> 74 commits
-    - maintainer, reviewer: 5 -> 7 commits
+    - maintainer, nobody: 43 -> 46 commits
+    - maintainer, no role : 74 -> 78 commits
+    - maintainer, reviewer: 7 -> 8 commits
     - maintainer, maintainer: 26 -> 26 commits (no change)
   - new commits
-    - 6360010c2a7a "mm/shmem: bypass swap readahead for zswap"
+    - c147ab24665c "selftests-mm-test-mlock-and-munlock-range-normalisation-fix"
+      - Authored by a maintainer, reviewed by nobody
+    - 9d7b9b201a9c "selftests/mm/mlock2-tests: skip overflow tests in 32-on-64 compat mode"
+      - Authored by a maintainer, reviewed by nobody
+    - 3f81ccbadde8 "selftests/mm: release partial hugetlb area on allocation failure"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261203-fixes-uffd-sashiko-v2-4-308ce557a7b6@kernel.org
+    - d646ce57d8eb "lib/test_hmm: hold devmem_lock in dmirror_fops_release()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261205074354.83986-1-zihengw03@163.com
+      - Link: : https://lore.kernel.org/20261205155023.075eafd003c2d06fee0d88c3@linux-foundation.org
+    - d728566cb04e "lib/test_hmm: serialize chunk removal with migration"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261205074354.83986-1-zihengw03@163.com
+    - 7b9bc3b80b03 "mm/hugetlb: stop hashing address_space pointers for fault mutexes"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261206004239.3250411-1-zcliangcn@gmail.com
+    - 529140cf5534 "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/tencent_8B77365D820A03A16DF87AB48716BB531C07@qq.com
+  - changed commits
+    - be1d12850058 "mm/hugetlb_cgroup: prevent use-after-free during cgroup offlining"
+      - Authored by no role player, reviewed by no role player
+      - added "Reviewed-by: Hongfu Li <lihongfu@kylinos.cn>"
+      - Link: https://lore.kernel.org/20261022022146.506005-1-4ncienth@gmail.com
+      - Link: https://lore.kernel.org/20261106060347.637480-1-4ncienth@gmail.com
+    - e39136b239d3 "selftests/mm: add UFFDIO_MOVE huge zeropage PMD regression test"
+      - Authored by no role player, reviewed by no role player
+      - dropped "Cc: Chris Down <chris@chrisdown.name>"
+      - dropped "Cc: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+      - Link: https://patch.msgid.link/avPOlMOmUdjPe5NJ@chrisdown.name
+    - series "mm/damon: add lru-active probe filter type". (4)
+      - a5a501a0cff0 "mm/damon/api: define DAMON_FILTER_TYPE_ACTIVE (0/4)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
+        - Link: https://lore.kernel.org/20261113051711.89274-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261113051711.89274-2-sj@kernel.org
+        - Link: https://github.com/sjp38/masim [1]
+        - Link: https://github.com/damonitor/damo [2]
+      - 47698e7d2216 "mm/damon/sysfs: support LRU-activeness based DAMON filter setup (2/4)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
+        - Link: https://patch.msgid.link/20261113051711.89274-4-sj@kernel.org
+      - 39bede48d9db "Docs/mm/damon/design: update for DAMON_FILTER_TYPE_ACTIVE (3/4)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
+        - Link: https://patch.msgid.link/20261113051711.89274-5-sj@kernel.org
+    - edcceca26281 "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
+      - Authored by a maintainer, reviewed by a maintainer
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+    - series "zram: zsmalloc: speed up zspage free path", v3. (2)
+      - a6ad3374518e "zsmalloc: free a zspage's pages in one batch (0/2)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Cc: Barry Song <baohua@kernel.org>"
+        - Link: https://lore.kernel.org/20261123054746.2579253-1-senozhatsky@chromium.org
+        - Link: https://patch.msgid.link/20261123054746.2579253-2-senozhatsky@chromium.org
+        - Link: https://lore.kernel.org/all/20261016120927.3191690-1-hongfengchen@xiaomi.com/ [1]
+        - Link: https://lore.kernel.org/20261109105957.2577351-1-chenhongfeng0212@gmail.com [2]
+      - 4ad4dc75f115 "zram: keep the hot statistics per CPU (1/2)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261206052927.2499698-1-senozhatsky@chromium.org"
+        - added "Link: https://lore.kernel.org/20261123054746.2579253-3-senozhatsky@chromium.org"
+        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
+        - dropped "Link: https://patch.msgid.link/20261123054746.2579253-3-senozhatsky@chromium.org"
+        - Link: https://patch.msgid.link/20261206052927.2499698-1-senozhatsky@chromium.org
+        - Link: https://lore.kernel.org/20261123054746.2579253-3-senozhatsky@chromium.org
+        - Link: https://lore.kernel.org/20261017031542.3504947-1-hongfengchen@xiaomi.com [1]
+    - series "mm/damon: cleanup memcg_path_leak selftest and fix DAMON_RECLAIM age_ms". (2)
+      - d1b472402bc5 "selftests/damon/sysfs_memcg_path_leak: use common check_dependencies() (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261203153215.733163-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261203153215.733163-2-sj@kernel.org
+      - 1b47e94748f5 "mm/damon/reclaim: use age_ms filter for min_age (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261203153215.733163-3-sj@kernel.org
+        - Link: https://lore.kernel.org/20261121015324.83753-1-sj@kernel.org [1]
+    - series "mm: kmemleak: fix the disable-time cleanup races". (3)
+      - e662440eee69 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup (0/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
+        - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
+        - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
+        - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
+      - 83c0622e8e01 "mm: kmemleak: do not hex dump objects once free tracking has stopped (1/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
+      - 61679b530062 "mm: kmemleak: annotate the lockless accesses to the enable flags (2/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
+    - series "mm/damon: aware attr-only mode in DAMOS quota region selection". (2)
+      - 5730c03b430a "mm/damon/core: expose damon_has_probe_weights() (0/2)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261203151352.731319-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261203151352.731319-2-sj@kernel.org
+      - dbf8e7f5b70f "mm/damon/ops-common: use probe hits weighted sum in damon_hot_score() (1/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261203151352.731319-3-sj@kernel.org
+    - d6858f3d4a32 "mm: use softleaf_migration_mkreadable() in change_protection()"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-new -> mm-unstable
+      - added "Reviewed-by: Zi Yan <ziy@nvidia.com>"
+      - dropped "Cc: Zi Yan <ziy@nvidia.com>"
+      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
+    - series "userfaultfd: fixes for sashiko reports", v2. (4)
+      - a010760bd742 "userfaultfd: write-lock the VMA before clearing its uffd state (0/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://lore.kernel.org/20261203-fixes-uffd-sashiko-v2-0-308ce557a7b6@kernel.org
+        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-1-308ce557a7b6@kernel.org
+      - 04b1f99db86c "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty (1/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
+      - 422fa1000cc3 "userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty (2/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-3-308ce557a7b6@kernel.org
+      - 32769794105e "selftests/mm: free the test context when uffd_test_ctx_init() fails (3/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-4-308ce557a7b6@kernel.org
+    - series "mm: batch of (urgentish?) fixes in oomk, cachestat, dev-migrate, percpu", v2. (6)
+      - 7fcb14b104a5 "mm/mmap: free gathered pages before MMF_OOM_SKIP (0/6)"
+        - Authored by no role player, reviewed by a maintainer
+        - added "Link: https://lore.kernel.org/20261113-mason-migrate-et-al-fixes-v2-0-50a2ed382b61@kernel.org"
+        - Link: https://lore.kernel.org/20261113-mason-migrate-et-al-fixes-v2-0-50a2ed382b61@kernel.org
+        - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-1-50a2ed382b61@kernel.org
+        - Link: : https://lore.kernel.org/20261114115630.0b75d0b49869d4fa@chrisdown.name
+    - series "mm/hugetlb: various fixes (2)", v2. (34)
+      - b4be5f9fb8fe "mm/hugetlb: restore the reservation if vma_needs_reservation() fails (0/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://lore.kernel.org/20261203-hugetlb_fixes_2-v2-0-9bbeabb555d2@kernel.org
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-2-9bbeabb555d2@kernel.org
+      - 1840ead4983b "mm/hugetlb: restore the reservation when racing with another reservation (1/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-3-9bbeabb555d2@kernel.org
+      - 5c2ab940eaf4 "mm/hugetlb: return the reservation to the subpool on error (2/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-4-9bbeabb555d2@kernel.org
+      - 00dba20c20b4 "mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages() (3/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-5-9bbeabb555d2@kernel.org
+      - 66da35fb0ad8 "mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking (4/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-6-9bbeabb555d2@kernel.org
+      - 8fdf0891ae89 "mm/hugetlb: always mark new page cache folios migratable (5/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-7-9bbeabb555d2@kernel.org
+      - 157580301228 "mm/hugetlb: free surplus folios of other nodes on free (7/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-9-9bbeabb555d2@kernel.org
+      - 9e2d15903fea "mm/hugetlb: wait for deferred frees before failing an allocation (8/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-10-9bbeabb555d2@kernel.org
+      - 905ce1396792 "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it (9/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-11-9bbeabb555d2@kernel.org
+      - 9daeba1ab972 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (10/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-12-9bbeabb555d2@kernel.org
+      - a7e3a4a95231 "fs/proc/task_mmu: don't clear VM_SOFTDIRTY on hugetlb VMAs (11/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-13-9bbeabb555d2@kernel.org
+      - d3c969c463fb "hugetlbfs: don't zero poisoned pages in a hole punch (13/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-15-9bbeabb555d2@kernel.org
+      - b01f37fc8b98 "hugetlbfs: fix deadlock between hole punching and memory failure (14/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org
+      - c9f9a102a982 "hugetlbfs: don't overflow the pseudo VMA address in fallocate() (15/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-17-9bbeabb555d2@kernel.org
+      - f3d4c69743b1 "hugetlbfs: don't overflow the end of the unmap range on 32-bit (16/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-18-9bbeabb555d2@kernel.org
+      - 81e828badc51 "hugetlbfs: recheck the vma range after the lock wait (18/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-19-9bbeabb555d2@kernel.org
+      - 785c7f4e979d "mm/hugetlb: don't zap non-present entries when unmapping a folio (19/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-20-9bbeabb555d2@kernel.org
+      - d39ae42533cb "mm/hugetlb: serialize private faults with truncation (21/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
+      - 9d0102b3e0d1 "mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON (22/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-23-9bbeabb555d2@kernel.org
+      - 0563cb1d95f7 "hugetlbfs: seal SHM_HUGETLB files against growth (23/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-24-9bbeabb555d2@kernel.org
+      - 3a3697b80d68 "hugetlbfs: zero all hugetlbfs-specific fields of new inodes (24/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-25-9bbeabb555d2@kernel.org
+      - 58ecea92b11e "mm/rmap: don't fail unmapping hugetlb folios from private VMAs (25/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-26-9bbeabb555d2@kernel.org
+      - 312e0d43dd97 "mm/hugetlb: only check PMD table sharing for PMD-sized folios (26/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-27-9bbeabb555d2@kernel.org
+      - 98ccaa2b0ea7 "mm/migrate: check hugetlb PMD sharing in move_pages() (27/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-28-9bbeabb555d2@kernel.org
+      - c9d7991e04c4 "mm/hugetlb: don't share page tables of a VMA during mprotect() (28/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-29-9bbeabb555d2@kernel.org
+      - 596180ba224a "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (29/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-30-9bbeabb555d2@kernel.org
+      - 0122821999e5 "mm/hugetlb: count migration entries at fork and unmap (30/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org
+      - b18dde3e721e "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (31/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-32-9bbeabb555d2@kernel.org
+      - 9a7616cc48f1 "mm/hugetlb_cgroup: charge faults to mm->owner (33/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-34-9bbeabb555d2@kernel.org
+    - e1bd94aa1bba "mm/hugetlb: resolve protnone faults without a uffd bit"
+      - Authored by no role player, reviewed by no role player
+      - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+      - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-35-9bbeabb555d2@kernel.org
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
+      - 3d564ae049b9 "mm/memcontrol: avoid potential counter leak when reparenting local stats (1/19)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
+        - dropped "Cc: Barry Song <baohua@kernel.org>"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com
+      - 0ae923c56a32 "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - added "Reviewed-by: Vernon Yang <vernon2gm@gmail.com>"
+        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
+        - dropped "Cc: Vernon Yang <vernon2gm@gmail.com>"
+        - dropped "Cc: Barry Song <baohua@kernel.org>"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com
+      - 3d1566641764 "mm/mglru, gup: mark folios referenced via a fast helper (9/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Vernon Yang <vernon2gm@gmail.com>"
+        - dropped "Cc: Vernon Yang <vernon2gm@gmail.com>"
+        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-10-64f81c876c15@tencent.com
+        - Link: https://lore.kernel.org/linux-mm/20261201192218.3cbb143406a2744a33e555ec@linux-foundation.org/
+    - cd879df1e490 "mm/mglru: fix the outdated can_swap field of the aging command"
       - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261203180253.2129141-1-usama.arif@linux.dev
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261203040003.16978-1-hanchuanhua802@gmail.com
+  - dropped commits
     - eb0770321f8e "mm/fake-numa: fix leak of the distance table copy on errors"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261202164612.1573222-1-rppt@kernel.org
@@ -51,1328 +348,449 @@
       - e8865f98380a "xarray: keep advancing after a concurrent sibling store (2/3)"
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/r/20261127222110.3755894-1-heyheyco@gmail.com
-    - 61e871c57cec "mm/secretmem: disable memfd_secret() if secretmem_init() fails"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261202113847.1412019-1-rppt@kernel.org
-    - d267a70239dd "mm/mglru: remove the unused scan_control argument of isolate_folio()"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261202135055.5703-1-hanchuanhua@xiaomi.com
-      - Link: https://lore.kernel.org/20261203022545.505520-1-hanchuanhua802@gmail.com
-    - 67f86eeb5eec "mm/maccess: check nmi_uaccess_okay() in user nofault helpers"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261201211926.3463573-1-jthoughton@google.com
-    - 32c5c24fa1f2 "mm/cma: fix handling of free ranges that cross 4G for multi-range areas"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261202113910.1412130-1-rppt@kernel.org
-    - series "mm/hugetlb: various fixes (2)", v2. (34)
-      - ed24ba30bb76 "mm/hugetlb: restore the reservation if vma_needs_reservation() fails (0/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://lore.kernel.org/20261203-hugetlb_fixes_2-v2-0-9bbeabb555d2@kernel.org
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-2-9bbeabb555d2@kernel.org
-      - 4717baadafdc "mm/hugetlb: restore the reservation when racing with another reservation (1/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-3-9bbeabb555d2@kernel.org
-      - d06c3ef64211 "mm/hugetlb: return the reservation to the subpool on error (2/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-4-9bbeabb555d2@kernel.org
-      - e6aa75438b03 "mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages() (3/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-5-9bbeabb555d2@kernel.org
-      - 18f412815ef4 "mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking (4/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-6-9bbeabb555d2@kernel.org
-      - 75b435389c1a "mm/hugetlb: wait for deferred frees before failing an allocation (8/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-10-9bbeabb555d2@kernel.org
-      - 7cd4daebf1a7 "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it (9/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-11-9bbeabb555d2@kernel.org
-      - ea28c3955492 "hugetlbfs: fix integer overflow when punching holes (12/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-14-9bbeabb555d2@kernel.org
-      - 3f47ca78e7ef "hugetlbfs: don't overflow the pseudo VMA address in fallocate() (15/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-17-9bbeabb555d2@kernel.org
-      - 2ae3ac543580 "hugetlbfs: don't overflow the end of the unmap range on 32-bit (16/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-18-9bbeabb555d2@kernel.org
-      - 49f587d56ba9 "hugetlbfs: correct the offset overflow comment (17/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://lore.kernel.org/r/20261203-hugetlb_fixes_2-v2-18-9bbeabb555d2@kernel.org
-        - Link: https://lore.kernel.org/r/sashiko-outbox-247741@kernel.org
-      - 1338a7abf3e9 "hugetlbfs: don't skip private VMAs when unmapping on truncation (20/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-21-9bbeabb555d2@kernel.org
-      - 195e1450310d "mm/hugetlb: serialize private faults with truncation (21/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
-      - 4221a59efdd1 "mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON (22/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-23-9bbeabb555d2@kernel.org
-      - f6fcb5162ab9 "hugetlbfs: zero all hugetlbfs-specific fields of new inodes (24/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-25-9bbeabb555d2@kernel.org
-      - 0f54ca243b67 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs (25/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-26-9bbeabb555d2@kernel.org
-      - f1c1b6bcc820 "mm/hugetlb_cgroup: charge faults to mm->owner (33/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-34-9bbeabb555d2@kernel.org
-  - changed commits
-    - f3866f9be23e "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-nonmm-unstable -> mm-unstable
-      - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
-      - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
-    - 6440a713d221 "mm/hugetlb_cgroup: prevent use-after-free during cgroup offlining"
-      - Authored by no role player, reviewed by no role player
-      - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-      - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-      - Link: https://lore.kernel.org/20261022022146.506005-1-4ncienth@gmail.com
-      - Link: https://lore.kernel.org/20261106060347.637480-1-4ncienth@gmail.com
-    - series "mm/vmalloc: Speed up ioremap, vmalloc and vmap with contiguous memory", v12. (10)
-      - e0fa732f5ec5 "arm64/vmalloc: allow arch_vmap_pte_range_map_size() to batch multiple CONT_PTE (4/10)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/20261107134953.748622-6-jiangwenxiaomi@gmail.com"
-        - Link: https://patch.msgid.link/20261107134953.748622-6-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-6-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-6-jiangwenxiaomi@gmail.com
-      - 5adcb8e74232 "mm/vmalloc: extract vmap_set_ptes() to consolidate PTE mapping logic (5/10)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/20261107134953.748622-7-jiangwenxiaomi@gmail.com"
-        - Link: https://patch.msgid.link/20261107134953.748622-7-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-7-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-7-jiangwenxiaomi@gmail.com
-      - 7aa93a4c79b2 "mm/vmalloc: extend page table walk to support larger page_shift sizes and eliminate page table rewalk (6/10)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com"
-        - Link: https://patch.msgid.link/20261107134953.748622-8-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com
-      - 1792d2eaa286 "mm-vmalloc-extend-page-table-walk-to-support-larger-page_shift-sizes-and-eliminate-page-table-rewalk-fix (7/10)"
-        - Authored by no role player, reviewed by nobody
-        - added "Cc: Wen Jiang <jiangwenxiaomi@gmail.com>"
-        - Link: https://patch.msgid.link/20261111030920.1297625-1-jiangwenxiaomi@gmail.com
-      - 47ea04747361 "mm/vmalloc: extract vm_shift() to consolidate mapping shift selection (8/10)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/20261107134953.748622-9-jiangwenxiaomi@gmail.com"
-        - Link: https://patch.msgid.link/20261107134953.748622-9-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-9-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-9-jiangwenxiaomi@gmail.com
-      - 2f894554bcf1 "mm/vmalloc: map contiguous pages in batches for vmap() if possible (9/10)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/20261107134953.748622-10-jiangwenxiaomi@gmail.com"
-        - added "Fixes: b944afc9d64d ("mm: add a VM_MAP_PUT_PAGES flag for vmap")"
-        - Link: https://patch.msgid.link/20261107134953.748622-10-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-10-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-10-jiangwenxiaomi@gmail.com
-    - 0fc6234ee5f8 "mm/vmalloc: align vm_area so vmap() can batch mappings"
-      - Authored by no role player, reviewed by no role player
-      - added "Link: : https://lore.kernel.org/20261107134953.748622-11-jiangwenxiaomi@gmail.com"
-      - Link: https://patch.msgid.link/20261107134953.748622-11-jiangwenxiaomi@gmail.com
-      - Link: : https://lore.kernel.org/20261107134953.748622-11-jiangwenxiaomi@gmail.com
-      - Link: : https://lore.kernel.org/20261107134953.748622-11-jiangwenxiaomi@gmail.com
-    - 82e906050f5f "selftests/mm: add UFFDIO_MOVE huge zeropage PMD regression test"
-      - Authored by no role player, reviewed by no role player
-      - added "[akpm@linux-foundation.org: read_pmd_pagesize() was renamed to pmd_psize()]"
-      - added "Cc: Mike Rapoport (Microsoft) <rppt@kernel.org>"
-      - added "Cc: Chris Down <chris@chrisdown.name>"
-      - Link: https://patch.msgid.link/avPOlMOmUdjPe5NJ@chrisdown.name
-    - a99c5f383fbe "selftests/mm: allocate nr_pages based on pmd size for uffd pmd_move tests"
-      - Authored by no role player, reviewed by nobody
-      - added "[akpm@linux-foundation.org: s/read_pmd_pagesize/pmd_size/]"
-      - Link: https://lore.kernel.org/20261113040045.1439391-1-jocolema@redhat.com
-      - Link: https://lore.kernel.org/all/20261103202049.499206-1-jocolema@redhat.com
-      - Link: : https://lore.kernel.org/38118330-5cd6-4f32-9098-a3d07cc7b3cf@linux.dev
-    - series "mm/damon: add paddr kunit and replace weird "same to" uses in design doc". (2)
-      - eed28e2ba302 "mm/damon/paddr: add KUnit tests for addr_unit conversion (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "[jm5905938@gmail.com: avoid truncation warning in high-address KUnit test]"
-        - added "Link: : https://patch.msgid.link/20261118-fix-damon-paddr-sparse-20261118-v1-1-3a0e943406d5@gmail.com"
-        - Link: : https://patch.msgid.link/20261118-fix-damon-paddr-sparse-20261118-v1-1-3a0e943406d5@gmail.com
-        - Link: https://lore.kernel.org/20261116151057.81692-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261116151057.81692-2-sj@kernel.org
-    - series "mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio", v2. (2)
-      - d1cdff227b2a "mm/memory-failure: don't unpoison a leaked raw_hwp_unreliable folio (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "[akpm@linux-foundation.org: add a unpoison_pr_info message. per Miaohe]"
-        - Link: https://lore.kernel.org/20261103-hugetlb-hwpoison-leak-v2-0-98085750c145@columbia.edu
-        - Link: https://patch.msgid.link/20261103-hugetlb-hwpoison-leak-v2-1-98085750c145@columbia.edu
-        - Link: https://lore.kernel.org/all/20261102024910.31486-3-kaitao.cheng@linux.dev/ [1]
-    - 76ffc2bf8d9b "mm/hugetlb: account temporary folios separately"
-      - Authored by no role player, reviewed by a maintainer
-      - added "[david@kernel.org: fix boot issue]"
-      - added "Link: : https://patch.msgid.link/45997a78-95bd-4e50-b433-f64237f9ec1a@kernel.org"
-      - Link: : https://patch.msgid.link/45997a78-95bd-4e50-b433-f64237f9ec1a@kernel.org
-      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-4-4dd9e94ea9ac@kernel.org
-      - Link: : https://lore.kernel.org/179490324902.482102.8381563244741940633.b4-reply@b4
-    - f7721b29db42 "mm/hugetlb: serialize page-cache allocations with truncation"
-      - Authored by no role player, reviewed by no role player
-      - added "[david@kernel.org: update documented locking order in mm/rmap.c]"
-      - added "Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org"
-      - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
-      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
-    - 1592935e60fe "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
-      - Authored by no role player, reviewed by nobody
-      - added "[akpm@linux-foundation.org: use tlb_can_delay_rmap() when unmapping]"
-      - added "[akpm@linux-foundation.org: pass false to __tlb_remove_page_size()]"
-      - added "Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org"
-      - added "Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org"
-      - Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-      - Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-    - c9b750ca6a16 "mm: vmstat_kunit: add synthetic benchmark for mm stats"
-      - Authored by no role player, reviewed by no role player
-      - added "[akpm@linux-foundation.org: avoid sparse warning in vm event cleanup]"
-      - added "Link: : https://lore.kernel.org/r/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com"
-      - Link: : https://lore.kernel.org/r/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com
-      - Link: https://patch.msgid.link/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com
-    - e63930c9d987 "alloc_tag: use __ prefixed ELF section names"
-      - Authored by no role player, reviewed by a maintainer
-      - added "Acked-by: Suren Baghdasaryan <surenb@google.com>"
-      - dropped "Cc: Suren Baghdasaryan <surenb@google.com>"
-      - Link: https://patch.msgid.link/20261119170353.1835737-2-ardb%2Bgit@google.com
-    - series "mm/damon: various improvements/cleanups for code, tests and comments". (7)
-      - 52499032eacb "mm/damon/vaddr: implement sz_filter_passed for migrate_{hot,cold} action (2/7)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/b3c2c706-03fc-4f10-9a71-4afb213d0901@kylinos.cn"
-        - added "Tested-by: Enze Li <lienze@kylinos.cn>"
-        - added "Reviewed-by: Enze Li <lienze@kylinos.cn>"
-        - Link: https://patch.msgid.link/20261129191416.92575-4-sj@kernel.org
-        - Link: : https://lore.kernel.org/b3c2c706-03fc-4f10-9a71-4afb213d0901@kylinos.cn
-    - 153ba4fa457f "mm/page_owner: document shell usage of page_owner filters"
-      - Authored by no role player, reviewed by no role player
-      - added "Acked-by: Vlastimil Babka (SUSE) <vbabka@kernel.org>"
-      - dropped "Cc: Vlastimil Babka <vbabka@kernel.org>"
-      - Link: https://patch.msgid.link/20261126-page_owner_filter_shell-v1-1-cbbcff2fcb08@igalia.com
-    - series "mm/userfaultfd: fixes for unmap and fork events". (2)
-      - 037284a3e775 "mm/userfaultfd: account memory allocated for unmap events (0/2)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/axCm0wXyMbYOTHys@chrisdown.name"
-        - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-        - added "Tested-by: Chris Down <chris@chrisdown.name>"
-        - Link: https://lore.kernel.org/20261129-fixes-uffd-fork-acct-v1-0-f39cc449d92c@kernel.org
-        - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-1-f39cc449d92c@kernel.org
-        - Link: : https://lore.kernel.org/axCm0wXyMbYOTHys@chrisdown.name
-      - 80516f22d321 "mm/userfaultfd: drop fork context reference outside event_wqh.lock (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/axCm1YqglJLIJp2r@chrisdown.name"
-        - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-        - added "Tested-by: Chris Down <chris@chrisdown.name>"
-        - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-2-f39cc449d92c@kernel.org
-        - Link: : https://lore.kernel.org/axCm1YqglJLIJp2r@chrisdown.name
-    - series "mm: fix memcg_data reads during a THP split". (2)
-      - a14cc75ba1f1 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - added "[akpm@linux-foundation.org: update comment, per Zi]"
-        - added "Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com"
-        - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
-        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
-        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
-        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-      - 961ee5459f08 "mm/page_owner: also check PageTail before reading memcg_data (1/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
-    - 6df7188ba522 "mm/bpf: always flush memcg stats when explicitly requested"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
-      - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
-    - c0a47bf148a3 "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261130064652.184634-1-zelin.deng@linux.alibaba.com
-    - series "mm: AI-generated fixes for coda, madvise, mprotect and PAGEMAP_SCAN". (4)
-      - 9d66476f4418 "coda: never point a file's f_mapping at a container's mapping (0/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261127-mlock-madvise-mprotect-ai-fixes-v1-0-e46b2b1eb435@kernel.org
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-1-e46b2b1eb435@kernel.org
-        - Link: : https://lore.kernel.org/aw2EjGyP_g-VGVGf@gremlin
-      - 3dac374729e7 "mm/madvise: don't declare OOM for MADV_WILLNEED swapin (1/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-2-e46b2b1eb435@kernel.org
-      - 1cf43a701170 "mm/mprotect: fix unpaired notifier start at address 0 (2/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-3-e46b2b1eb435@kernel.org
-      - 2d4c8dd02e89 "fs/proc/task_mmu: write-protect only with ptrace attach (3/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-4-e46b2b1eb435@kernel.org
-    - bf8e868b9906 "mm/secretmem: keep locked memory accounting until inode eviction"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/179600882107.30666.13893484586058179051.c113-v4-resend@gmail.com
-    - 353c688fb8ed "mm/hmm: fix premature -EBUSY in hmm_range_fault_unlocked_timeout()"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - added "Reviewed-by: Alistair Popple <apopple@nvidia.com>"
-      - Link: https://patch.msgid.link/20261201130627.3544416-2-nitin.r.gote@intel.com
-    - series "zram: a set of trivial code cleanups and tweaks". (7)
-      - 2f779bd32df1 "zram: allocate comp only if it is supported (0/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261201090703.1040645-1-senozhatsky@chromium.org
-        - Link: https://patch.msgid.link/20261201090703.1040645-2-senozhatsky@chromium.org
-      - ade7236acb20 "zram: validate level before allocation in zstd_setup_params() (1/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201090703.1040645-3-senozhatsky@chromium.org
-      - dc39bca2ee86 "zram: defer wb_ctl allocation in writeback_store() (2/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201090703.1040645-4-senozhatsky@chromium.org
-      - 715f71faa86b "zram: remove out label in recompress_store() (3/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201090703.1040645-5-senozhatsky@chromium.org
-      - 362cb7ca6386 "zram: create debugfs dir after register_blkdev() in zram_init() (4/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201090703.1040645-6-senozhatsky@chromium.org
-      - 7217344a1566 "zram: respect 80-cols limit in zram_meta_alloc() (5/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201090703.1040645-7-senozhatsky@chromium.org
-      - 8406994d64b5 "zram: rename mark_idle() to mark_slots_idle() (6/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201090703.1040645-8-senozhatsky@chromium.org
-    - series "mm: Simplify HugeTLB vmemmap optimization code", v2. (6)
-      - 7f987b88a96c "mm/hugetlb_vmemmap: remove the vmemmap savings boot message (0/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261201095840.3034368-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261201095840.3034368-2-songmuchun@bytedance.com
-      - a08d2af99e07 "mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers (1/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201095840.3034368-3-songmuchun@bytedance.com
-      - 8a5eb945e6b8 "mm/hugetlb_vmemmap: drop the redundant hstate argument (2/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201095840.3034368-4-songmuchun@bytedance.com
-      - d870386fdb35 "mm/hugetlb_vmemmap: open-code free_vmemmap_page() (3/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201095840.3034368-5-songmuchun@bytedance.com
-      - 8e3db835600d "mm/hugetlb_vmemmap: drop obsolete restore refcount warning (4/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201095840.3034368-6-songmuchun@bytedance.com
-      - 6f9d0df23335 "mm/vmemmap-optimization: centralize the vmemmap optimization support check (5/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261201095840.3034368-7-songmuchun@bytedance.com
-    - series "mm: continue vma_flags_t conversion", v2. (11)
-      - fcdf52d86d80 "fs/coredump: convert vma_dump_size() to use vma_flags_t (4/11)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
-        - added "Reviewed-by: Christian Brauner <brauner@kernel.org>"
-        - dropped "Cc: Barry Song <baohua@kernel.org>"
-        - dropped "Cc: Christian Brauner <brauner@kernel.org>"
-        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-5-bf3fade93064@kernel.org
-    - series "mm/hugetlb: various fixes (2)", v2. (34)
-      - 3bbf0eb6e474 "mm/hugetlb: always mark new page cache folios migratable (5/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-7-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-3-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-7-9bbeabb555d2@kernel.org
-      - f90f9f822b2e "mm/memfd: mark new hugetlb folios migratable (6/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-8-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-4-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-8-9bbeabb555d2@kernel.org
-      - 88d3767c1276 "mm/hugetlb: free surplus folios of other nodes on free (7/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-9-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: : https://lore.kernel.org/411be3f3-4b35-4bd2-bacc-af5596aa98b3@kylinos.cn"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-5-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-9-9bbeabb555d2@kernel.org
-      - dcbb277393c7 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (10/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-12-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-2-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-12-9bbeabb555d2@kernel.org
-      - 6b45d93cd5c1 "fs/proc/task_mmu: don't clear VM_SOFTDIRTY on hugetlb VMAs (11/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-13-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-18-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-13-9bbeabb555d2@kernel.org
-      - 996305ff6030 "hugetlbfs: don't zero poisoned pages in a hole punch (13/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-15-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-7-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-15-9bbeabb555d2@kernel.org
-      - 2dbf5e49b799 "hugetlbfs: fix deadlock between hole punching and memory failure (14/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org"
-        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-6-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org
-      - 65791346458f "hugetlbfs: recheck the vma range after the lock wait (18/34)"
-        - Authored by no role player, reviewed by nobody
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-19-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-8-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-19-9bbeabb555d2@kernel.org
-      - 7942af6a4b69 "mm/hugetlb: don't zap non-present entries when unmapping a folio (19/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-20-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-9-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-20-9bbeabb555d2@kernel.org
-      - 897179009953 "hugetlbfs: seal SHM_HUGETLB files against growth (23/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-24-9bbeabb555d2@kernel.org"
-        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-17-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-24-9bbeabb555d2@kernel.org
-      - 3f2ff75ab0f1 "mm/hugetlb: only check PMD table sharing for PMD-sized folios (26/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-27-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-10-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-27-9bbeabb555d2@kernel.org
-      - 5c4c139890e9 "mm/migrate: check hugetlb PMD sharing in move_pages() (27/34)"
-        - Authored by no role player, reviewed by nobody
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-28-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-11-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-28-9bbeabb555d2@kernel.org
-      - 7b587e5c701c "mm/hugetlb: don't share page tables of a VMA during mprotect() (28/34)"
-        - Authored by no role player, reviewed by nobody
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-29-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-12-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-29-9bbeabb555d2@kernel.org
-      - 76490baa49bc "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (29/34)"
-        - Authored by no role player, reviewed by nobody
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-30-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-13-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-30-9bbeabb555d2@kernel.org
-      - 544f389df659 "mm/hugetlb: count migration entries at fork and unmap (30/34)"
-        - Authored by no role player, reviewed by nobody
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-14-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org
-      - 31dc6735a079 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (31/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-32-9bbeabb555d2@kernel.org"
-        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-15-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-32-9bbeabb555d2@kernel.org
-      - 75ff074f4043 "mm/hugetlb_cgroup: track in-use folios per cgroup (32/34)"
-        - Authored by no role player, reviewed by nobody
-        - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-33-9bbeabb555d2@kernel.org"
-        - added "Cc: Peter Xu <peterx@redhat.com>"
-        - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-        - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-        - added "Cc: Sasha Levin <sashal@kernel.org>"
-        - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-        - added "Cc: Mel Gorman <mgorman@suse.de>"
-        - added "Cc: Joern Engel <joern@lazybastard.org>"
-        - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-        - added "Cc: Mina Almasry <almasrymina@google.com>"
-        - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-        - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-        - added "Cc: Barry Song <baohua@kernel.org>"
-        - added "Cc: Andy Whitcroft <apw@canonical.com>"
-        - added "Cc: Christian Brauner <brauner@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-16-db27fd2f71a8@kernel.org"
-        - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-        - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-        - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-        - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-        - dropped "Cc: Joern Engel <joern@logfs.org>"
-        - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-        - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-        - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-        - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-        - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-        - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-        - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-        - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-        - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-        - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-33-9bbeabb555d2@kernel.org
-    - 7b5a8ef48673 "mm/hugetlb: resolve protnone faults without a uffd bit"
-      - Authored by no role player, reviewed by no role player
-      - added "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-35-9bbeabb555d2@kernel.org"
-      - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-      - added "Cc: Peter Xu <peterx@redhat.com>"
-      - added "Cc: Aneesh Kumar K.V <aneesh.kumar@kernel.org>"
-      - added "Cc: Axel Rasmussen <axelrasmussen@google.com>"
-      - added "Cc: Sasha Levin <sashal@kernel.org>"
-      - added "Cc: Hongbo Li <lihongbo22@huawei.com>"
-      - added "Cc: Mel Gorman <mgorman@suse.de>"
-      - added "Cc: Joern Engel <joern@lazybastard.org>"
-      - added "Cc: Davidlohr Bueso <dave@stgolabs.net>"
-      - added "Cc: Mina Almasry <almasrymina@google.com>"
-      - added "Cc: Steven Rostedt <rostedt@goodmis.org>"
-      - added "Cc: Oscar Salvador <osalvador@kernel.org>"
-      - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
-      - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
-      - added "Cc: Barry Song <baohua@kernel.org>"
-      - added "Cc: Andy Whitcroft <apw@canonical.com>"
-      - added "Cc: Christian Brauner <brauner@kernel.org>"
-      - dropped "Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-20-db27fd2f71a8@kernel.org"
-      - dropped "Cc: Mel Gorman <mel@csn.ul.ie>"
-      - dropped "Cc: Daehyeon Ko <4ncienth@gmail.com>"
-      - dropped "Cc: Ackerley Tng <ackerleytng@google.com>"
-      - dropped "Cc: Dave McCracken <dave.mccracken@oracle.com>"
-      - dropped "Cc: Joern Engel <joern@logfs.org>"
-      - dropped "Cc: Andy Whitcroft <apw@shadowen.org>"
-      - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-      - dropped "Cc: Aneesh Kumar K.V <aneesh.kumar@linux.vnet.ibm.com>"
-      - dropped "Cc: KAMEZAWA Hiroyuki <kamezawa.hiroyu@jp.fujitsu.com>"
-      - dropped "Cc: Kenneth W Chen <kenneth.w.chen@intel.com>"
-      - dropped "Cc: Oscar Salvador <osalvador@suse.de>"
-      - dropped "Cc: Sasha Levin <sasha.levin@oracle.com>"
-      - dropped "Cc: Wanpeng Li <liwanp@linux.vnet.ibm.com>"
-      - dropped "Cc: Adam Litke <agl@us.ibm.com>"
-      - dropped "Cc: luojiajun <luojiajun3@huawei.com>"
-      - dropped "Cc: Josef Bacik <josef@toxicpanda.com>"
-      - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-35-9bbeabb555d2@kernel.org
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
-      - 9d912926df17 "mm/memcontrol: allow update of LRU statistic without holding LRU lock (0/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://lore.kernel.org/20261204-mglru-fg-v8-0-64f81c876c15@tencent.com"
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-1-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-2-5965a96d86d0@tencent.com"
-        - Link: https://lore.kernel.org/20261204-mglru-fg-v8-0-64f81c876c15@tencent.com
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-1-64f81c876c15@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/387237c3-c2f8-4782-9ba6-481f459cf7f2@linux.dev/
-        - Link: https://lore.kernel.org/20261029204157.117879-1-joannelkoong@gmail.com [1]
-      - 86efbfbfdb31 "mm/memcontrol: avoid potential counter leak when reparenting local stats (1/19)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-3-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com
-      - 8c7c61ef4702 "mm/memcg: add folio-based lruvec live helper (2/19)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-3-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-5-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-3-64f81c876c15@tencent.com
-      - b1a933092701 "mm/mglru: rename the generation offset in lru_gen_folio_seq() (3/19)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-4-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-1-5965a96d86d0@tencent.com"
-        - dropped "Link: https://lore.kernel.org/20261202-mglru-fg-v7-0-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-4-64f81c876c15@tencent.com
-      - 8a13b5aa2e28 "mm/mglru: make generation page counters atomic (4/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-5-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-4-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-5-64f81c876c15@tencent.com
-      - 0e1f0368e973 "mm/mglru: skip the flags cmpxchg when nothing changes (5/19)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-6-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-6-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-6-64f81c876c15@tencent.com
-      - 9c6f463518fe "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-7-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com
-      - 7a0cd048ea9e "mm/mglru: make folio lru referenced times count a generic API (7/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-8-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-8-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-8-64f81c876c15@tencent.com
-      - 26d0aedd13e8 "mm/mglru: move add/del LRU size accounting out of lru_gen_update_size() (8/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-9-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-9-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-9-64f81c876c15@tencent.com
-      - 6ea115146911 "mm/mglru, gup: mark folios referenced via a fast helper (9/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://lore.kernel.org/linux-mm/20261201192218.3cbb143406a2744a33e555ec@linux-foundation.org/"
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-10-64f81c876c15@tencent.com"
-        - added "Tested-by: Andrew Morton <akpm@linux-foundation.org>"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-10-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-10-64f81c876c15@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/20261201192218.3cbb143406a2744a33e555ec@linux-foundation.org/
-      - 9d31744a7df1 "mm/mglru, smaps: convert to LRU refs based operations for MGLRU (10/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-11-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-11-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-11-64f81c876c15@tencent.com
-      - 6633f9191efd "mm/damon: convert to LRU refs based operations for MGLRU (11/19)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-12-64f81c876c15@tencent.com"
-        - added "Reviewed-by: SJ Park <sj@kernel.org>"
-        - added "Reviewed-by: Lian Wang <lianux.mm@gmail.com>"
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-12-5965a96d86d0@tencent.com"
-        - dropped "Cc: wang lian <lianux.mm@gmail.com>"
-        - dropped "Cc: SJ Park <sj@kernel.org>"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-12-64f81c876c15@tencent.com
-      - 72f91dbd38d7 "mm/khugepaged: convert to LRU refs based operations for MGLRU (12/19)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-13-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-13-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-13-64f81c876c15@tencent.com
-      - 48b1cc55776b "mm/madvise: adapt for LRU refs based operations for MGLRU (13/19)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-14-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-14-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-14-64f81c876c15@tencent.com
-      - 10bcc33c9544 "mm: factor out folio_mark_accessed_vma() (14/19)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-15-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-15-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-15-64f81c876c15@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - 138d120db6a5 "mm/huge_memory: mark folio as accessed more accurately on split (15/19)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-16-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-16-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-16-64f81c876c15@tencent.com
-      - 2d0477c93779 "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-17-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com
-      - 0f0d3114e14d "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com
-      - 956ea643e709 "mm/mglru: make folio_inc_lru_refs lruvec lockless (18/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-19-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-19-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-19-64f81c876c15@tencent.com
-    - series "mm: multi-gen LRU: reduce memcg rotation overhead", v4. (5)
-      - c729ab38bcc7 "include/linux/rculist_nulls: add hlist_nulls_add_behind_last_rcu() (0/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261123135200.4086519-1-max.kellermann@ionos.com
-        - Link: https://patch.msgid.link/20261123135200.4086519-2-max.kellermann@ionos.com
-      - 0981175edf43 "mm/vmscan: move code to lru_gen_{add,del}_memcg() (1/5)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261123135200.4086519-3-max.kellermann@ionos.com
-      - 8185692a7a65 "mm/mglru: cache the last memcg node, make tail insertion constant time (2/5)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
-      - 40b814c805be "mm/mglru: avoid redundant rotations of young memcgs (3/5)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261123135200.4086519-5-max.kellermann@ionos.com
-      - aed592b885fa "mm/mglru: reschedule between memcg reclaim attempts (4/5)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261123135200.4086519-6-max.kellermann@ionos.com
-    - ddc01e98165f "mm/hugetlb: serialize subpool release with folio reserve restoration"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261125-hugetlb-subpool-release-v1-1-7398c24d09b0@gmail.com
-  - dropped commits
-    - 56d6a9c133ad "mm: kmemleak: serialize disable-time cleanup"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com
-    - e564f61149ac "selftests-mm-add-uffdio_move-huge-zeropage-pmd-regression-test-fix"
-      - Authored by a maintainer, reviewed by nobody
-    - 0eeae2d93f6f "selftests-mm-allocate-nr_pages-based-on-pmd-size-for-uffd-pmd_move-tests-fix"
-      - Authored by a maintainer, reviewed by nobody
-    - series "mm/damon: add paddr kunit and replace weird "same to" uses in design doc". (2)
-      - 5c1a3ea8e59a "mm/damon/paddr: avoid truncation warning in high-address KUnit test (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261118-fix-damon-paddr-sparse-20261118-v1-1-3a0e943406d5@gmail.com
-    - series "mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio", v2. (2)
-      - 260a12344452 "mm-memory-failure-dont-unpoison-a-leaked-raw_hwp_unreliable-folio-fix (1/2)"
-        - Authored by a maintainer, reviewed by nobody
-    - 0ebf3ad072f7 "mm-hugetlb-account-temporary-folios-separately-fix"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/45997a78-95bd-4e50-b433-f64237f9ec1a@kernel.org
-    - dacd1fc695f4 "fixup: mm/hugetlb: serialize page-cache allocations with truncation"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
-    - d5061368c816 "mm/hugetlb: use tlb_can_delay_rmap() when unmapping"
-      - Authored by a maintainer, reviewed by nobody
-      - Link: https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-    - ed4cb59d9fe8 "mm/huge_memory: pass false to __tlb_remove_page_size()"
-      - Authored by a maintainer, reviewed by nobody
-      - Link: https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-    - 60059ba3d543 "mm/vmstat_kunit: avoid sparse warning in vm event cleanup"
-      - Authored by a maintainer, reviewed by nobody
-      - Link: https://lore.kernel.org/r/21183f5b-2697-cbe6-6370-dbd27c5e2b60@google.com
-    - 352aa6b843b3 "mm: prevent pre-content bypass through mremap and remap_file_pages"
-      - Authored by a maintainer, reviewed by nobody
-    - series "mm/hugetlb: various fixes (2)". (19)
-      - 3dc24789ed56 "RFC: mm/hugetlb_cgroup: charge faults to mm->owner (18/19)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-21-db27fd2f71a8@kernel.org
-- mm-new: 51 -> 14 commits
-  - series: 6 (43) -> 4 (11)
-    - no role, nobody: 0 -> 1 commits
-    - no role, no role : 17 -> 4 commits
-    - no role, reviewer: 10 -> 2 commits
-    - no role, maintainer: 5 -> 2 commits
-    - maintainer, nobody: 9 -> 4 commits
-    - maintainer, no role : 8 -> 1 commits
-    - maintainer, reviewer: 2 -> 0 commits
+- mm-new: 14 -> 24 commits
+  - series: 4 (11) -> 6 (19)
+    - no role, nobody: 1 -> 6 commits
+    - no role, no role : 4 -> 5 commits
+    - no role, reviewer: 2 -> 0 commits
+    - no role, maintainer: 2 -> 5 commits
+    - maintainer, nobody: 4 -> 7 commits
+    - maintainer, no role : 1 -> 1 commits (no change)
   - new commits
-    - b0914fafb059 "mm/mglru: fix the outdated can_swap field of the aging command"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261203040003.16978-1-hanchuanhua802@gmail.com
-    - series "mm/damon: cleanup memcg_path_leak selftest and fix DAMON_RECLAIM age_ms". (2)
-      - 745bfd73d158 "selftests/damon/sysfs_memcg_path_leak: use common check_dependencies() (0/2)"
+    - series "mm/damon: treat DAMOS core filters as a primary target selection method", v3. (3)
+      - 3c585f6a7c9a "mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests (0/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://lore.kernel.org/20261204234637.93274-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261204234637.93274-2-sj@kernel.org
+      - fe184ba6bfe1 "mm/damon/core: apply damos core filter in __damos_valid_target() (1/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261204234637.93274-3-sj@kernel.org
+      - fc1830c262c4 "mm/damon/api: clarify node_eligible_mem_bp is access pattern-eligible (2/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261204234637.93274-4-sj@kernel.org
+    - b64b6e9e23b4 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
+    - series "memcg: fix memcg stat updates made in NMI". (2)
+      - 01e8accd4407 "memcg: add NMI stat deltas before marking the css updated (0/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://lore.kernel.org/20261204215709.4129739-1-shakeel.butt@linux.dev
+        - Link: https://patch.msgid.link/20261204215709.4129739-2-shakeel.butt@linux.dev
+      - 5b54d5851f8f "memcg: make memcg_uncharge_kmem() NMI safe (1/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261204215709.4129739-3-shakeel.butt@linux.dev
+    - series "mm: memcg: fix memory.high allocator throttling", v2. (2)
+      - 0458c5dab8a8 "mm: memcg: fix zero throttle delay on 32-bit kernels (0/2)"
         - Authored by no role player, reviewed by a maintainer
-        - Link: https://lore.kernel.org/20261203153215.733163-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261203153215.733163-2-sj@kernel.org
-      - ff1b9781dfe4 "mm/damon/reclaim: use age_ms filter for min_age (1/2)"
+        - Link: https://lore.kernel.org/cover.1796367145.git.zhuhui@kylinos.cn
+        - Link: https://patch.msgid.link/1ef1fa130f9bd4a94bf92335486729f05034c30d.1796367145.git.zhuhui@kylinos.cn
+      - cd5a558a5762 "mm: memcg: fix memory.high throttle lost to u64 overflow (1/2)"
         - Authored by no role player, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261203153215.733163-3-sj@kernel.org
-        - Link: https://lore.kernel.org/20261121015324.83753-1-sj@kernel.org [1]
-    - series "mm: kmemleak: fix the disable-time cleanup races". (3)
-      - 9fb4f9c47b71 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup (0/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
-        - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
-        - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
-        - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
-      - 59f4e1914a4e "mm: kmemleak: do not hex dump objects once free tracking has stopped (1/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
-      - d5d0f7dd085d "mm: kmemleak: annotate the lockless accesses to the enable flags (2/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
-    - series "mm/damon: aware attr-only mode in DAMOS quota region selection". (2)
-      - 1a34c06aef61 "mm/damon/core: expose damon_has_probe_weights() (0/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - Link: https://lore.kernel.org/20261203151352.731319-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261203151352.731319-2-sj@kernel.org
-      - 0c968edd9b97 "mm/damon/ops-common: use probe hits weighted sum in damon_hot_score() (1/2)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203151352.731319-3-sj@kernel.org
-    - 6e3b91f4235d "mm: use softleaf_migration_mkreadable() in change_protection()"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
-    - series "userfaultfd: fixes for sashiko reports", v2. (4)
-      - 2cd3c587a520 "userfaultfd: write-lock the VMA before clearing its uffd state (0/4)"
+        - Link: https://patch.msgid.link/32198723709067dfefc0d7048e03586a25714453.1796367145.git.zhuhui@kylinos.cn
+        - Link: https://lore.kernel.org/all/20260818012115.65838-1-husong@kylinos.cn/
+        - Link: https://lore.kernel.org/all/20261029073857.974-1-zhangjiao2@cmss.chinamobile.com/
+    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
+      - 2e7f3781a5eb "mm: list_lru: index per-memcg lists by memory CSS ID (0/4)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261203-fixes-uffd-sashiko-v2-0-308ce557a7b6@kernel.org
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-1-308ce557a7b6@kernel.org
-      - 57572586596a "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty (1/4)"
+        - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
+        - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/lkml/20260904033503.4067283-1-qinyuntan@linux.alibaba.com/ [1]
+        - Link: https://sashiko.dev/#/patchset/20260904033503.4067283-1-qinyuntan@linux.alibaba.com [2]
+        - Link: https://lore.kernel.org/lkml/20260910080722.3961351-1-qinyuntan@linux.alibaba.com/ [3]
+        - Link: https://lore.kernel.org/lkml/arNK64PxTXbVEhis@gourry-fedora-PF4VCD3F/ [4]
+        - Link: https://lore.kernel.org/lkml/20260907110111.2286932-1-qinyuntan@linux.alibaba.com/ [5]
+        - Link: https://lore.kernel.org/lkml/20261013031221.1997194-1-qinyuntan@linux.alibaba.com/ [6]
+        - Link: https://lore.kernel.org/lkml/20261120191122.f31167fc1c987196e5a0b86b@linux-foundation.org/ [7]
+      - e865dccdbcb1 "mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus (1/4)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
-      - 23ebb76fc478 "userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty (2/4)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-3-308ce557a7b6@kernel.org
-      - d0d65ff2e433 "selftests/mm: free the test context when uffd_test_ctx_init() fails (3/4)"
+        - Link: https://patch.msgid.link/20261123105334.2524066-3-qinyuntan@linux.alibaba.com
+      - f5927299b626 "mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker (2/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261123105334.2524066-4-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/all/ah9PGv12mqai84ES@cmpxchg.org/
+        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
+      - 8fd1c03ed504 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB (3/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
+    - series "selftests/mm: run all hugetlb cgroup reservation tests". (4)
+      - 05a42bb3e4d7 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail (0/4)"
         - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-4-308ce557a7b6@kernel.org
-  - changed commits
+        - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
+        - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
+      - cf6e50e4e4a0 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh (1/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-2-e88105afc12a@gmail.com
+      - 7576f65d736a "selftests/mm: restore hidden hugetlb reservation scenarios (2/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-3-e88105afc12a@gmail.com
+      - 644d72f02419 "selftests/mm: fix and enable the multiple cgroups hugetlb tests (3/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-4-e88105afc12a@gmail.com
+    - 7d22ed37c147 "mm/memory-failure: fix races when handling free HugeTLB folios"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
+      - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
+    - b5f1a6b5b6c7 "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
+      - Authored by a maintainer, reviewed by no role player
+    - 2ba64733be33 "mm: list_lru: fix XArray node leak at destroy"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204173929.2355221-1-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXizDYakr9fde5J@chrisdown.name
+    - 94a80710182d "mm: list_lru: charge per-memcg lists and XArray nodes"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
+    - series "mm: mincore() and MADV_WILLNEED on swapped-out large shmem folios". (4)
+      - 42ab8ac62bdb "selftests/mincore: test swapped-out large tmpfs folios (0/4)"
+        - Authored by no role player, reviewed by nobody
+      - 420c95ab5b2d "selftests/mm: test MADV_WILLNEED on a swapped-out large tmpfs folio (1/4)"
+        - Authored by a maintainer, reviewed by nobody
+      - 91e86071c21c "mm/mincore: check each page's own swap slot in a large shmem entry (2/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261206042154.2023282-1-hang.zhengyang1010@gmail.com
+      - 7591a647c7f3 "mm/madvise: make MADV_WILLNEED read all of a large shmem swap entry (3/4)"
+        - Authored by a maintainer, reviewed by nobody
+  - dropped commits
     - 4c347f7f3df6 "mm/compaction: annotate data race for zone->free_area[order].nr_free"
       - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-new
       - Link: https://patch.msgid.link/20261102081919.80625-1-hui.zhu@linux.dev
-  - dropped commits
-    - series "mm: fix memcg_data reads during a THP split". (2)
-      - 99dc48d89cff "mm/huge_memory: explain memcg_data ordering during a folio split (1/2)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
-    - 2a5248ecbf79 "mm/compaction: do not skip the free scanner's periodic lock drop"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261116125746.2897395-1-kas@kernel.org
-    - 1a7610248a38 "mm/zsmalloc: remove shrinker"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/18ed2967f99a2eff.3137322e32332e3235332e313736.2c2157.0000sendgmr@google.com
-      - Link: https://lore.kernel.org/cover.1786003779.git.xueyuan.chen@vivo.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-nonmm-unstable: 210 -> 219 commits
-  - series: 21 (114) -> 23 (121)
-    - no role, nobody: 63 -> 69 commits
-    - no role, no role : 50 -> 52 commits
+- mm-nonmm-unstable: 219 -> 237 commits
+  - series: 23 (121) -> 26 (135)
+    - no role, nobody: 69 -> 76 commits
+    - no role, no role : 52 -> 52 commits (no change)
     - no role, reviewer: 11 -> 11 commits (no change)
-    - no role, maintainer: 20 -> 21 commits
-    - maintainer, nobody: 66 -> 66 commits (no change)
+    - no role, maintainer: 21 -> 22 commits
+    - reviewer, nobody: 0 -> 4 commits
+    - reviewer, no role : 0 -> 1 commits
+    - reviewer, maintainer: 0 -> 2 commits
+    - maintainer, nobody: 66 -> 69 commits
   - new commits
-    - 686bdf120488 ".mailmap: add entry for Kavita Kavita"
+    - 803182b5a9b5 "mailmap: map all Icenowy Zheng's mail addresses"
       - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261203061721.2486193-1-kavita.kavita@oss.qualcomm.com
-    - 1f409f1bc062 "checkpatch: externalize function-like type macros"
+      - Link: https://patch.msgid.link/20261206091128.1650809-1-zhengxingda@iscas.ac.cn
+    - 8bce3267c2c1 "lib/list_sort: drop stale reference to plug_ctx_cmp()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261204174342.78390-1-jun930436@gmail.com
+    - series "percpu_ref: make gets, puts and releases NMI safe". (2)
+      - 69b0369eb92f "percpu_ref: make get and put NMI safe where this_cpu ops are not (0/2)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261204224016.325944-1-shakeel.butt@linux.dev
+        - Link: https://patch.msgid.link/20261204224016.325944-2-shakeel.butt@linux.dev
+      - 02fb9a5572cc "percpu_ref: defer the release function when the last put is in NMI (1/2)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261204224016.325944-3-shakeel.butt@linux.dev
+    - series "migrate ocfs2 DIO from buffer_head to iomap", v18. (10)
+      - 93ce865145a2 "ocfs2: add new ocfs2_map_blocks() to introduce iomap feature (0/10)"
+        - Authored by a reviewer, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261205143959.704982-1-joseph.qi@linux.alibaba.com
+        - Link: https://patch.msgid.link/20261205143959.704982-2-joseph.qi@linux.alibaba.com
+      - 0be0aa6c626f "ocfs2: switch DIO read path from buffer_head to iomap (1/10)"
+        - Authored by a reviewer, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261205143959.704982-3-joseph.qi@linux.alibaba.com
+      - d7d0204290c0 "ocfs2: add ocfs2_get_clusters_uncached() (2/10)"
+        - Authored by a reviewer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261205143959.704982-4-joseph.qi@linux.alibaba.com
+      - 1313f303a5c8 "ocfs2: refactor ocfs2_lock_allocators() and add a dio variant (3/10)"
+        - Authored by a reviewer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205143959.704982-5-joseph.qi@linux.alibaba.com
+      - b8d4538d8ecb "ocfs2: record the fsync transaction when CoW makes clusters writable (4/10)"
+        - Authored by a reviewer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205143959.704982-6-joseph.qi@linux.alibaba.com
+      - 139f56b0fdd8 "ocfs2: rework the direct write context for multi-cluster mappings (5/10)"
+        - Authored by a reviewer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205143959.704982-7-joseph.qi@linux.alibaba.com
+      - 35401eac8ca2 "ocfs2: switch dio write path from buffer_head to iomap (6/10)"
+        - Authored by a reviewer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205143959.704982-8-joseph.qi@linux.alibaba.com
+      - 43ba1bbdebbe "ocfs2: keep sub-page overwrites of written blocks on direct I/O (7/10)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205143959.704982-9-joseph.qi@linux.alibaba.com
+      - dd7230ad1b6a "ocfs2: write the dio zeroed head/tail buffers out before completion (8/10)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205143959.704982-10-joseph.qi@linux.alibaba.com
+      - f0a793ed7f15 "ocfs2: make buffered writes wait for in-flight direct writes (9/10)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205143959.704982-11-joseph.qi@linux.alibaba.com
+    - 77501dd4a991 "lib/tests: add KUnit tests for generic radix trees"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261205-genradix-kunit-v1-1-c8ca8001a982@gmail.com
+    - series "lib/btree: fix two bugs with key 0". (2)
+      - 02a175f943a9 "lib/btree: fix btree_remove() of a key 0 that is not in the tree (0/2)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261205230723.96179-1-jun930436@gmail.com
+        - Link: https://patch.msgid.link/20261205230723.96179-2-jun930436@gmail.com
+      - 830317fada8b "lib/btree: stop btree_get_prev() from wrapping around below key 0 (1/2)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205230723.96179-3-jun930436@gmail.com
+    - ff694d9f3926 "ocfs2: release system inodes when loading system_dir fails"
       - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261118193921.683813-1-elsk@google.com
-    - 91c9ee18735b "rapidio: tsi721: disable MSI/MSI-X on master port setup failure"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261202132857.158019-1-haoxiang_li2024@163.com
-    - series "lib/digsig: fix some bugs in digsig". (3)
-      - 4c0e67cd7c6d "lib/digsig: fix error pointer dereference in digsig_verify_rsa() (0/3)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261202-digsig_send-v1-0-2797f094dac3@pereq.eu
-        - Link: https://patch.msgid.link/20261202-digsig_send-v1-1-2797f094dac3@pereq.eu
-      - 5bdff5cf8d9b "lib/digsig: reject a signature larger than the modulus (1/3)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-digsig_send-v1-2-2797f094dac3@pereq.eu
-      - 6c93b178b03c "lib/digsig: reject garbage bytes after the signature (2/3)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261202-digsig_send-v1-3-2797f094dac3@pereq.eu
-    - series "kallsyms: embed source file:line info in kernel stack traces", v11. (4)
-      - 954a389cf532 "kallsyms: embed source file:line info in kernel stack traces (0/4)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261106132432.248387-1-sashal@kernel.org
-        - Link: https://patch.msgid.link/20261106132432.248387-2-sashal@kernel.org
-        - Link: : https://lore.kernel.org/3aad6baa-c5e7-49a6-939f-b95b062b6be6@gmx.de
-      - 6ba87b41b74c "kallsyms: extend lineinfo to loadable modules (1/4)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261106132432.248387-3-sashal@kernel.org
-      - 989a1e89d803 "kallsyms: delta-compress lineinfo tables for ~2.7x size reduction (2/4)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261106132432.248387-4-sashal@kernel.org
-      - e3f36d4a59ee "kallsyms: add KUnit tests for lineinfo feature (3/4)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261106132432.248387-5-sashal@kernel.org
+      - Link: https://patch.msgid.link/20261205142347.3563105-1-r772577952@gmail.com
   - changed commits
-    - efc559d74f68 "kcov: defer PC canonicalization until tracing is enabled"
-      - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Alexander Potapenko <glider@google.com>"
-      - dropped "Cc: Alexander Potapenko <glider@google.com>"
-      - Link: https://patch.msgid.link/20261125033635.3990-1-evers_chen@163.com
-    - ecb6dd4f2bf6 "afs: don't put an error pointer after a failed address lookup"
+    - 07e85789e62d "selftests: uevent filtering: don't shrink the socket buffer"
       - Authored by no role player, reviewed by nobody
-      - branch: mm-unstable -> mm-nonmm-unstable
-  - dropped commits
-    - 8644eb3786ca "lib/sbitmap: add KUnit test suite"
+      - added "Cc: Jori Koolstra <jkoolstra@xs4all.nl>"
+      - added "Cc: Michal Hocko <mhocko@kernel.org>"
+      - added "Cc: Sebastian Andrzej Siewior <bigeasy@linutronix.de>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304471"
+      - added "Cc: Heiko Carstens <hca@linux.ibm.com>"
+      - added "Cc: Jan Kara <jack@suse.cz>"
+      - added "Cc: Christian Brauner <brauner@kernel.org>"
+      - added "Cc: Fan Wu <fanwu01@zju.edu.cn>"
+      - added "Cc: Jim Cromie <jim.cromie@gmail.com>"
+      - added "Cc: Sven Schnelle <svens@linux.ibm.com>"
+      - added "Cc: Greg Kroah-Hartman <gregkh@linuxfoundation.org>"
+      - added "Cc: Oleg Nesterov <oleg@redhat.com>"
+      - added "Cc: Imran Khan <imran.f.khan@oracle.com>"
+      - added "Cc: Arnd Bergmann <arnd@arndb.de>"
+      - added "Cc: Alexander Gordeev <agordeev@linux.ibm.com>"
+      - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+      - added "Cc: Jason Baron <jbaron@akamai.com>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304458"
+      - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+      - added "Cc: Al Viro <viro@zeniv.linux.org.uk>"
+      - added "Cc: Ridong Chen <ridong.chen@linux.dev>"
+      - added "Cc: Maciej Żenczykowski <maze@google.com>"
+      - added "Cc: Serge Hallyn <serge@hallyn.com>"
+      - added "Cc: Shakeel Butt <shakeel.butt@linux.dev>"
+      - added "Cc: Tejun Heo <tj@kernel.org>"
+      - added "Cc: Alexandre Ghiti <alex@ghiti.fr>"
+      - added "Cc: Michal Koutný <mkoutny@suse.com>"
+      - added "Cc: Qingye Zhao <zhaoqingye@honor.com>"
+      - added "Cc: Mauro Carvalho Chehab <mchehab@kernel.org>"
+      - added "Cc: Palmer Dabbelt <palmer@dabbelt.com>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=349156"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304481"
+      - added "Cc: Usama Arif <usama.arif@linux.dev>"
+      - added "Cc: Daniel Almeida <daniel.almeida@collabora.com>"
+      - added "Cc: Suren Baghdasaryan <surenb@google.com>"
+      - added "Cc: T.J. Mercier <tjmercier@google.com>"
+      - added "Cc: Wilson Felipe Pereira <wfelipe@google.com>"
+      - added "Cc: Vasily Gorbik <gor@linux.ibm.com>"
+      - added "Cc: Albert Ou <aou@eecs.berkeley.edu>"
+      - added "Cc: Yuntao Wang <yuntao.wang@linux.dev>"
+      - added "Cc: Ian Kent <raven@themaw.net>"
+      - added "Cc: Christian Borntraeger <borntraeger@linux.ibm.com>"
+      - dropped "Cc: Christian Brauner <christianvanbrauner@gmail.com>"
+      - Link: https://patch.msgid.link/20260619-get-swam-a1cd4cca@mheyne-amazon
+    - 970b1da6cb7f "init, arch: make CONFIG_COMMAND_LINE_SIZE globally configurable"
+      - Authored by no role player, reviewed by nobody
+      - added "Cc: Jori Koolstra <jkoolstra@xs4all.nl>"
+      - added "Cc: David S. Miller <davem@davemloft.net>"
+      - added "Cc: Michal Hocko <mhocko@kernel.org>"
+      - added "Cc: Sebastian Andrzej Siewior <bigeasy@linutronix.de>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304471"
+      - added "Cc: Jan Kara <jack@suse.cz>"
+      - added "Cc: Christian Brauner <brauner@kernel.org>"
+      - added "Cc: Fan Wu <fanwu01@zju.edu.cn>"
+      - added "Cc: Jim Cromie <jim.cromie@gmail.com>"
+      - added "Cc: Greg Kroah-Hartman <gregkh@linuxfoundation.org>"
+      - added "Cc: Oleg Nesterov <oleg@redhat.com>"
+      - added "Cc: Imran Khan <imran.f.khan@oracle.com>"
+      - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+      - added "Cc: Jason Baron <jbaron@akamai.com>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304458"
+      - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+      - added "Cc: Al Viro <viro@zeniv.linux.org.uk>"
+      - added "Cc: Ridong Chen <ridong.chen@linux.dev>"
+      - added "Cc: Serge Hallyn <serge@hallyn.com>"
+      - added "Cc: Shakeel Butt <shakeel.butt@linux.dev>"
+      - added "Cc: Tejun Heo <tj@kernel.org>"
+      - added "Cc: Michal Koutný <mkoutny@suse.com>"
+      - added "Cc: Qingye Zhao <zhaoqingye@honor.com>"
+      - added "Cc: Shuah Khan <shuah@kernel.org>"
+      - added "Cc: Maximilian Heyne <mheyne@amazon.de>"
+      - added "Cc: Mauro Carvalho Chehab <mchehab@kernel.org>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=349156"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304481"
+      - added "Cc: Usama Arif <usama.arif@linux.dev>"
+      - added "Cc: Daniel Almeida <daniel.almeida@collabora.com>"
+      - added "Cc: Wei Yang <richard.weiyang@gmail.com>"
+      - added "Cc: Suren Baghdasaryan <surenb@google.com>"
+      - added "Cc: T.J. Mercier <tjmercier@google.com>"
+      - added "Cc: Yuntao Wang <yuntao.wang@linux.dev>"
+      - added "Cc: Ian Kent <raven@themaw.net>"
+      - Link: https://patch.msgid.link/20260818231646.804507-2-wfelipe@google.com
+    - series "init, arch: make command line size and init arg limit configurable", v2. (2)
+      - 7e23affe76ab "init/Kconfig: make config INIT_ENV_ARG_LIMIT user-configurable (0/2)"
+        - Authored by no role player, reviewed by nobody
+        - added "Cc: Jori Koolstra <jkoolstra@xs4all.nl>"
+        - added "Cc: David S. Miller <davem@davemloft.net>"
+        - added "Cc: Michal Hocko <mhocko@kernel.org>"
+        - added "Cc: Sebastian Andrzej Siewior <bigeasy@linutronix.de>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304471"
+        - added "Cc: Jan Kara <jack@suse.cz>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Fan Wu <fanwu01@zju.edu.cn>"
+        - added "Cc: Jim Cromie <jim.cromie@gmail.com>"
+        - added "Cc: Greg Kroah-Hartman <gregkh@linuxfoundation.org>"
+        - added "Cc: Oleg Nesterov <oleg@redhat.com>"
+        - added "Cc: Imran Khan <imran.f.khan@oracle.com>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc: Jason Baron <jbaron@akamai.com>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304458"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - added "Cc: Al Viro <viro@zeniv.linux.org.uk>"
+        - added "Cc: Ridong Chen <ridong.chen@linux.dev>"
+        - added "Cc: Serge Hallyn <serge@hallyn.com>"
+        - added "Cc: Shakeel Butt <shakeel.butt@linux.dev>"
+        - added "Cc: Tejun Heo <tj@kernel.org>"
+        - added "Cc: Michal Koutný <mkoutny@suse.com>"
+        - added "Cc: Qingye Zhao <zhaoqingye@honor.com>"
+        - added "Cc: Shuah Khan <shuah@kernel.org>"
+        - added "Cc: Maximilian Heyne <mheyne@amazon.de>"
+        - added "Cc: Mauro Carvalho Chehab <mchehab@kernel.org>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=349156"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304481"
+        - added "Cc: Usama Arif <usama.arif@linux.dev>"
+        - added "Cc: Daniel Almeida <daniel.almeida@collabora.com>"
+        - added "Cc: Wei Yang <richard.weiyang@gmail.com>"
+        - added "Cc: Suren Baghdasaryan <surenb@google.com>"
+        - added "Cc: T.J. Mercier <tjmercier@google.com>"
+        - added "Cc: Yuntao Wang <yuntao.wang@linux.dev>"
+        - added "Cc: Ian Kent <raven@themaw.net>"
+        - Link: https://lore.kernel.org/20260818231646.804507-1-wfelipe@google.com
+        - Link: https://patch.msgid.link/20260818231646.804507-3-wfelipe@google.com
+    - series "dyndbg: fix incorrect mod_ct value in dynamic_debug_init()". (2)
+      - d24808ad099f "dyndbg: fix incorrect mod_ct value in dynamic_debug_init() (0/2)"
+        - Authored by no role player, reviewed by nobody
+        - added "Cc: Jori Koolstra <jkoolstra@xs4all.nl>"
+        - added "Cc: David S. Miller <davem@davemloft.net>"
+        - added "Cc: Michal Hocko <mhocko@kernel.org>"
+        - added "Cc: Sebastian Andrzej Siewior <bigeasy@linutronix.de>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304471"
+        - added "Cc: Heiko Carstens <hca@linux.ibm.com>"
+        - added "Cc: Jan Kara <jack@suse.cz>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Fan Wu <fanwu01@zju.edu.cn>"
+        - added "Cc: Sven Schnelle <svens@linux.ibm.com>"
+        - added "Cc: Greg Kroah-Hartman <gregkh@linuxfoundation.org>"
+        - added "Cc: Oleg Nesterov <oleg@redhat.com>"
+        - added "Cc: Imran Khan <imran.f.khan@oracle.com>"
+        - added "Cc: Arnd Bergmann <arnd@arndb.de>"
+        - added "Cc: Alexander Gordeev <agordeev@linux.ibm.com>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304458"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - added "Cc: Al Viro <viro@zeniv.linux.org.uk>"
+        - added "Cc: Ridong Chen <ridong.chen@linux.dev>"
+        - added "Cc: Maciej Żenczykowski <maze@google.com>"
+        - added "Cc: Serge Hallyn <serge@hallyn.com>"
+        - added "Cc: Shakeel Butt <shakeel.butt@linux.dev>"
+        - added "Cc: Tejun Heo <tj@kernel.org>"
+        - added "Cc: Alexandre Ghiti <alex@ghiti.fr>"
+        - added "Cc: Michal Koutný <mkoutny@suse.com>"
+        - added "Cc: Qingye Zhao <zhaoqingye@honor.com>"
+        - added "Cc: Shuah Khan <shuah@kernel.org>"
+        - added "Cc: Maximilian Heyne <mheyne@amazon.de>"
+        - added "Cc: Mauro Carvalho Chehab <mchehab@kernel.org>"
+        - added "Cc: Palmer Dabbelt <palmer@dabbelt.com>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=349156"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304481"
+        - added "Cc: Usama Arif <usama.arif@linux.dev>"
+        - added "Cc: Daniel Almeida <daniel.almeida@collabora.com>"
+        - added "Cc: Wei Yang <richard.weiyang@gmail.com>"
+        - added "Cc: Suren Baghdasaryan <surenb@google.com>"
+        - added "Cc: T.J. Mercier <tjmercier@google.com>"
+        - added "Cc: Wilson Felipe Pereira <wfelipe@google.com>"
+        - added "Cc: Vasily Gorbik <gor@linux.ibm.com>"
+        - added "Cc: Albert Ou <aou@eecs.berkeley.edu>"
+        - added "Cc: Ian Kent <raven@themaw.net>"
+        - added "Cc: Christian Borntraeger <borntraeger@linux.ibm.com>"
+        - Link: https://lore.kernel.org/20260811121831.577848-1-yuntao.wang@linux.dev
+        - Link: https://patch.msgid.link/20260811121831.577848-2-yuntao.wang@linux.dev
+      - c121f1bdc54e "dyndbg: clean up dynamic_debug_init() to improve readability (1/2)"
+        - Authored by no role player, reviewed by nobody
+        - added "Cc: Jori Koolstra <jkoolstra@xs4all.nl>"
+        - added "Cc: David S. Miller <davem@davemloft.net>"
+        - added "Cc: Michal Hocko <mhocko@kernel.org>"
+        - added "Cc: Sebastian Andrzej Siewior <bigeasy@linutronix.de>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304471"
+        - added "Cc: Heiko Carstens <hca@linux.ibm.com>"
+        - added "Cc: Jan Kara <jack@suse.cz>"
+        - added "Cc: Christian Brauner <brauner@kernel.org>"
+        - added "Cc: Fan Wu <fanwu01@zju.edu.cn>"
+        - added "Cc: Sven Schnelle <svens@linux.ibm.com>"
+        - added "Cc: Greg Kroah-Hartman <gregkh@linuxfoundation.org>"
+        - added "Cc: Oleg Nesterov <oleg@redhat.com>"
+        - added "Cc: Imran Khan <imran.f.khan@oracle.com>"
+        - added "Cc: Arnd Bergmann <arnd@arndb.de>"
+        - added "Cc: Alexander Gordeev <agordeev@linux.ibm.com>"
+        - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304458"
+        - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+        - added "Cc: Al Viro <viro@zeniv.linux.org.uk>"
+        - added "Cc: Ridong Chen <ridong.chen@linux.dev>"
+        - added "Cc: Maciej Żenczykowski <maze@google.com>"
+        - added "Cc: Serge Hallyn <serge@hallyn.com>"
+        - added "Cc: Shakeel Butt <shakeel.butt@linux.dev>"
+        - added "Cc: Tejun Heo <tj@kernel.org>"
+        - added "Cc: Alexandre Ghiti <alex@ghiti.fr>"
+        - added "Cc: Michal Koutný <mkoutny@suse.com>"
+        - added "Cc: Qingye Zhao <zhaoqingye@honor.com>"
+        - added "Cc: Shuah Khan <shuah@kernel.org>"
+        - added "Cc: Maximilian Heyne <mheyne@amazon.de>"
+        - added "Cc: Mauro Carvalho Chehab <mchehab@kernel.org>"
+        - added "Cc: Palmer Dabbelt <palmer@dabbelt.com>"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=349156"
+        - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304481"
+        - added "Cc: Usama Arif <usama.arif@linux.dev>"
+        - added "Cc: Daniel Almeida <daniel.almeida@collabora.com>"
+        - added "Cc: Wei Yang <richard.weiyang@gmail.com>"
+        - added "Cc: Suren Baghdasaryan <surenb@google.com>"
+        - added "Cc: T.J. Mercier <tjmercier@google.com>"
+        - added "Cc: Wilson Felipe Pereira <wfelipe@google.com>"
+        - added "Cc: Vasily Gorbik <gor@linux.ibm.com>"
+        - added "Cc: Albert Ou <aou@eecs.berkeley.edu>"
+        - added "Cc: Ian Kent <raven@themaw.net>"
+        - added "Cc: Christian Borntraeger <borntraeger@linux.ibm.com>"
+        - Link: https://patch.msgid.link/20260811121831.577848-3-yuntao.wang@linux.dev
+    - e2674c9d19ce "drivers/media/v4l2-core/v4l2-vp9.c: reduce inlining"
       - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261016073253.520971-1-szwyb123@gmail.com
+      - added "Cc: Jori Koolstra <jkoolstra@xs4all.nl>"
+      - added "Cc: David S. Miller <davem@davemloft.net>"
+      - added "Cc: Michal Hocko <mhocko@kernel.org>"
+      - added "Cc: Sebastian Andrzej Siewior <bigeasy@linutronix.de>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304471"
+      - added "Cc: Heiko Carstens <hca@linux.ibm.com>"
+      - added "Cc: Jan Kara <jack@suse.cz>"
+      - added "Cc: Christian Brauner <brauner@kernel.org>"
+      - added "Cc: Fan Wu <fanwu01@zju.edu.cn>"
+      - added "Cc: Jim Cromie <jim.cromie@gmail.com>"
+      - added "Cc: Sven Schnelle <svens@linux.ibm.com>"
+      - added "Cc: Greg Kroah-Hartman <gregkh@linuxfoundation.org>"
+      - added "Cc: Oleg Nesterov <oleg@redhat.com>"
+      - added "Cc: Imran Khan <imran.f.khan@oracle.com>"
+      - added "Cc: Arnd Bergmann <arnd@arndb.de>"
+      - added "Cc: Alexander Gordeev <agordeev@linux.ibm.com>"
+      - added "Cc: Johannes Weiner <hannes@cmpxchg.org>"
+      - added "Cc: Jason Baron <jbaron@akamai.com>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304458"
+      - added "Cc: Roman Gushchin <roman.gushchin@linux.dev>"
+      - added "Cc: Al Viro <viro@zeniv.linux.org.uk>"
+      - added "Cc: Ridong Chen <ridong.chen@linux.dev>"
+      - added "Cc: Maciej Żenczykowski <maze@google.com>"
+      - added "Cc: Serge Hallyn <serge@hallyn.com>"
+      - added "Cc: Shakeel Butt <shakeel.butt@linux.dev>"
+      - added "Cc: Tejun Heo <tj@kernel.org>"
+      - added "Cc: Alexandre Ghiti <alex@ghiti.fr>"
+      - added "Cc: Michal Koutný <mkoutny@suse.com>"
+      - added "Cc: Qingye Zhao <zhaoqingye@honor.com>"
+      - added "Cc: Shuah Khan <shuah@kernel.org>"
+      - added "Cc: Maximilian Heyne <mheyne@amazon.de>"
+      - added "Cc: Palmer Dabbelt <palmer@dabbelt.com>"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=349156"
+      - added "Cc:    add@/devices/virtual/mem/fullACTION=addDEVPATH=/devices/virtual/mem/fullSUBSYSTEM=memSYNTH_UUID=0MAJOR=1MINOR=7DEVNAME=fullDEVMODE=0666SEQNUM=304481"
+      - added "Cc: Usama Arif <usama.arif@linux.dev>"
+      - added "Cc: Wei Yang <richard.weiyang@gmail.com>"
+      - added "Cc: Suren Baghdasaryan <surenb@google.com>"
+      - added "Cc: T.J. Mercier <tjmercier@google.com>"
+      - added "Cc: Wilson Felipe Pereira <wfelipe@google.com>"
+      - added "Cc: Vasily Gorbik <gor@linux.ibm.com>"
+      - added "Cc: Albert Ou <aou@eecs.berkeley.edu>"
+      - added "Cc: Yuntao Wang <yuntao.wang@linux.dev>"
+      - added "Cc: Ian Kent <raven@themaw.net>"
+      - added "Cc: Christian Borntraeger <borntraeger@linux.ibm.com>"

@@ -4,7 +4,7 @@
     - no role, no role : 1 commits
 - mm-hotfixes-unstable: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 1 commits
+    - no role, no role : 1 commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-unstable: 11 total, 1 (9) series, 2 non-series commits
   - author/reviewer role stat

@@ -23,6 +23,7 @@ Fixes: 5d317b2b6536 ("mm: hugetlb: proc: add HugetlbPages field to /proc/PID/sta
 Signed-off-by: David Hildenbrand (Arm) <david@kernel.org>
 Signed-off-by: Andrew Morton <akpm@linux-foundation.org>
 Reported-by: Chris Mason <mason@kernel.org>
+Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>
 Cc: Muchun Song <muchun.song@linux.dev>
 Cc: Oscar Salvador <osalvador@kernel.org>
 Cc: Hongfu Li <lihongfu@kylinos.cn>
@@ -112,7 +113,7 @@ index 4c016fc28690..50e2f5ae4919 100644
  
  /**
 diff --git a/mm/hugetlb.c b/mm/hugetlb.c
-index 2172fa2bb5f5..f8e761910953 100644
+index 29b9b34c747a..ef5bb5079c57 100644
 --- a/mm/hugetlb.c
 +++ b/mm/hugetlb.c
 @@ -5153,6 +5153,7 @@ int copy_hugetlb_page_range(struct mm_struct *dst, struct mm_struct *src,

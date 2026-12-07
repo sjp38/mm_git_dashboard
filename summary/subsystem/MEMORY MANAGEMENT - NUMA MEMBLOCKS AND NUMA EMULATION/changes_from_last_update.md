@@ -5,10 +5,10 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 0 -> 1 commits
+- mm-unstable: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 1 commits
-  - new commits
+    - no role, no role : 1 -> 0 commits
+  - dropped commits
     - eb0770321f8e "mm/fake-numa: fix leak of the distance table copy on errors"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261202164612.1573222-1-rppt@kernel.org

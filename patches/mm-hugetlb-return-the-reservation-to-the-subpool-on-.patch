@@ -42,6 +42,7 @@ Fixes: 1c5ecae3a93f ("hugetlbfs: add minimum size accounting to subpools")
 Signed-off-by: David Hildenbrand (Arm) <david@kernel.org>
 Signed-off-by: Andrew Morton <akpm@linux-foundation.org>
 Reported-by: Sashiko <sashiko-bot@kernel.org>
+Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>
 Cc: Muchun Song <muchun.song@linux.dev>
 Cc: Oscar Salvador <osalvador@kernel.org>
 Cc: Hongfu Li <lihongfu@kylinos.cn>
@@ -126,7 +127,7 @@ index 4711029bd067..7c13f79603ee 100644
  
  
 diff --git a/mm/hugetlb.c b/mm/hugetlb.c
-index 467e7962fdb6..cdd4dee9b2e6 100644
+index 09935fb3a375..66dade11c20d 100644
 --- a/mm/hugetlb.c
 +++ b/mm/hugetlb.c
 @@ -2724,7 +2724,9 @@ static long vma_del_reservation(struct hstate *h,

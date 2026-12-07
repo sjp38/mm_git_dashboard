@@ -10,8 +10,8 @@
     - no role, maintainer: 12 commits
     - reviewer, nobody: 1 commits
     - maintainer, nobody: 1 commits
-    - maintainer, no role : 10 commits
-    - maintainer, reviewer: 2 commits
+    - maintainer, no role : 9 commits
+    - maintainer, reviewer: 3 commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

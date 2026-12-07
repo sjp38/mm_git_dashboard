@@ -6,51 +6,58 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 20 -> 24 commits
-  - series: 5 (16) -> 6 (19)
+- mm-unstable: 24 -> 24 commits (no change)
+  - series: 6 (19) -> 6 (19) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 0 -> 2 commits
+    - no role, no role : 2 -> 2 commits (no change)
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 10 -> 12 commits
+    - no role, maintainer: 12 -> 12 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
   - changed commits
-    - series "mm: fix memcg_data reads during a THP split". (2)
-      - a14cc75ba1f1 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - added "[akpm@linux-foundation.org: update comment, per Zi]"
-        - added "Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com"
-        - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
-        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
-        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
-        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-    - 6df7188ba522 "mm/bpf: always flush memcg stats when explicitly requested"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
-      - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
     - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
-      - 86efbfbfdb31 "mm/memcontrol: avoid potential counter leak when reparenting local stats (1/19)"
+      - 3d564ae049b9 "mm/memcontrol: avoid potential counter leak when reparenting local stats (1/19)"
         - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-3-5965a96d86d0@tencent.com"
+        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
+        - dropped "Cc: Barry Song <baohua@kernel.org>"
         - Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com
-      - 8c7c61ef4702 "mm/memcg: add folio-based lruvec live helper (2/19)"
+- mm-new: 0 -> 5 commits
+  - series: 0 (0) -> 3 (5)
+    - no role, no role : 0 -> 1 commits
+    - no role, maintainer: 0 -> 2 commits
+    - maintainer, nobody: 0 -> 2 commits
+  - new commits
+    - series "memcg: fix memcg stat updates made in NMI". (2)
+      - 01e8accd4407 "memcg: add NMI stat deltas before marking the css updated (0/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://lore.kernel.org/20261204215709.4129739-1-shakeel.butt@linux.dev
+        - Link: https://patch.msgid.link/20261204215709.4129739-2-shakeel.butt@linux.dev
+      - 5b54d5851f8f "memcg: make memcg_uncharge_kmem() NMI safe (1/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261204215709.4129739-3-shakeel.butt@linux.dev
+    - series "mm: memcg: fix memory.high allocator throttling", v2. (2)
+      - 0458c5dab8a8 "mm: memcg: fix zero throttle delay on 32-bit kernels (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/cover.1796367145.git.zhuhui@kylinos.cn
+        - Link: https://patch.msgid.link/1ef1fa130f9bd4a94bf92335486729f05034c30d.1796367145.git.zhuhui@kylinos.cn
+      - cd5a558a5762 "mm: memcg: fix memory.high throttle lost to u64 overflow (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/32198723709067dfefc0d7048e03586a25714453.1796367145.git.zhuhui@kylinos.cn
+        - Link: https://lore.kernel.org/all/20260818012115.65838-1-husong@kylinos.cn/
+        - Link: https://lore.kernel.org/all/20261029073857.974-1-zhangjiao2@cmss.chinamobile.com/
+    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
+      - 2e7f3781a5eb "mm: list_lru: index per-memcg lists by memory CSS ID (0/4)"
         - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-3-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-5-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-3-64f81c876c15@tencent.com
-- mm-new: 4 -> 0 commits
-  - series: 1 (3) -> 0 (0)
-    - no role, no role : 2 -> 0 commits
-    - no role, maintainer: 2 -> 0 commits
+        - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
+        - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/lkml/20260904033503.4067283-1-qinyuntan@linux.alibaba.com/ [1]
+        - Link: https://sashiko.dev/#/patchset/20260904033503.4067283-1-qinyuntan@linux.alibaba.com [2]
+        - Link: https://lore.kernel.org/lkml/20260910080722.3961351-1-qinyuntan@linux.alibaba.com/ [3]
+        - Link: https://lore.kernel.org/lkml/arNK64PxTXbVEhis@gourry-fedora-PF4VCD3F/ [4]
+        - Link: https://lore.kernel.org/lkml/20260907110111.2286932-1-qinyuntan@linux.alibaba.com/ [5]
+        - Link: https://lore.kernel.org/lkml/20261013031221.1997194-1-qinyuntan@linux.alibaba.com/ [6]
+        - Link: https://lore.kernel.org/lkml/20261120191122.f31167fc1c987196e5a0b86b@linux-foundation.org/ [7]
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

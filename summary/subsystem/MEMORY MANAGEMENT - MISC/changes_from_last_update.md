@@ -5,79 +5,77 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 100 -> 103 commits
-  - series: 9 (61) -> 9 (65)
-    - no role, nobody: 11 -> 11 commits (no change)
-    - no role, no role : 33 -> 35 commits
-    - no role, reviewer: 0 -> 2 commits
+- mm-unstable: 103 -> 108 commits
+  - series: 9 (65) -> 9 (66)
+    - no role, nobody: 11 -> 10 commits
+    - no role, no role : 35 -> 37 commits
+    - no role, reviewer: 2 -> 3 commits
     - no role, maintainer: 26 -> 26 commits (no change)
-    - maintainer, nobody: 10 -> 8 commits
-    - maintainer, no role : 9 -> 10 commits
+    - maintainer, nobody: 8 -> 10 commits
+    - maintainer, no role : 10 -> 11 commits
     - maintainer, maintainer: 11 -> 11 commits (no change)
   - new commits
-    - 32c5c24fa1f2 "mm/cma: fix handling of free ranges that cross 4G for multi-range areas"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261202113910.1412130-1-rppt@kernel.org
-    - series "mm/hugetlb: various fixes (2)", v2. (34)
-      - d06c3ef64211 "mm/hugetlb: return the reservation to the subpool on error (2/34)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-4-9bbeabb555d2@kernel.org
+    - c147ab24665c "selftests-mm-test-mlock-and-munlock-range-normalisation-fix"
+      - Authored by a maintainer, reviewed by nobody
+    - 9d7b9b201a9c "selftests/mm/mlock2-tests: skip overflow tests in 32-on-64 compat mode"
+      - Authored by a maintainer, reviewed by nobody
+    - 3f81ccbadde8 "selftests/mm: release partial hugetlb area on allocation failure"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261203-fixes-uffd-sashiko-v2-4-308ce557a7b6@kernel.org
   - changed commits
-    - f3866f9be23e "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-nonmm-unstable -> mm-unstable
-      - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
-      - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
-    - 82e906050f5f "selftests/mm: add UFFDIO_MOVE huge zeropage PMD regression test"
+    - e39136b239d3 "selftests/mm: add UFFDIO_MOVE huge zeropage PMD regression test"
       - Authored by no role player, reviewed by no role player
-      - added "[akpm@linux-foundation.org: read_pmd_pagesize() was renamed to pmd_psize()]"
-      - added "Cc: Chris Down <chris@chrisdown.name>"
-      - added "Cc: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+      - dropped "Cc: Chris Down <chris@chrisdown.name>"
+      - dropped "Cc: Mike Rapoport (Microsoft) <rppt@kernel.org>"
       - Link: https://patch.msgid.link/avPOlMOmUdjPe5NJ@chrisdown.name
-    - a99c5f383fbe "selftests/mm: allocate nr_pages based on pmd size for uffd pmd_move tests"
-      - Authored by no role player, reviewed by nobody
-      - added "[akpm@linux-foundation.org: s/read_pmd_pagesize/pmd_size/]"
-      - Link: https://lore.kernel.org/20261113040045.1439391-1-jocolema@redhat.com
-      - Link: https://lore.kernel.org/all/20261103202049.499206-1-jocolema@redhat.com
-      - Link: : https://lore.kernel.org/38118330-5cd6-4f32-9098-a3d07cc7b3cf@linux.dev
-    - 153ba4fa457f "mm/page_owner: document shell usage of page_owner filters"
-      - Authored by no role player, reviewed by no role player
-      - added "Acked-by: Vlastimil Babka (SUSE) <vbabka@kernel.org>"
-      - dropped "Cc: Vlastimil Babka <vbabka@kernel.org>"
-      - Link: https://patch.msgid.link/20261126-page_owner_filter_shell-v1-1-cbbcff2fcb08@igalia.com
-    - series "mm: AI-generated fixes for coda, madvise, mprotect and PAGEMAP_SCAN". (4)
-      - 2d4c8dd02e89 "fs/proc/task_mmu: write-protect only with ptrace attach (3/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-4-e46b2b1eb435@kernel.org
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
-      - 0f0d3114e14d "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
+    - series "mm/damon: add lru-active probe filter type". (4)
+      - 39bede48d9db "Docs/mm/damon/design: update for DAMON_FILTER_TYPE_ACTIVE (3/4)"
         - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-18-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com
-  - dropped commits
-    - e564f61149ac "selftests-mm-add-uffdio_move-huge-zeropage-pmd-regression-test-fix"
-      - Authored by a maintainer, reviewed by nobody
-    - 0eeae2d93f6f "selftests-mm-allocate-nr_pages-based-on-pmd-size-for-uffd-pmd_move-tests-fix"
-      - Authored by a maintainer, reviewed by nobody
-- mm-new: 2 -> 2 commits (no change)
-  - series: 0 (2) -> 0 (1)
-    - no role, nobody: 0 -> 1 commits
-    - no role, reviewer: 1 -> 1 commits (no change)
-    - maintainer, no role : 1 -> 0 commits
-  - new commits
-    - b0914fafb059 "mm/mglru: fix the outdated can_swap field of the aging command"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261203040003.16978-1-hanchuanhua802@gmail.com
+        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
+        - Link: https://patch.msgid.link/20261113051711.89274-5-sj@kernel.org
+    - edcceca26281 "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
+      - Authored by a maintainer, reviewed by a maintainer
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
     - series "userfaultfd: fixes for sashiko reports", v2. (4)
-      - d0d65ff2e433 "selftests/mm: free the test context when uffd_test_ctx_init() fails (3/4)"
-        - Authored by no role player, reviewed by nobody
+      - 32769794105e "selftests/mm: free the test context when uffd_test_ctx_init() fails (3/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-4-308ce557a7b6@kernel.org
+    - series "mm/hugetlb: various fixes (2)", v2. (34)
+      - 5c2ab940eaf4 "mm/hugetlb: return the reservation to the subpool on error (2/34)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-4-9bbeabb555d2@kernel.org
+    - cd879df1e490 "mm/mglru: fix the outdated can_swap field of the aging command"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261203040003.16978-1-hanchuanhua802@gmail.com
+- mm-new: 2 -> 5 commits
+  - series: 0 (1) -> 1 (5)
+    - no role, nobody: 1 -> 4 commits
+    - no role, reviewer: 1 -> 0 commits
+    - maintainer, nobody: 0 -> 1 commits
+  - new commits
+    - series "selftests/mm: run all hugetlb cgroup reservation tests". (4)
+      - 05a42bb3e4d7 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail (0/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
+        - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
+      - cf6e50e4e4a0 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh (1/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-2-e88105afc12a@gmail.com
+      - 7576f65d736a "selftests/mm: restore hidden hugetlb reservation scenarios (2/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-3-e88105afc12a@gmail.com
+      - 644d72f02419 "selftests/mm: fix and enable the multiple cgroups hugetlb tests (3/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-4-e88105afc12a@gmail.com
+    - series "mm: mincore() and MADV_WILLNEED on swapped-out large shmem folios". (4)
+      - 420c95ab5b2d "selftests/mm: test MADV_WILLNEED on a swapped-out large tmpfs folio (1/4)"
+        - Authored by a maintainer, reviewed by nobody
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-nonmm-unstable: 1 -> 0 commits
+- mm-nonmm-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 1 -> 0 commits

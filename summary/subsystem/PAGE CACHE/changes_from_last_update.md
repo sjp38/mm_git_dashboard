@@ -6,24 +6,18 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 12 -> 13 commits
-  - series: 2 (3) -> 2 (5)
-    - no role, nobody: 1 -> 1 commits (no change)
+- mm-unstable: 13 -> 14 commits
+  - series: 2 (5) -> 2 (7)
+    - no role, nobody: 1 -> 2 commits
     - no role, no role : 2 -> 2 commits (no change)
     - no role, maintainer: 9 -> 9 commits (no change)
-    - maintainer, no role : 0 -> 1 commits
-  - changed commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
-      - 2d0477c93779 "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com"
-        - added "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261202-mglru-fg-v7-17-5965a96d86d0@tencent.com"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com
-- mm-new: 1 -> 0 commits
-  - series: 0 (1) -> 0 (0)
-    - maintainer, no role : 1 -> 0 commits
+    - maintainer, no role : 1 -> 1 commits (no change)
+  - new commits
+    - 529140cf5534 "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/tencent_8B77365D820A03A16DF87AB48716BB531C07@qq.com
+- mm-new: 0 -> 0 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 1 -> 1 commits (no change)

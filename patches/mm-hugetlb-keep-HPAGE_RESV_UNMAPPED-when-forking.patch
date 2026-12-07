@@ -34,6 +34,7 @@ Fixes: 04f2cbe35699 ("hugetlb: guarantee that COW faults for a process that call
 Signed-off-by: David Hildenbrand (Arm) <david@kernel.org>
 Signed-off-by: Andrew Morton <akpm@linux-foundation.org>
 Reported-by: Chris Mason <mason@kernel.org>
+Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>
 Cc: Muchun Song <muchun.song@linux.dev>
 Cc: Oscar Salvador <osalvador@kernel.org>
 Cc: Hongfu Li <lihongfu@kylinos.cn>
@@ -99,7 +100,7 @@ Cc: Jiaqi Yan <jiaqiyan@google.com>
  1 file changed, 9 insertions(+), 2 deletions(-)
 
 diff --git a/mm/hugetlb.c b/mm/hugetlb.c
-index 49fc13bb1658..309fdc7704e7 100644
+index e41ad4b11e56..314d8b1f3d98 100644
 --- a/mm/hugetlb.c
 +++ b/mm/hugetlb.c
 @@ -1218,7 +1218,7 @@ void hugetlb_dup_vma_private(struct vm_area_struct *vma)
