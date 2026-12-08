@@ -9,15 +9,9 @@
   - series: 2 (8) -> 2 (8) (no change)
     - no role, maintainer: 9 -> 9 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-- mm-new: 0 -> 1 commits
-  - series: 0 (0) -> 0 (1)
-    - no role, maintainer: 0 -> 1 commits
-  - new commits
-    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
-      - 8fd1c03ed504 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB (3/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
-        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
+- mm-new: 1 -> 1 commits (no change)
+  - series: 0 (1) -> 0 (1) (no change)
+    - no role, maintainer: 1 -> 1 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

@@ -19,93 +19,93 @@
     - maintainer, reviewer: 4 commits
   - full commits list
     - series "memcg: Misc cleanup and perf improvement for TCP.", v3. (4 commits)
-      - 6464e04879d4 "memcg: remove unnecessary READ_ONCE() under memcg_stock.lock" (0/4)
+      - b9dd29e817bf "memcg: remove unnecessary READ_ONCE() under memcg_stock.lock" (0/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261029194452.3189365-1-kuniyu@google.com
         - Link: https://patch.msgid.link/20261029194452.3189365-2-kuniyu@google.com
-      - 91bc5567a3e6 "memcg: reduce nesting in consume_stock() and refill_stock()" (1/4)
+      - 798a955d593d "memcg: reduce nesting in consume_stock() and refill_stock()" (1/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261029194452.3189365-3-kuniyu@google.com
-      - 0a64a8500706 "memcg: annotate slow paths in consume_stock() and refill_stock()" (2/4)
+      - 773e973b3f70 "memcg: annotate slow paths in consume_stock() and refill_stock()" (2/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261029194452.3189365-4-kuniyu@google.com
-      - 3c48d45b7b55 "memcg: uncharge pages outside memcg_stock.lock in refill_stock()" (3/4)
+      - e408d00d8f8c "memcg: uncharge pages outside memcg_stock.lock in refill_stock()" (3/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261029194452.3189365-5-kuniyu@google.com
     - series "memcg: reduce cacheline contention from lruvec stat", v3. (2 commits)
-      - 656f4b9db9dd "memcg: reduce cacheline contention between lruvec stat updates and LRU lists" (0/2)
+      - 45d9d096bbf4 "memcg: reduce cacheline contention between lruvec stat updates and LRU lists" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261023195417.1391216-1-joannelkoong@gmail.com
         - Link: https://lore.kernel.org/20261023195417.1391216-2-joannelkoong@gmail.com
         - Link: https://www.intel.com/content/dam/doc/manual/64-ia-32-architectures-optimization-manual.pdf [1] (bottom of page 62/800)
         - Link: https://lore.kernel.org/linux-fsdevel/CAJnrk1ZezmmzrYdf8KP6re_a76izMS=qGPeC8ZZXiteHyZZC-Q@mail.gmail.com/
-      - 7f15eaab1753 "memcg: don't go through the lruvec for folio and kmem lruvec stat updates" (1/2)
+      - e6eab0ea9d21 "memcg: don't go through the lruvec for folio and kmem lruvec stat updates" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261023195417.1391216-3-joannelkoong@gmail.com
     - series "mm: memcontrol: remove two unused helpers", v1. (2 commits)
-      - 33d951c83578 "mm: memcontrol: remove mod_memcg_page_state()" (0/2)
+      - 47752a924f10 "mm: memcontrol: remove mod_memcg_page_state()" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261014-memcg-unused-page-helpers-v1-0-240b37c53831@columbia.edu
         - Link: https://patch.msgid.link/20261014-memcg-unused-page-helpers-v1-1-240b37c53831@columbia.edu
-      - d6d4fa9b18ff "mm: memcontrol: remove page_memcg_check()" (1/2)
+      - df44559805d6 "mm: memcontrol: remove page_memcg_check()" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261014-memcg-unused-page-helpers-v1-2-240b37c53831@columbia.edu
     - series "memcg: clean up memory.high enforcement", v2. (5 commits)
-      - 248905af55b6 "memcg: move memory.high enforcement out of try_charge_memcg()" (0/5)
+      - 05ba7d96ad7f "memcg: move memory.high enforcement out of try_charge_memcg()" (0/5)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261030205418.341214-1-shakeel.butt@linux.dev
         - Link: https://patch.msgid.link/20261030205418.341214-2-shakeel.butt@linux.dev
-      - 3ea651411e8d "memcg: force charges from reclaim before trying the limits" (1/5)
+      - 48312667799a "memcg: force charges from reclaim before trying the limits" (1/5)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261030205418.341214-3-shakeel.butt@linux.dev
-      - a59bf2d7ee3d "memcg: use high_work for kernel threads" (2/5)
+      - f62dfe86c557 "memcg: use high_work for kernel threads" (2/5)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261030205418.341214-4-shakeel.butt@linux.dev
-      - 64f6672f1091 "memcg: use high_work for remote charges" (3/5)
+      - a55175ef1cbf "memcg: use high_work for remote charges" (3/5)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261030205418.341214-5-shakeel.butt@linux.dev
-      - 94753d470a55 "memcg: simplify high limit handling after a charge" (4/5)
+      - 4372239bd746 "memcg: simplify high limit handling after a charge" (4/5)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261030205418.341214-6-shakeel.butt@linux.dev
-      - 6252f01f62dc "mm/mglru: stop rotating offlined memcgs to the old generation" (1/2)
+      - 177df444c9dc "mm/mglru: stop rotating offlined memcgs to the old generation" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261028010611.3929937-3-tjmercier@google.com
-      - 04b70f08a8ac "mm/hugetlb: account NR_HUGETLB at folio state transitions" (3/4)
+      - f44af4c38c81 "mm/hugetlb: account NR_HUGETLB at folio state transitions" (3/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261106100521.30099-5-kaitao.cheng@linux.dev
-    - 91ba748faf71 "memcg: warn when memory cgroup IDs run out"
+    - e76b091c0f52 "memcg: warn when memory cgroup IDs run out"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://patch.msgid.link/20261124020800.2313930-1-shakeel.butt@linux.dev
-    - f44a0fcfb0f4 "mm/memcontrol: expose anon and file reclaim statistics in memory.stat"
+    - 446ff609dd45 "mm/memcontrol: expose anon and file reclaim statistics in memory.stat"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261124-memcg-reclain-stat-v1-1-c6cb14b0d917@gmail.com
     - series "mm: fix memcg_data reads during a THP split". (2 commits)
-      - 75083f7c081d "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
+      - 0120a592ef87 "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
         - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
         - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
         - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-    - 37bc0aa0595f "mm/bpf: always flush memcg stats when explicitly requested"
+    - 893d35953b91 "mm/bpf: always flush memcg stats when explicitly requested"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
       - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
     - series "mm/vmscan: move tracepoints to mm/ and add MGLRU tracepoints", v7. (7 commits)
-      - 224a4ee30aa8 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
+      - 5e984d562a95 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104130817.849089-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261104130817.849089-2-ridong.chen@linux.dev
         - Link: https://lore.kernel.org/linux-mm/20260916095122.50cbb620@robin/ [1]
-    - 87302cbef3d5 "mm/vmscan: scope freeze writeback skip to the reclaim target"
+    - 5e96337820ea "mm/vmscan: scope freeze writeback skip to the reclaim target"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
-    - b17d38b8b84e "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
+    - b28182c6b207 "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
       - Authored by a maintainer, reviewed by nobody
-      - 3d564ae049b9 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
+      - d6c393f5b666 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com
-      - 536a98102140 "mm/memcg: add folio-based lruvec live helper" (2/19)
+      - 972d3d558c0d "mm/memcg: add folio-based lruvec live helper" (2/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261204-mglru-fg-v8-3-64f81c876c15@tencent.com
 - mm-new: 5 total, 3 (5) series, 0 non-series commits
@@ -115,25 +115,25 @@
     - maintainer, nobody: 2 commits
   - full commits list
     - series "memcg: fix memcg stat updates made in NMI". (2 commits)
-      - 01e8accd4407 "memcg: add NMI stat deltas before marking the css updated" (0/2)
+      - 815de254fc4d "memcg: add NMI stat deltas before marking the css updated" (0/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261204215709.4129739-1-shakeel.butt@linux.dev
         - Link: https://patch.msgid.link/20261204215709.4129739-2-shakeel.butt@linux.dev
-      - 5b54d5851f8f "memcg: make memcg_uncharge_kmem() NMI safe" (1/2)
+      - 9d0aaaee501e "memcg: make memcg_uncharge_kmem() NMI safe" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261204215709.4129739-3-shakeel.butt@linux.dev
     - series "mm: memcg: fix memory.high allocator throttling", v2. (2 commits)
-      - 0458c5dab8a8 "mm: memcg: fix zero throttle delay on 32-bit kernels" (0/2)
+      - 61383d2ccd5e "mm: memcg: fix zero throttle delay on 32-bit kernels" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1796367145.git.zhuhui@kylinos.cn
         - Link: https://patch.msgid.link/1ef1fa130f9bd4a94bf92335486729f05034c30d.1796367145.git.zhuhui@kylinos.cn
-      - cd5a558a5762 "mm: memcg: fix memory.high throttle lost to u64 overflow" (1/2)
+      - 3371d1575e95 "mm: memcg: fix memory.high throttle lost to u64 overflow" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/32198723709067dfefc0d7048e03586a25714453.1796367145.git.zhuhui@kylinos.cn
         - Link: https://lore.kernel.org/all/20260818012115.65838-1-husong@kylinos.cn/
         - Link: https://lore.kernel.org/all/20261029073857.974-1-zhangjiao2@cmss.chinamobile.com/
     - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4 commits)
-      - 2e7f3781a5eb "mm: list_lru: index per-memcg lists by memory CSS ID" (0/4)
+      - 5d9b65e82b4b "mm: list_lru: index per-memcg lists by memory CSS ID" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
         - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com

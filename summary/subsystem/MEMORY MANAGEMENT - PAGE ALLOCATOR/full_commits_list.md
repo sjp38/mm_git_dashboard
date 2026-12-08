@@ -9,42 +9,42 @@
     - no role, reviewer: 1 commits
     - no role, maintainer: 4 commits
   - full commits list
-    - 5847b8062b94 "mm/page_alloc: remove unneeded forward declaration of __free_pages_ok()"
+    - c966b335174a "mm/page_alloc: remove unneeded forward declaration of __free_pages_ok()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261022124504.75642-1-zenghui.yu@linux.dev
-    - 80334765decc "mm: page_owner: use %u to print the stack depot handle"
+    - 6787470df9f0 "mm: page_owner: use %u to print the stack depot handle"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104073328.1737-1-zhangchujun@cmss.chinamobile.com
-    - e6225f746e65 "mm: split out memory-failure declarations from internal.h"
+    - e4c4d063336e "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-      - c196f5c9cf0c "mm/page_ext: fix client data alignment" (1/7)
+      - 5aae6d2bb468 "mm/page_ext: fix client data alignment" (1/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-3-songmuchun@bytedance.com
-      - f022ee96eb41 "mm/page_ext: always use vmalloc for section page extensions" (2/7)
+      - cec1bda1c9bc "mm/page_ext: always use vmalloc for section page extensions" (2/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-4-songmuchun@bytedance.com
-      - 5eff7ca1146b "mm/page_ext: use common allocation and initialization entry points" (3/7)
+      - 809dd5574615 "mm/page_ext: use common allocation and initialization entry points" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-5-songmuchun@bytedance.com
-      - 65f45046b200 "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
+      - 6055fdedbc00 "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-6-songmuchun@bytedance.com
-      - 8e984d658412 "mm/page_ext: inline unchecked page extension lookup" (5/7)
+      - 7e399681f9de "mm/page_ext: inline unchecked page extension lookup" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-7-songmuchun@bytedance.com
-      - 9f6c9e874a55 "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
+      - 0d61302c4b25 "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-8-songmuchun@bytedance.com
-    - 399513050ea0 "tools/mm/page_owner_sort: fix slab allocator labelling"
+    - be56fdaaf3e5 "tools/mm/page_owner_sort: fix slab allocator labelling"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
-      - 7f40a5640798 "mm/page_owner: also check PageTail before reading memcg_data" (1/2)
+      - c936129ff063 "mm/page_owner: also check PageTail before reading memcg_data" (1/2)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - 7a796f5a2e45 "alloc_tag: add trace events for tracing allocations" (0/5)
+      - 26a41ee73d5d "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com

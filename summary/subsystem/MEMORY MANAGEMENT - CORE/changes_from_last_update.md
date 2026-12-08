@@ -8,35 +8,16 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-unstable: 32 -> 32 commits (no change)
   - series: 2 (23) -> 2 (23) (no change)
-    - no role, nobody: 2 -> 1 commits
-    - no role, no role : 15 -> 16 commits
+    - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 16 -> 16 commits (no change)
     - no role, reviewer: 2 -> 2 commits (no change)
     - no role, maintainer: 7 -> 7 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 4 -> 3 commits
-    - maintainer, reviewer: 1 -> 2 commits
-  - changed commits
-    - series "mm/hugetlb: various fixes (2)", v2. (34)
-      - 0122821999e5 "mm/hugetlb: count migration entries at fork and unmap (30/34)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
-      - 0ae923c56a32 "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - added "Reviewed-by: Vernon Yang <vernon2gm@gmail.com>"
-        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
-        - dropped "Cc: Vernon Yang <vernon2gm@gmail.com>"
-        - dropped "Cc: Barry Song <baohua@kernel.org>"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com
-- mm-new: 0 -> 1 commits
+    - maintainer, no role : 3 -> 3 commits (no change)
+    - maintainer, reviewer: 2 -> 2 commits (no change)
+- mm-new: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 1 commits
-  - new commits
-    - 94a80710182d "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
+    - no role, no role : 1 -> 1 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

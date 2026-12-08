@@ -7,21 +7,21 @@
     - no role, no role : 4 commits
     - no role, maintainer: 1 commits
   - full commits list
-    - e6225f746e65 "mm: split out memory-failure declarations from internal.h"
+    - e4c4d063336e "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-    - 6e6589e2797d "mm/hugetlb: serialize page-cache allocations with truncation"
+    - 46879c9e8aa1 "mm/hugetlb: serialize page-cache allocations with truncation"
       - Authored by no role player, reviewed by no role player
       - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
-      - b01f37fc8b98 "hugetlbfs: fix deadlock between hole punching and memory failure" (14/34)
+      - a8a6e6e4846c "hugetlbfs: fix deadlock between hole punching and memory failure" (14/34)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org
-      - d39ae42533cb "mm/hugetlb: serialize private faults with truncation" (21/34)
+      - 09a02b757868 "mm/hugetlb: serialize private faults with truncation" (21/34)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
-      - 58ecea92b11e "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (25/34)
+      - ea6464fae36a "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (25/34)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-26-9bbeabb555d2@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

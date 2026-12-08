@@ -9,20 +9,9 @@
   - series: 4 (32) -> 4 (32) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, nobody: 24 -> 23 commits
-    - maintainer, no role : 7 -> 8 commits
+    - maintainer, nobody: 23 -> 23 commits (no change)
+    - maintainer, no role : 8 -> 8 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-  - changed commits
-    - series "zram: zsmalloc: speed up zspage free path", v3. (2)
-      - 4ad4dc75f115 "zram: keep the hot statistics per CPU (1/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261206052927.2499698-1-senozhatsky@chromium.org"
-        - added "Link: https://lore.kernel.org/20261123054746.2579253-3-senozhatsky@chromium.org"
-        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
-        - dropped "Link: https://patch.msgid.link/20261123054746.2579253-3-senozhatsky@chromium.org"
-        - Link: https://patch.msgid.link/20261206052927.2499698-1-senozhatsky@chromium.org
-        - Link: https://lore.kernel.org/20261123054746.2579253-3-senozhatsky@chromium.org
-        - Link: https://lore.kernel.org/20261017031542.3504947-1-hongfengchen@xiaomi.com [1]
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

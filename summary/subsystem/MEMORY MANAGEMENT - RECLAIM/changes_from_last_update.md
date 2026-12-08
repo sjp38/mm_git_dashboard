@@ -13,17 +13,8 @@
     - no role, maintainer: 12 -> 12 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 10 -> 9 commits
-    - maintainer, reviewer: 2 -> 3 commits
-  - changed commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
-      - 0ae923c56a32 "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
-        - added "Reviewed-by: Vernon Yang <vernon2gm@gmail.com>"
-        - dropped "Cc: Barry Song <baohua@kernel.org>"
-        - dropped "Cc: Vernon Yang <vernon2gm@gmail.com>"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com
+    - maintainer, no role : 9 -> 9 commits (no change)
+    - maintainer, reviewer: 3 -> 3 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

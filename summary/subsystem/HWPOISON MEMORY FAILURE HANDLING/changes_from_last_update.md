@@ -10,21 +10,10 @@
     - no role, maintainer: 4 -> 4 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, maintainer: 9 -> 9 commits (no change)
-  - changed commits
-    - edcceca26281 "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
-      - Authored by a maintainer, reviewed by a maintainer
-      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
-- mm-new: 0 -> 2 commits
+- mm-new: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 1 commits
-    - maintainer, no role : 0 -> 1 commits
-  - new commits
-    - 7d22ed37c147 "mm/memory-failure: fix races when handling free HugeTLB folios"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
-      - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
-    - b5f1a6b5b6c7 "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
-      - Authored by a maintainer, reviewed by no role player
+    - no role, no role : 1 -> 1 commits (no change)
+    - maintainer, no role : 1 -> 1 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

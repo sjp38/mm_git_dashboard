@@ -5,38 +5,18 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 58 -> 59 commits
+- mm-unstable: 59 -> 59 commits (no change)
   - series: 6 (49) -> 6 (49) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 6 -> 6 commits (no change)
-    - no role, reviewer: 18 -> 19 commits
+    - no role, reviewer: 19 -> 19 commits (no change)
     - no role, maintainer: 12 -> 12 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 2 -> 2 commits (no change)
-    - maintainer, no role : 15 -> 14 commits
-    - maintainer, reviewer: 3 -> 4 commits
-  - changed commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v8. (19)
-      - 0ae923c56a32 "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - added "Reviewed-by: Barry Song <baohua@kernel.org>"
-        - added "Reviewed-by: Vernon Yang <vernon2gm@gmail.com>"
-        - dropped "Cc: Barry Song <baohua@kernel.org>"
-        - dropped "Cc: Vernon Yang <vernon2gm@gmail.com>"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com
-      - 3d1566641764 "mm/mglru, gup: mark folios referenced via a fast helper (9/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Vernon Yang <vernon2gm@gmail.com>"
-        - dropped "Cc: Vernon Yang <vernon2gm@gmail.com>"
-        - Link: https://patch.msgid.link/20261204-mglru-fg-v8-10-64f81c876c15@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/20261201192218.3cbb143406a2744a33e555ec@linux-foundation.org/
-    - cd879df1e490 "mm/mglru: fix the outdated can_swap field of the aging command"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261203040003.16978-1-hanchuanhua802@gmail.com
-- mm-new: 1 -> 0 commits
+    - maintainer, no role : 14 -> 14 commits (no change)
+    - maintainer, reviewer: 4 -> 4 commits (no change)
+- mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

@@ -6,7 +6,7 @@
   - author/reviewer role stat
     - maintainer, no role : 1 commits
   - full commits list
-      - 3d1566641764 "mm/mglru, gup: mark folios referenced via a fast helper" (9/19)
+      - a7626e626b52 "mm/mglru, gup: mark folios referenced via a fast helper" (9/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261204-mglru-fg-v8-10-64f81c876c15@tencent.com
         - Link: https://lore.kernel.org/linux-mm/20261201192218.3cbb143406a2744a33e555ec@linux-foundation.org/

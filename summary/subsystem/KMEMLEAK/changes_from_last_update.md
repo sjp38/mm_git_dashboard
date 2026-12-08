@@ -5,30 +5,12 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 2 -> 5 commits
-  - series: 0 (0) -> 1 (3)
+- mm-unstable: 5 -> 5 commits (no change)
+  - series: 1 (3) -> 1 (3) (no change)
     - no role, maintainer: 2 -> 2 commits (no change)
-    - maintainer, nobody: 0 -> 3 commits
-  - changed commits
-    - series "mm: kmemleak: fix the disable-time cleanup races". (3)
-      - e662440eee69 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup (0/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
-        - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
-        - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
-        - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
-      - 83c0622e8e01 "mm: kmemleak: do not hex dump objects once free tracking has stopped (1/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
-      - 61679b530062 "mm: kmemleak: annotate the lockless accesses to the enable flags (2/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
-- mm-new: 3 -> 0 commits
-  - series: 1 (3) -> 0 (0)
-    - maintainer, nobody: 3 -> 0 commits
+    - maintainer, nobody: 3 -> 3 commits (no change)
+- mm-new: 0 -> 0 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)
