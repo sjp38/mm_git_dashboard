@@ -1,25 +1,65 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 1 -> 1 commits (no change)
+- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
+- mm-hotfixes-stable: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, no role : 1 -> 1 commits (no change)
+    - maintainer, no role : 1 -> 0 commits
+  - dropped commits
+    - bd33a71136e1 "memcg: free the private ID of a memcg that never comes online"
+      - Authored by a maintainer, reviewed by no role player
+      - Link: https://patch.msgid.link/20261124000439.967403-1-shakeel.butt@linux.dev
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 24 -> 24 commits (no change)
-  - series: 6 (19) -> 6 (19) (no change)
+- mm-unstable: 24 -> 29 commits
+  - series: 6 (19) -> 9 (24)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 2 -> 2 commits (no change)
+    - no role, no role : 2 -> 3 commits
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 12 -> 12 commits (no change)
-    - maintainer, nobody: 1 -> 1 commits (no change)
+    - no role, maintainer: 12 -> 14 commits
+    - maintainer, nobody: 1 -> 3 commits
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
-- mm-new: 5 -> 5 commits (no change)
-  - series: 3 (5) -> 3 (5) (no change)
-    - no role, no role : 1 -> 1 commits (no change)
-    - no role, maintainer: 2 -> 2 commits (no change)
-    - maintainer, nobody: 2 -> 2 commits (no change)
+  - changed commits
+    - series "memcg: fix memcg stat updates made in NMI". (2)
+      - b4779fd168dd "memcg: add NMI stat deltas before marking the css updated (0/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261204215709.4129739-1-shakeel.butt@linux.dev
+        - Link: https://patch.msgid.link/20261204215709.4129739-2-shakeel.butt@linux.dev
+      - 9e75bc58ddc4 "memcg: make memcg_uncharge_kmem() NMI safe (1/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261204215709.4129739-3-shakeel.butt@linux.dev
+    - series "mm: memcg: fix memory.high allocator throttling", v2. (2)
+      - 03ee4956401c "mm: memcg: fix zero throttle delay on 32-bit kernels (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/cover.1796367145.git.zhuhui@kylinos.cn
+        - Link: https://patch.msgid.link/1ef1fa130f9bd4a94bf92335486729f05034c30d.1796367145.git.zhuhui@kylinos.cn
+      - 35720232ce62 "mm: memcg: fix memory.high throttle lost to u64 overflow (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/32198723709067dfefc0d7048e03586a25714453.1796367145.git.zhuhui@kylinos.cn
+        - Link: https://lore.kernel.org/all/20260818012115.65838-1-husong@kylinos.cn/
+        - Link: https://lore.kernel.org/all/20261029073857.974-1-zhangjiao2@cmss.chinamobile.com/
+    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
+      - 0adf8bd2d15c "mm: list_lru: index per-memcg lists by memory CSS ID (0/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
+        - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/lkml/20260904033503.4067283-1-qinyuntan@linux.alibaba.com/ [1]
+        - Link: https://sashiko.dev/#/patchset/20260904033503.4067283-1-qinyuntan@linux.alibaba.com [2]
+        - Link: https://lore.kernel.org/lkml/20260910080722.3961351-1-qinyuntan@linux.alibaba.com/ [3]
+        - Link: https://lore.kernel.org/lkml/arNK64PxTXbVEhis@gourry-fedora-PF4VCD3F/ [4]
+        - Link: https://lore.kernel.org/lkml/20260907110111.2286932-1-qinyuntan@linux.alibaba.com/ [5]
+        - Link: https://lore.kernel.org/lkml/20261013031221.1997194-1-qinyuntan@linux.alibaba.com/ [6]
+        - Link: https://lore.kernel.org/lkml/20261120191122.f31167fc1c987196e5a0b86b@linux-foundation.org/ [7]
+- mm-new: 5 -> 0 commits
+  - series: 3 (5) -> 0 (0)
+    - no role, no role : 1 -> 0 commits
+    - no role, maintainer: 2 -> 0 commits
+    - maintainer, nobody: 2 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

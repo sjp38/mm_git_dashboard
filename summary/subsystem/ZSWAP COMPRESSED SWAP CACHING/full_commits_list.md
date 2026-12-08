@@ -1,60 +1,57 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a
+- baseline: v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 12 total, 2 (8) series, 4 non-series commits
+- mm-unstable: 13 total, 2 (9) series, 4 non-series commits
   - author/reviewer role stat
-    - no role, maintainer: 9 commits
+    - no role, maintainer: 10 commits
     - maintainer, maintainer: 3 commits
   - full commits list
     - series "mm: zswap: reduce request contention on loads", v4. (3 commits)
-      - 33a265e02d0d "mm: zswap: use separate compression and decompression requests" (0/3)
+      - 0cb6da836a14 "mm: zswap: use separate compression and decompression requests" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261017160918.2738626-1-usama.arif@linux.dev
         - Link: https://patch.msgid.link/20261017160918.2738626-2-usama.arif@linux.dev
         - Link: https://lore.kernel.org/all/20261005122036.718976-10-senozhatsky@chromium.org/ [1]
-      - 3b90f4f89e00 "mm: zswap: use stack requests for synchronous decompression" (2/3)
+      - 7315dad31850 "mm: zswap: use stack requests for synchronous decompression" (2/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261017160918.2738626-4-usama.arif@linux.dev
     - series "mm/zswap: batch the writeback IO". (2 commits)
-      - 79b75c2d0b51 "mm/zswap: batch the writeback IO of consecutive entries" (0/2)
+      - b3587bf40004 "mm/zswap: batch the writeback IO of consecutive entries" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261007153507.50715-1-alex@ghiti.fr
         - Link: https://patch.msgid.link/20261007153507.50715-2-alex@ghiti.fr
-      - df8b49367391 "mm/zswap: plug the writeback IO of an LRU walk" (1/2)
+      - 83cd6f48931d "mm/zswap: plug the writeback IO of an LRU walk" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261007153507.50715-3-alex@ghiti.fr
-    - f1c543138417 "mm: bypass swap readahead for zswap"
+    - a2f76ae8f5a5 "mm: bypass swap readahead for zswap"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261102144835.304017-1-alex@ghiti.fr
-    - 78529c1bcea0 "mm/zswap: validate dlen and normalize comp_ret on compression success"
+    - 8b1b1e8b404f "mm/zswap: validate dlen and normalize comp_ret on compression success"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261022232734.496064-1-suseendranb@google.com
-    - 98db7a4e01f4 "selftests/cgroup: test_zswap: check malloc() return value"
+    - 96f4770d36fc "selftests/cgroup: test_zswap: check malloc() return value"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104095315.2326-1-zhangchujun@cmss.chinamobile.com
-      - 4dc2f97bde64 "zsmalloc: switch handle type to struct zs_handle" (3/11)
+      - 8aa0ec0e54e1 "zsmalloc: switch handle type to struct zs_handle" (3/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-5-senozhatsky@chromium.org
-      - badd14f135fa "zswap: do not free the entry if its pool is NULL" (6/11)
+      - e13260c86cd1 "zswap: do not free the entry if its pool is NULL" (6/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-8-senozhatsky@chromium.org
-      - 44910fb318f3 "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
+      - 5a32f28e5646 "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-10-senozhatsky@chromium.org
-      - 88ff96e00b4b "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
+      - 66711e38c49d "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-11-senozhatsky@chromium.org
-    - 35d04a9c906c "mm: zswap: remove dead length check in zswap_store_page()"
+    - 15dbf2a1ee3d "mm: zswap: remove dead length check in zswap_store_page()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261123032512.6119-1-raizudeen.kerneldev@gmail.com
-- mm-new: 1 total, 0 (1) series, 0 non-series commits
-  - author/reviewer role stat
-    - no role, maintainer: 1 commits
-  - full commits list
-      - 937ebc520064 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB" (3/4)
+      - a968f2c2f4f6 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB" (3/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
         - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
+- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

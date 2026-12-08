@@ -1,17 +1,24 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
+- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 12 -> 12 commits (no change)
-  - series: 2 (8) -> 2 (8) (no change)
-    - no role, maintainer: 9 -> 9 commits (no change)
+- mm-unstable: 12 -> 13 commits
+  - series: 2 (8) -> 2 (9)
+    - no role, maintainer: 9 -> 10 commits
     - maintainer, maintainer: 3 -> 3 commits (no change)
-- mm-new: 1 -> 1 commits (no change)
-  - series: 0 (1) -> 0 (1) (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
+  - changed commits
+    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
+      - a968f2c2f4f6 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB (3/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
+- mm-new: 1 -> 0 commits
+  - series: 0 (1) -> 0 (0)
+    - no role, maintainer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

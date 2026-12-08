@@ -1,4 +1,4 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a
+- baseline: v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
@@ -8,29 +8,29 @@
     - maintainer, no role : 4 commits
     - maintainer, maintainer: 3 commits
   - full commits list
-      - 2aefa1d9a7ae "zsmalloc: return handle from obj_allocated()" (2/11)
+      - 864d5bbb9e7c "zsmalloc: return handle from obj_allocated()" (2/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-4-senozhatsky@chromium.org
-      - 4dc2f97bde64 "zsmalloc: switch handle type to struct zs_handle" (3/11)
+      - 8aa0ec0e54e1 "zsmalloc: switch handle type to struct zs_handle" (3/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-5-senozhatsky@chromium.org
-      - 2ae92426e962 "zsmalloc: encode 1-based obj_idx so valid obj is never 0" (7/11)
+      - 73b981211b9f "zsmalloc: encode 1-based obj_idx so valid obj is never 0" (7/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-9-senozhatsky@chromium.org
-      - 44910fb318f3 "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
+      - 5a32f28e5646 "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-10-senozhatsky@chromium.org
-      - 88ff96e00b4b "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
+      - 66711e38c49d "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-11-senozhatsky@chromium.org
-      - d8eb098ddb5a "zsmalloc: populate new zspage outside class->lock in zs_store()" (10/11)
+      - 3f7a45192872 "zsmalloc: populate new zspage outside class->lock in zs_store()" (10/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-12-senozhatsky@chromium.org
-    - 8fb7f8782f5d "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
+    - c76dc98cf66c "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-zsmalloc_stat-v4-1-fa9197a2e580@gmail.com
     - series "zram: zsmalloc: speed up zspage free path", v3. (2 commits)
-      - e1219c4f14c7 "zsmalloc: free a zspage's pages in one batch" (0/2)
+      - b7f3194f1958 "zsmalloc: free a zspage's pages in one batch" (0/2)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://lore.kernel.org/20261123054746.2579253-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261123054746.2579253-2-senozhatsky@chromium.org
@@ -43,9 +43,9 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - 740733135385 "zsmalloc: fix SPDX license identifier"
+    - e8afd618227a "zsmalloc: fix SPDX license identifier"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://patch.msgid.link/39f6056e0c8834fc3eca2001fcb44f3b6048f74d.1795061575.git.senozhatsky@chromium.org
-      - 51c24fab30bb "mm/zsmalloc: remove unused zpdesc_lock()" (3/5)
+      - 1ed528108f39 "mm/zsmalloc: remove unused zpdesc_lock()" (3/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-4-2f845e94dd50@amd.com

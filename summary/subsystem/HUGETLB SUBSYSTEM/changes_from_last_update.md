@@ -1,18 +1,28 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 1 -> 1 commits (no change)
+- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
+- mm-hotfixes-stable: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 1 commits (no change)
+    - no role, no role : 1 -> 0 commits
+  - dropped commits
+    - 858187069c79 "mm/hugetlb: charge the copy made at fork to the parent"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/20261125-hugetlb_fixes_2-v1-0-db27fd2f71a8@kernel.org
+      - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-1-db27fd2f71a8@kernel.org
+      - Link: : https://lore.kernel.org/5dc5ea66-ba09-48d3-8c72-bcc5c141b6d9@kylinos.cn
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 93 -> 93 commits (no change)
+- mm-unstable: 93 -> 94 commits
   - series: 6 (69) -> 6 (69) (no change)
     - no role, nobody: 7 -> 7 commits (no change)
-    - no role, no role : 56 -> 56 commits (no change)
+    - no role, no role : 56 -> 57 commits
     - no role, maintainer: 14 -> 14 commits (no change)
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, maintainer: 13 -> 13 commits (no change)
+  - new commits
+    - 54226caf3714 "hugetlbfs: don't update i_size and ctime when fallocate() is interrupted"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261208-for-fallocate-v1-1-171b44e94598@kylinos.cn
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

@@ -1,28 +1,34 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 2 -> 2 commits (no change)
+- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
+- mm-hotfixes-stable: 2 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
+    - no role, no role : 1 -> 0 commits
+    - no role, maintainer: 1 -> 0 commits
+  - dropped commits
+    - ef6d4a0d79c2 "mm: swap: make swap_header badpages a flexible array"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261120061750.2973004-1-kaleshsingh@google.com
+    - 65f208e1e608 "mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261105-swapin-large-unmapped-v3-1-d5906e4cf18d@columbia.edu
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 8 -> 8 commits (no change)
+- mm-unstable: 8 -> 9 commits
   - series: 2 (7) -> 2 (7) (no change)
     - no role, reviewer: 3 -> 3 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
+    - no role, maintainer: 1 -> 2 commits
     - reviewer, maintainer: 3 -> 3 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-- mm-new: 2 -> 2 commits (no change)
+  - changed commits
+    - 788558642733 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
+- mm-new: 2 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
     - no role, no role : 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
-  - changed commits
-    - 6565c3e1e48a "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
-      - Authored by no role player, reviewed by a maintainer
-      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
-      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
-      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
+    - no role, maintainer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 2 -> 2 commits (no change)

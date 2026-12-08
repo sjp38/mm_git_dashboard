@@ -1,49 +1,183 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
-- mm-hotfixes-stable: 14 -> 14 commits (no change)
-  - series: 1 (1) -> 1 (1) (no change)
-    - no role, no role : 3 -> 3 commits (no change)
-    - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 6 -> 6 commits (no change)
-    - maintainer, nobody: 3 -> 3 commits (no change)
-    - maintainer, no role : 1 -> 1 commits (no change)
-- mm-hotfixes-unstable: 2 -> 2 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
+- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
+- mm-hotfixes-stable: 14 -> 0 commits
+  - series: 1 (1) -> 0 (0)
+    - no role, no role : 3 -> 0 commits
+    - no role, reviewer: 1 -> 0 commits
+    - no role, maintainer: 6 -> 0 commits
+    - maintainer, nobody: 3 -> 0 commits
+    - maintainer, no role : 1 -> 0 commits
+  - dropped commits
+    - series "mm/damon: three fixes for idle_time overflow and damos_walk() hang". (3)
+      - c10a3664e3a6 "mm/damon/stat: avoid 32-bit overflow in idle time milliseconds (0/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261123150049.81317-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261123150049.81317-2-sj@kernel.org
+    - c66912d6e0be "mm/damon/core: fix damos_walk() hang with zero watermarks interval"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261123150049.81317-3-sj@kernel.org
+      - Link: https://lore.kernel.org/20261121025626.75981-1-evanfengff@gmail.com
+    - b79fa4777f2b "mm/damon/core: do not overwrite wmarks.activated in damos_commit()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261123150049.81317-4-sj@kernel.org
+    - bd33a71136e1 "memcg: free the private ID of a memcg that never comes online"
+      - Authored by a maintainer, reviewed by no role player
+      - Link: https://patch.msgid.link/20261124000439.967403-1-shakeel.butt@linux.dev
+    - 47bf71c09ab8 "mm/msync: return -ENOMEM if page-aligned length overflows"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261120-msync-enomem-fix-v1-1-80282c8c5beb@kernel.org
+      - Link: https://lore.kernel.org/linux-mm/20230321074035.1526157-5-mawupeng1@huawei.com/
+    - 44926897b6c2 "mm/vma: drop mm asynchronously in vma_start_read()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: : https://lore.kernel.org/awXHR007d8MlhJUC@gremlin
+      - Link: : https://lore.kernel.org/CAJuCfpEmFEX5iqLw_c94a97rVrC+xBWpKnO4rVpeDgkUfAPq7Q@mail.gmail.com
+      - Link: https://patch.msgid.link/20261124-vma-read-lock-mmdrop-async-v1-1-257f99f551de@kernel.org
+      - Link: https://lore.kernel.org/all/DN267JUKDRNS.2VMV07CQ58R4X@gmail.com/
+    - 66553146ef02 "mm/hmm: account for subpage offsets in device-private PMDs"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/179342234355.4.16705453209886955762@gmail.com
+      - Link: : https://lore.kernel.org/20261121160037.1a479f3c8b4e860bc23c106d@linux-foundation.org
+    - a0b98d51112d "mm: report all-zero cachestat for DAX mappings"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261125030432.274396-1-bsdhenrymartin@gmail.com
+    - dbbff8e499fc "mm/vmalloc: use dedicated unbound workqueues for vmap drain"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20260905152717.11711-1-urezki@gmail.com
+    - 65f208e1e608 "mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261105-swapin-large-unmapped-v3-1-d5906e4cf18d@columbia.edu
+    - fe366e221e0f "mm/damon/core: make kdamond freezable"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://patch.msgid.link/20261128184311.161492-1-sj@kernel.org
+      - Link: https://lore.kernel.org/20260408080652.1745410-1-linruifeng4@huawei.com [1]
+    - 3e3ec3b71b19 "mm/damon/core: cleanup damos->walk_completed in damos_walk_cancel()"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://patch.msgid.link/20261127203116.92895-1-sj@kernel.org
+    - 3bf51e1c8407 "mm/damon/core: do not update stat for core filter rejecting region"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://patch.msgid.link/20261129185631.89391-1-sj@kernel.org
+    - 858187069c79 "mm/hugetlb: charge the copy made at fork to the parent"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/20261125-hugetlb_fixes_2-v1-0-db27fd2f71a8@kernel.org
+      - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-1-db27fd2f71a8@kernel.org
+      - Link: : https://lore.kernel.org/5dc5ea66-ba09-48d3-8c72-bcc5c141b6d9@kylinos.cn
+- mm-hotfixes-unstable: 2 -> 6 commits
+  - series: 0 (0) -> 1 (4)
     - no role, no role : 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
+    - no role, maintainer: 1 -> 5 commits
+  - new commits
+    - series "mm/damon/paddr: prevent address wrap in action walks", v4. (4)
+      - ae82867fc274 "mm/damon/paddr: prevent address wrap in pageout walks (0/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261207151050.88453-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261207151050.88453-2-sj@kernel.org
+      - 18f9844f321d "mm/damon/paddr: prevent address wrap in LRU action walks (1/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261207151050.88453-3-sj@kernel.org
+      - 848d1f9050ab "mm/damon/paddr: prevent address wrap in migration walks (2/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261207151050.88453-4-sj@kernel.org
+      - 027ff4fb86d0 "mm/damon/paddr: prevent address wrap in stat walks (3/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261207151050.88453-5-sj@kernel.org
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 355 -> 355 commits (no change)
-  - series: 49 (266) -> 49 (266) (no change)
-    - no role, nobody: 18 -> 18 commits (no change)
-    - no role, no role : 130 -> 130 commits (no change)
+- mm-unstable: 355 -> 365 commits
+  - series: 49 (266) -> 53 (276)
+    - no role, nobody: 18 -> 17 commits
+    - no role, no role : 130 -> 132 commits
     - no role, reviewer: 29 -> 29 commits (no change)
-    - no role, maintainer: 90 -> 90 commits (no change)
+    - no role, maintainer: 90 -> 95 commits
     - reviewer, nobody: 1 -> 1 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
-    - maintainer, nobody: 10 -> 10 commits (no change)
+    - maintainer, nobody: 10 -> 14 commits
     - maintainer, no role : 50 -> 50 commits (no change)
     - maintainer, reviewer: 7 -> 7 commits (no change)
     - maintainer, maintainer: 17 -> 17 commits (no change)
-- mm-new: 17 -> 15 commits
-  - series: 4 (12) -> 4 (10)
-    - no role, nobody: 1 -> 0 commits
-    - no role, no role : 5 -> 5 commits (no change)
-    - no role, maintainer: 5 -> 5 commits (no change)
-    - maintainer, nobody: 5 -> 4 commits
-    - maintainer, no role : 1 -> 1 commits (no change)
   - changed commits
-    - 6565c3e1e48a "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
-      - Authored by no role player, reviewed by a maintainer
-      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
-      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
-      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
-  - dropped commits
-    - series "mm: mincore() and MADV_WILLNEED on swapped-out large shmem folios". (4)
-      - 91e86071c21c "mm/mincore: check each page's own swap slot in a large shmem entry (2/4)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261206042154.2023282-1-hang.zhengyang1010@gmail.com
-      - 7591a647c7f3 "mm/madvise: make MADV_WILLNEED read all of a large shmem swap entry (3/4)"
+    - series "mm/vmalloc: Speed up ioremap, vmalloc and vmap with contiguous memory", v12. (10)
+      - dc2b1df7b373 "mm/vmalloc: extend page table walk to support larger page_shift sizes and eliminate page table rewalk (6/10)"
+        - Authored by no role player, reviewed by no role player
+        - added "[jiangwen6@xiaomi.com: use an unsigned long page index in the walker]"
+        - added "Link: : https://patch.msgid.link/20261111030920.1297625-1-jiangwenxiaomi@gmail.com"
+        - Link: : https://patch.msgid.link/20261111030920.1297625-1-jiangwenxiaomi@gmail.com
+        - Link: https://patch.msgid.link/20261107134953.748622-8-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com
+        - Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com
+    - series "mm/damon: treat DAMOS core filters as a primary target selection method", v3. (3)
+      - 302bf18fc199 "mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests (0/3)"
         - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261204234637.93274-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261204234637.93274-2-sj@kernel.org
+      - 4a8a2bdb5abd "mm/damon/core: apply damos core filter in __damos_valid_target() (1/3)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261204234637.93274-3-sj@kernel.org
+    - 788558642733 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
+    - series "memcg: fix memcg stat updates made in NMI". (2)
+      - b4779fd168dd "memcg: add NMI stat deltas before marking the css updated (0/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261204215709.4129739-1-shakeel.butt@linux.dev
+        - Link: https://patch.msgid.link/20261204215709.4129739-2-shakeel.butt@linux.dev
+      - 9e75bc58ddc4 "memcg: make memcg_uncharge_kmem() NMI safe (1/2)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261204215709.4129739-3-shakeel.butt@linux.dev
+    - series "mm: memcg: fix memory.high allocator throttling", v2. (2)
+      - 03ee4956401c "mm: memcg: fix zero throttle delay on 32-bit kernels (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/cover.1796367145.git.zhuhui@kylinos.cn
+        - Link: https://patch.msgid.link/1ef1fa130f9bd4a94bf92335486729f05034c30d.1796367145.git.zhuhui@kylinos.cn
+      - 35720232ce62 "mm: memcg: fix memory.high throttle lost to u64 overflow (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/32198723709067dfefc0d7048e03586a25714453.1796367145.git.zhuhui@kylinos.cn
+        - Link: https://lore.kernel.org/all/20260818012115.65838-1-husong@kylinos.cn/
+        - Link: https://lore.kernel.org/all/20261029073857.974-1-zhangjiao2@cmss.chinamobile.com/
+    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
+      - 0adf8bd2d15c "mm: list_lru: index per-memcg lists by memory CSS ID (0/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
+        - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/lkml/20260904033503.4067283-1-qinyuntan@linux.alibaba.com/ [1]
+        - Link: https://sashiko.dev/#/patchset/20260904033503.4067283-1-qinyuntan@linux.alibaba.com [2]
+        - Link: https://lore.kernel.org/lkml/20260910080722.3961351-1-qinyuntan@linux.alibaba.com/ [3]
+        - Link: https://lore.kernel.org/lkml/arNK64PxTXbVEhis@gourry-fedora-PF4VCD3F/ [4]
+        - Link: https://lore.kernel.org/lkml/20260907110111.2286932-1-qinyuntan@linux.alibaba.com/ [5]
+        - Link: https://lore.kernel.org/lkml/20261013031221.1997194-1-qinyuntan@linux.alibaba.com/ [6]
+        - Link: https://lore.kernel.org/lkml/20261120191122.f31167fc1c987196e5a0b86b@linux-foundation.org/ [7]
+      - 78cdab394034 "mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus (1/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261123105334.2524066-3-qinyuntan@linux.alibaba.com
+      - 2294c229195d "mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker (2/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261123105334.2524066-4-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/all/ah9PGv12mqai84ES@cmpxchg.org/
+        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
+      - a968f2c2f4f6 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB (3/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-new -> mm-unstable
+        - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
+  - dropped commits
+    - series "mm/vmalloc: Speed up ioremap, vmalloc and vmap with contiguous memory", v12. (10)
+      - a881d99979a0 "mm-vmalloc-extend-page-table-walk-to-support-larger-page_shift-sizes-and-eliminate-page-table-rewalk-fix (7/10)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261111030920.1297625-1-jiangwenxiaomi@gmail.com
+- mm-new: 15 -> 4 commits
+  - series: 4 (10) -> 0 (0)
+    - no role, no role : 5 -> 3 commits
+    - no role, maintainer: 5 -> 0 commits
+    - maintainer, nobody: 4 -> 0 commits
+    - maintainer, no role : 1 -> 1 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 6 -> 6 commits (no change)

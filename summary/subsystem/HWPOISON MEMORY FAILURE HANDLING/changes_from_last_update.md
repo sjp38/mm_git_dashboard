@@ -1,15 +1,23 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
+- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 14 -> 14 commits (no change)
+- mm-unstable: 14 -> 13 commits
   - series: 2 (2) -> 2 (2) (no change)
     - no role, maintainer: 4 -> 4 commits (no change)
-    - maintainer, nobody: 1 -> 1 commits (no change)
+    - maintainer, nobody: 1 -> 0 commits
     - maintainer, maintainer: 9 -> 9 commits (no change)
+  - changed commits
+    - 1c6a9f466082 "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "[akpm@linux-foundation.org: fix sashiko thing]"
+      - added "Closes:  https://sashiko.dev/#/patchset/1c93b263b19d4465899bb81efd62bcb3.1@linux-foundation.org?part=4"
+  - dropped commits
+    - 27eefc73dcb7 "selftests/mm/memory-failure: clean up page-cache files after failed assertions"
+      - Authored by a maintainer, reviewed by nobody
 - mm-new: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, no role : 1 -> 1 commits (no change)

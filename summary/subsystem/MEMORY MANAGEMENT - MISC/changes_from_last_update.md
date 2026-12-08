@@ -1,27 +1,68 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc4-745-g6cce17ffe54a (no change)
+- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 108 -> 108 commits (no change)
+- mm-unstable: 108 -> 103 commits
   - series: 9 (66) -> 9 (66) (no change)
     - no role, nobody: 10 -> 10 commits (no change)
     - no role, no role : 37 -> 37 commits (no change)
     - no role, reviewer: 3 -> 3 commits (no change)
     - no role, maintainer: 26 -> 26 commits (no change)
-    - maintainer, nobody: 10 -> 10 commits (no change)
+    - maintainer, nobody: 10 -> 5 commits
     - maintainer, no role : 11 -> 11 commits (no change)
     - maintainer, maintainer: 11 -> 11 commits (no change)
-- mm-new: 5 -> 4 commits
-  - series: 1 (5) -> 1 (4)
-    - no role, nobody: 4 -> 4 commits (no change)
-    - maintainer, nobody: 1 -> 0 commits
+  - changed commits
+    - series "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro", v7. (3)
+      - f890b80cf39a "kselftest: mm: rename read_pmd_pagesize() to pmd_psize() (0/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - added "[akpm@linux-foundation.org: add a temporary back-compat define for -next integration reasons]"
+        - Link: https://lore.kernel.org/20261013-fix_hpage_macro-v7-0-3d77129e0557@arm.com
+        - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-1-3d77129e0557@arm.com
+    - series "selftests/mm: add MADV_COLD and MADV_PAGEOUT contract tests", v3. (7)
+      - 3fb61bf7f49d "selftests/mm: check MADV_COLD and MADV_PAGEOUT on partly advised THPs (4/7)"
+        - Authored by no role player, reviewed by no role player
+        - added "[akpm@linux-foundation.org: read_pmd_pagesize() was renamed to pmd_psize()]"
+        - Link: https://patch.msgid.link/20261019171206.3331374-6-gourry@gourry.net
+    - 7f6c26beab46 "selftests/mm: allocate nr_pages based on pmd size for uffd pmd_move tests"
+      - Authored by no role player, reviewed by nobody
+      - added "[akpm@linux-foundation.org: retain move-pmd coverage and verify huge PMDs]"
+      - Link: https://lore.kernel.org/20261113040045.1439391-1-jocolema@redhat.com
+      - Link: https://lore.kernel.org/all/20261103202049.499206-1-jocolema@redhat.com
+      - Link: : https://lore.kernel.org/38118330-5cd6-4f32-9098-a3d07cc7b3cf@linux.dev
+    - 1c6a9f466082 "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "[akpm@linux-foundation.org: fix sashiko thing]"
+      - added "Closes:  https://sashiko.dev/#/patchset/1c93b263b19d4465899bb81efd62bcb3.1@linux-foundation.org?part=4"
+    - series "mm/mlock: make zero length requests a no-op and reject wrapping ranges". (3)
+      - 80ce2f311ffe "selftests/mm: test mlock() and munlock() range normalisation (2/3)"
+        - Authored by no role player, reviewed by nobody
+        - added "[akpm@linux-foundation.org: fix 32-on-64 checking]Link: https://patch.msgid.link/20261102074412.189554-4-azpijr@gmail.com"
+        - dropped "Link: https://patch.msgid.link/20261102074412.189554-4-azpijr@gmail.com"
   - dropped commits
-    - series "mm: mincore() and MADV_WILLNEED on swapped-out large shmem folios". (4)
-      - 420c95ab5b2d "selftests/mm: test MADV_WILLNEED on a swapped-out large tmpfs folio (1/4)"
+    - series "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro", v7. (3)
+      - a91c479bd3b2 "kselftest-mm-rename-read_pmd_pagesize-to-pmd_psize-fix (1/3)"
         - Authored by a maintainer, reviewed by nobody
+    - series "selftests/mm: add MADV_COLD and MADV_PAGEOUT contract tests", v3. (7)
+      - 83c3db3d325b "selftests-mm-check-madv_cold-and-madv_pageout-on-partly-advised-thps-fix (5/7)"
+        - Authored by a maintainer, reviewed by nobody
+    - 65f3f09f69c5 "selftests/mm: retain move-pmd coverage and verify huge PMDs"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261113040045.1439391-1-jocolema@redhat.com [1]
+      - Link: : https://lore.kernel.org/20261115153013.1801047-1-jocolema@redhat.com
+    - 27eefc73dcb7 "selftests/mm/memory-failure: clean up page-cache files after failed assertions"
+      - Authored by a maintainer, reviewed by nobody
+    - 5208b37b829f "selftests-mm-test-mlock-and-munlock-range-normalisation-fix"
+      - Authored by a maintainer, reviewed by nobody
+- mm-new: 4 -> 5 commits
+  - series: 1 (4) -> 1 (4) (no change)
+    - no role, nobody: 4 -> 5 commits
+  - new commits
+    - fb7215802075 "selftests/mm: check mprotect return values in soft-dirty test"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/28A603EA0DDD56D6%2B20261208061340.3146-1-warren.xiong@ugreen.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

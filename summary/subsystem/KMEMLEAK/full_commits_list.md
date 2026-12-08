@@ -1,4 +1,4 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a
+- baseline: v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
@@ -7,23 +7,23 @@
     - no role, maintainer: 2 commits
     - maintainer, nobody: 3 commits
   - full commits list
-    - ef1ecd853dfc "mm: kmemleak: scan modified objects as soon as they are grayed"
+    - 3dbb4fc36d72 "mm: kmemleak: scan modified objects as soon as they are grayed"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261030-kmemleak-gray-drain-v2-1-3ec29a96668e@debian.org
-    - 51d74d461aae "mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended"
+    - c7dc41bce9d3 "mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261112-kmemleak-scan-lock-break-v1-1-95808108d03c@debian.org
     - series "mm: kmemleak: fix the disable-time cleanup races". (3 commits)
-      - a961798107db "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup" (0/3)
+      - 4218ffffc643 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup" (0/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
         - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
         - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
         - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
-      - acc29f286c7b "mm: kmemleak: do not hex dump objects once free tracking has stopped" (1/3)
+      - 59ed17154c31 "mm: kmemleak: do not hex dump objects once free tracking has stopped" (1/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
-      - be86120011b9 "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
+      - f644bb2b8ab4 "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
