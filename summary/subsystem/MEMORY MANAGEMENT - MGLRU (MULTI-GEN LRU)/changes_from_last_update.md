@@ -3,130 +3,57 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 59 -> 62 commits
-  - series: 6 (49) -> 7 (50)
+- mm-stable: 0 -> 5 commits
+  - series: 0 (0) -> 2 (4)
+    - no role, reviewer: 0 -> 2 commits
+    - no role, maintainer: 0 -> 3 commits
+  - changed commits
+    - series "mm: multi-gen LRU: replace get_lruvec() with mem_cgroup_lruvec()", v2. (2)
+      - ef67649c0bb3 "mm: multi-gen LRU: use mem_cgroup_lruvec() in get_lruvec() (0/2)"
+        - Authored by no role player, reviewed by a reviewer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261026202313.63122-1-sidchintamaneni@gmail.com
+        - Link: https://patch.msgid.link/20261026202313.63122-2-sidchintamaneni@gmail.com
+        - Link: https://lore.kernel.org/linux-mm/20261017050928.128582-2-sidchintamaneni@gmail.com/ [1]
+      - c02ff3847e72 "mm: multi-gen LRU: remove get_lruvec() (1/2)"
+        - Authored by no role player, reviewed by a reviewer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261026202313.63122-3-sidchintamaneni@gmail.com
+    - series "mm/vmscan: remove obsolete offlined memcg reclaim handling". (2)
+      - a7dda4fa096e "mm/vmscan: remove redundant !mem_cgroup_online() checks (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261028010611.3929937-1-tjmercier@google.com
+        - Link: https://patch.msgid.link/20261028010611.3929937-2-tjmercier@google.com
+      - c282fcb5008b "mm/mglru: stop rotating offlined memcgs to the old generation (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261028010611.3929937-3-tjmercier@google.com
+    - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
+      - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
+- mm-unstable: 62 -> 57 commits
+  - series: 7 (50) -> 5 (46)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 6 -> 7 commits
-    - no role, reviewer: 19 -> 20 commits
-    - no role, maintainer: 12 -> 12 commits (no change)
-    - reviewer, nobody: 1 -> 2 commits
+    - no role, no role : 7 -> 7 commits (no change)
+    - no role, reviewer: 20 -> 18 commits
+    - no role, maintainer: 12 -> 9 commits
+    - reviewer, nobody: 2 -> 2 commits (no change)
     - maintainer, nobody: 2 -> 2 commits (no change)
     - maintainer, no role : 14 -> 14 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
-  - new commits
-    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4)
-      - aff6bcea1db9 "mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h (0/4)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261208034431.2106799-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261208034431.2106799-2-songmuchun@bytedance.com
-        - Link: https://lore.kernel.org/20260903122128.12264-4-songmuchun@bytedance.com/ [1]
-        - Link: https://lore.kernel.org/20261205121205.83068-1-songmuchun@bytedance.com/ [2]
-    - 69c857d2cbaa "mm: memcg: always move nr_pages on reparenting for all zones"
+  - changed commits
+    - 0ce63efd9831 "mm: memcg: always move nr_pages on reparenting for all zones"
       - Authored by no role player, reviewed by a reviewer
+      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
+      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
       - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
       - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-    - cc8a9d5d6fbf "fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch"
-      - Authored by a reviewer, reviewed by nobody
-      - Link: https://patch.msgid.link/20261203084013.13396-1-baohua@kernel.org
-  - changed commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
-      - 465d27019c78 "mm/memcontrol: allow update of LRU statistic without holding LRU lock (0/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - added "Link: https://lore.kernel.org/20261209-mglru-fg-v9-0-9a20fce0c70d@tencent.com"
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-1-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-1-64f81c876c15@tencent.com"
-        - dropped "Link: https://lore.kernel.org/20261204-mglru-fg-v8-0-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://lore.kernel.org/20261209-mglru-fg-v9-0-9a20fce0c70d@tencent.com
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-1-9a20fce0c70d@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/387237c3-c2f8-4782-9ba6-481f459cf7f2@linux.dev/
-        - Link: https://lore.kernel.org/20261029204157.117879-1-joannelkoong@gmail.com [1]
-      - 9a116c09eff5 "mm/mglru: rename the generation offset in lru_gen_folio_seq() (3/19)"
-        - Authored by no role player, reviewed by a reviewer
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-4-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-4-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-4-9a20fce0c70d@tencent.com
-      - d22944db08a5 "mm/mglru: make generation page counters atomic (4/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-5-9a20fce0c70d@tencent.com"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-5-64f81c876c15@tencent.com"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-5-9a20fce0c70d@tencent.com
-      - f5de4cac66ac "mm/mglru: skip the flags cmpxchg when nothing changes (5/19)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-6-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-6-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-6-9a20fce0c70d@tencent.com
-      - 65ccc028a85d "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-7-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-7-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-7-9a20fce0c70d@tencent.com
-      - db82fc420596 "mm/mglru: make folio lru referenced times count a generic API (7/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-8-9a20fce0c70d@tencent.com"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-8-64f81c876c15@tencent.com"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-8-9a20fce0c70d@tencent.com
-      - 71cc160f96df "mm/mglru: move add/del LRU size accounting out of lru_gen_update_size() (8/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-9-9a20fce0c70d@tencent.com"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-9-64f81c876c15@tencent.com"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-9-9a20fce0c70d@tencent.com
-      - a961897979b0 "mm/mglru, gup: mark folios referenced via a fast helper (9/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-10-9a20fce0c70d@tencent.com"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-10-64f81c876c15@tencent.com"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-10-9a20fce0c70d@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/20261201192218.3cbb143406a2744a33e555ec@linux-foundation.org/
-      - 1713a9db3aa7 "mm/mglru, smaps: convert to LRU refs based operations for MGLRU (10/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-11-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-11-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-11-9a20fce0c70d@tencent.com
-      - 36bfcc883250 "mm: factor out folio_mark_accessed_vma() (14/19)"
-        - Authored by a maintainer, reviewed by nobody
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-15-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - f88adc2c517f "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-      - 60008fde3b45 "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
-      - d83894769113 "mm/mglru: make folio_inc_lru_refs lruvec lockless (18/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-19-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-19-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-19-9a20fce0c70d@tencent.com
-- mm-new: 0 -> 1 commits
+- mm-new: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 0 -> 1 commits
-  - new commits
-    - 0f9c6d831e40 "mm/mglru: prefetch the previous folio in scan_folios()"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261207071321.3788560-1-ridong.chen@linux.dev
+    - no role, reviewer: 1 -> 1 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

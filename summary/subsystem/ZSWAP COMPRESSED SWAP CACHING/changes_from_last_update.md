@@ -3,22 +3,68 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 0 commits (no change)
+- mm-stable: 0 -> 11 commits
+  - series: 0 (0) -> 2 (7)
+    - no role, maintainer: 0 -> 8 commits
+    - maintainer, maintainer: 0 -> 3 commits
+  - changed commits
+    - series "mm: zswap: reduce request contention on loads", v4. (3)
+      - eb2cb0491cb0 "mm: zswap: use separate compression and decompression requests (0/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261017160918.2738626-1-usama.arif@linux.dev
+        - Link: https://patch.msgid.link/20261017160918.2738626-2-usama.arif@linux.dev
+        - Link: https://lore.kernel.org/all/20261005122036.718976-10-senozhatsky@chromium.org/ [1]
+    - a41343dfa93d "mm: zswap: use stack requests for synchronous decompression"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261017160918.2738626-4-usama.arif@linux.dev
+    - series "mm/zswap: batch the writeback IO". (2)
+      - 009e93bf8592 "mm/zswap: batch the writeback IO of consecutive entries (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261007153507.50715-1-alex@ghiti.fr
+        - Link: https://patch.msgid.link/20261007153507.50715-2-alex@ghiti.fr
+      - dc411c25fcd7 "mm/zswap: plug the writeback IO of an LRU walk (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261007153507.50715-3-alex@ghiti.fr
+    - 69c4051921be "mm: bypass swap readahead for zswap"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261102144835.304017-1-alex@ghiti.fr
+    - 40cfea1322fd "mm/zswap: validate dlen and normalize comp_ret on compression success"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261022232734.496064-1-suseendranb@google.com
+    - d2ccd97a7554 "selftests/cgroup: test_zswap: check malloc() return value"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261104095315.2326-1-zhangchujun@cmss.chinamobile.com
+    - series "zsmalloc: redesign object alloc API", v3. (11)
+      - 16cafb05a73b "zsmalloc: switch handle type to struct zs_handle (3/11)"
+        - Authored by a maintainer, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261111064707.2568433-5-senozhatsky@chromium.org
+      - 4761a6f86aa4 "zswap: do not free the entry if its pool is NULL (6/11)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261111064707.2568433-8-senozhatsky@chromium.org
+      - e26c5a875a8f "zsmalloc: embed struct zs_handle into zram and zswap entries (8/11)"
+        - Authored by a maintainer, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261111064707.2568433-10-senozhatsky@chromium.org
+      - 6dd137e3457f "zsmalloc: fold zs_obj_write() into zs_store() (9/11)"
+        - Authored by a maintainer, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261111064707.2568433-11-senozhatsky@chromium.org
+- mm-unstable: 13 -> 2 commits
+  - series: 2 (9) -> 0 (1)
+    - no role, maintainer: 10 -> 2 commits
+    - maintainer, maintainer: 3 -> 0 commits
+- mm-new: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 13 -> 13 commits (no change)
-  - series: 2 (9) -> 2 (9) (no change)
-    - no role, maintainer: 10 -> 10 commits (no change)
-    - maintainer, maintainer: 3 -> 3 commits (no change)
-- mm-new: 0 -> 2 commits
-  - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, maintainer: 0 -> 2 commits
-  - new commits
-    - 806cc70dd329 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - e8976ad66c10 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+    - maintainer, maintainer: 2 -> 2 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

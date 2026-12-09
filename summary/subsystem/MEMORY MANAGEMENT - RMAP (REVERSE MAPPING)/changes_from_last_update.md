@@ -3,31 +3,19 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 0 commits (no change)
+- mm-stable: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 5 -> 4 commits
-  - series: 0 (3) -> 0 (2)
-    - no role, no role : 4 -> 3 commits
-    - no role, maintainer: 1 -> 1 commits (no change)
+    - no role, maintainer: 0 -> 1 commits
   - changed commits
-    - series "mm/hugetlb: various fixes (2)", v3. (32)
-      - 81a7fe425e46 "hugetlbfs: fix deadlock between hole punching and memory failure (13/32)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org"
-        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org"
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
-      - 6d0d26db0090 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs (21/32)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org"
-        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
-        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-26-9bbeabb555d2@kernel.org"
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org
-  - dropped commits
-    - series "mm/hugetlb: various fixes (2)", v2. (34)
-      - 22af3445cbc4 "mm/hugetlb: serialize private faults with truncation (21/34)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
+    - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
+      - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
+- mm-unstable: 4 -> 3 commits
+  - series: 0 (2) -> 0 (2) (no change)
+    - no role, no role : 3 -> 3 commits (no change)
+    - no role, maintainer: 1 -> 0 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

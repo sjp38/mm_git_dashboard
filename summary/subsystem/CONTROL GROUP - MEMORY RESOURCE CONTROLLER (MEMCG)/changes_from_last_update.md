@@ -3,46 +3,104 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 29 -> 30 commits
-  - series: 9 (24) -> 9 (24) (no change)
-    - no role, nobody: 1 -> 1 commits (no change)
+- mm-stable: 0 -> 15 commits
+  - series: 0 (0) -> 4 (15)
+    - no role, nobody: 0 -> 1 commits
+    - no role, maintainer: 0 -> 9 commits
+    - maintainer, no role : 0 -> 1 commits
+    - maintainer, reviewer: 0 -> 4 commits
+  - changed commits
+    - series "memcg: Misc cleanup and perf improvement for TCP.", v3. (4)
+      - 1998eebfeec1 "memcg: remove unnecessary READ_ONCE() under memcg_stock.lock (0/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261029194452.3189365-1-kuniyu@google.com
+        - Link: https://patch.msgid.link/20261029194452.3189365-2-kuniyu@google.com
+      - de1ae8cb45a4 "memcg: reduce nesting in consume_stock() and refill_stock() (1/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261029194452.3189365-3-kuniyu@google.com
+      - 173bb3721ff1 "memcg: annotate slow paths in consume_stock() and refill_stock() (2/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261029194452.3189365-4-kuniyu@google.com
+      - ce857f202923 "memcg: uncharge pages outside memcg_stock.lock in refill_stock() (3/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261029194452.3189365-5-kuniyu@google.com
+    - series "memcg: reduce cacheline contention from lruvec stat", v3. (2)
+      - 8f1d1069217a "memcg: reduce cacheline contention between lruvec stat updates and LRU lists (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261023195417.1391216-1-joannelkoong@gmail.com
+        - Link: https://lore.kernel.org/20261023195417.1391216-2-joannelkoong@gmail.com
+        - Link: https://www.intel.com/content/dam/doc/manual/64-ia-32-architectures-optimization-manual.pdf [1] (bottom of page 62/800)
+        - Link: https://lore.kernel.org/linux-fsdevel/CAJnrk1ZezmmzrYdf8KP6re_a76izMS=qGPeC8ZZXiteHyZZC-Q@mail.gmail.com/
+      - 388350050d1c "memcg: don't go through the lruvec for folio and kmem lruvec stat updates (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261023195417.1391216-3-joannelkoong@gmail.com
+    - series "mm: memcontrol: remove two unused helpers", v1. (2)
+      - a4532959069e "mm: memcontrol: remove mod_memcg_page_state() (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261014-memcg-unused-page-helpers-v1-0-240b37c53831@columbia.edu
+        - Link: https://patch.msgid.link/20261014-memcg-unused-page-helpers-v1-1-240b37c53831@columbia.edu
+      - 5390da116672 "mm: memcontrol: remove page_memcg_check() (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261014-memcg-unused-page-helpers-v1-2-240b37c53831@columbia.edu
+    - series "memcg: clean up memory.high enforcement", v2. (5)
+      - 5ad0dd725829 "memcg: move memory.high enforcement out of try_charge_memcg() (0/5)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261030205418.341214-1-shakeel.butt@linux.dev
+        - Link: https://patch.msgid.link/20261030205418.341214-2-shakeel.butt@linux.dev
+      - ff910193b2de "memcg: force charges from reclaim before trying the limits (1/5)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261030205418.341214-3-shakeel.butt@linux.dev
+      - 10157c2282f2 "memcg: use high_work for kernel threads (2/5)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261030205418.341214-4-shakeel.butt@linux.dev
+      - e977424d7291 "memcg: use high_work for remote charges (3/5)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261030205418.341214-5-shakeel.butt@linux.dev
+      - c9359f2b66a7 "memcg: simplify high limit handling after a charge (4/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261030205418.341214-6-shakeel.butt@linux.dev
+    - series "mm/vmscan: remove obsolete offlined memcg reclaim handling". (2)
+      - c282fcb5008b "mm/mglru: stop rotating offlined memcgs to the old generation (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261028010611.3929937-3-tjmercier@google.com
+    - series "mm/hugetlb: Fix CMA parsing, flags and usage accounting", v3. (4)
+      - 067604b814e9 "mm/hugetlb: account NR_HUGETLB at folio state transitions (3/4)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261106100521.30099-5-kaitao.cheng@linux.dev
+- mm-unstable: 30 -> 15 commits
+  - series: 9 (24) -> 5 (9)
+    - no role, nobody: 1 -> 0 commits
     - no role, no role : 3 -> 3 commits (no change)
-    - no role, reviewer: 1 -> 2 commits
-    - no role, maintainer: 14 -> 14 commits (no change)
+    - no role, reviewer: 2 -> 2 commits (no change)
+    - no role, maintainer: 14 -> 5 commits
     - maintainer, nobody: 3 -> 3 commits (no change)
-    - maintainer, no role : 3 -> 3 commits (no change)
-    - maintainer, reviewer: 4 -> 4 commits (no change)
-  - new commits
-    - 69c857d2cbaa "mm: memcg: always move nr_pages on reparenting for all zones"
+    - maintainer, no role : 3 -> 2 commits
+    - maintainer, reviewer: 4 -> 0 commits
+  - changed commits
+    - 0ce63efd9831 "mm: memcg: always move nr_pages on reparenting for all zones"
       - Authored by no role player, reviewed by a reviewer
+      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
+      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
       - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
       - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-  - changed commits
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
-      - 44f455b2a06b "mm/memcontrol: avoid potential counter leak when reparenting local stats (1/19)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com"
-        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-2-64f81c876c15@tencent.com"
-        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com
-      - e2425b860920 "mm/memcg: add folio-based lruvec live helper (2/19)"
-        - Authored by no role player, reviewed by no role player
-        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-3-9a20fce0c70d@tencent.com"
-        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-3-64f81c876c15@tencent.com"
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-3-9a20fce0c70d@tencent.com
-- mm-new: 0 -> 2 commits
+- mm-new: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, maintainer: 0 -> 2 commits
-  - new commits
-    - 806cc70dd329 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - e8976ad66c10 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+    - maintainer, maintainer: 2 -> 2 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

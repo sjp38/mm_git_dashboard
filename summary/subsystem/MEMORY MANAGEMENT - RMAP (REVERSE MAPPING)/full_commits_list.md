@@ -1,24 +1,26 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 4 total, 0 (2) series, 2 non-series commits
+- mm-stable: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
-    - no role, no role : 3 commits
     - no role, maintainer: 1 commits
   - full commits list
-    - fa09007aa26d "mm: split out memory-failure declarations from internal.h"
+    - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
       - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-    - e9e9c63b4e83 "mm/hugetlb: serialize page-cache allocations with truncation"
+- mm-unstable: 3 total, 0 (2) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 3 commits
+  - full commits list
+    - d4d566ce055d "mm/hugetlb: serialize page-cache allocations with truncation"
       - Authored by no role player, reviewed by no role player
       - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
-      - 81a7fe425e46 "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
+      - f6e3052e7eaf "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
-      - 6d0d26db0090 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
+      - b209bc87517d "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

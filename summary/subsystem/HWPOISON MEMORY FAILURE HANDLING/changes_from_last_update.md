@@ -3,32 +3,27 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 0 commits (no change)
+- mm-stable: 0 -> 2 commits
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 13 -> 16 commits
-  - series: 2 (2) -> 2 (3)
-    - no role, no role : 0 -> 2 commits
-    - no role, maintainer: 4 -> 4 commits (no change)
-    - maintainer, no role : 0 -> 1 commits
-    - maintainer, maintainer: 9 -> 9 commits (no change)
-  - new commits
-    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4)
-      - 8545cd40aef0 "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized (3/4)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
+    - no role, maintainer: 0 -> 2 commits
   - changed commits
-    - 752aea03f872 "mm/memory-failure: fix races when handling free HugeTLB folios"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
-      - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
-    - 7fb9153eaf22 "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
-      - Authored by a maintainer, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-- mm-new: 2 -> 0 commits
+    - c825e67825d8 "tools/mm: add hwpoison-panic tool"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20260813-memory_failure_rewrite_test-v3-1-f9fb6542cbff@debian.org
+    - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
+      - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
+- mm-unstable: 16 -> 14 commits
+  - series: 2 (3) -> 2 (3) (no change)
+    - no role, no role : 2 -> 2 commits (no change)
+    - no role, maintainer: 4 -> 2 commits
+    - maintainer, no role : 1 -> 1 commits (no change)
+    - maintainer, maintainer: 9 -> 9 commits (no change)
+- mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 0 commits
-    - maintainer, no role : 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

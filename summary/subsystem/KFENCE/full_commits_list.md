@@ -1,20 +1,23 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 3 total, 1 (2) series, 1 non-series commits
+- mm-stable: 2 total, 1 (2) series, 0 non-series commits
   - author/reviewer role stat
-    - no role, maintainer: 3 commits
+    - no role, maintainer: 2 commits
   - full commits list
     - series "kfence: fix pool allocation failure handling", v2. (3 commits)
-      - 8e70888e4ce7 "kfence: fix pool cleanup on metadata allocation failure" (0/3)
+      - 221dd757c0e6 "kfence: fix pool cleanup on metadata allocation failure" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793242457.git.liuyun01@kylinos.cn
         - Link: https://patch.msgid.link/7e0fc28c73fbb594c296f6121ca506392511ba5e.1793242457.git.liuyun01@kylinos.cn
-      - c8502a5215e6 "kfence: clear the pool pointer before freeing pages" (1/3)
+      - 348d8edba8cb "kfence: clear the pool pointer before freeing pages" (1/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/2fab8aaa82ab2004e706fd7ec8dac20427976457.1793242457.git.liuyun01@kylinos.cn
-    - 3dccfa87ebdc "kfence: use a nofault store to zero the guard page"
+- mm-unstable: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, maintainer: 1 commits
+  - full commits list
+    - f8faca5fea12 "kfence: use a nofault store to zero the guard page"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261129-kfence_guard_zero-v2-1-d99b004b1671@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
@@ -23,6 +26,6 @@
   - author/reviewer role stat
     - no role, no role : 1 commits
   - full commits list
-      - 0020d3a37021 "hibernation, KFENCE: explicitly map/unmap KFENCE pages" (3/5)
+      - 0203cf3fc895 "hibernation, KFENCE: explicitly map/unmap KFENCE pages" (3/5)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20260926-hibernation-v2-4-235f69f3ab2a@kernel.org

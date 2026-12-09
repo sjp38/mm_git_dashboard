@@ -1,13 +1,15 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 10 total, 2 (7) series, 3 non-series commits
+- mm-stable: 7 total, 2 (6) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, reviewer: 3 commits
+    - no role, maintainer: 1 commits
+    - reviewer, maintainer: 3 commits
+- mm-unstable: 3 total, 0 (1) series, 2 non-series commits
   - author/reviewer role stat
     - no role, no role : 1 commits
-    - no role, reviewer: 3 commits
-    - no role, maintainer: 2 commits
-    - reviewer, maintainer: 3 commits
+    - no role, maintainer: 1 commits
     - maintainer, no role : 1 commits
 - mm-new: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat

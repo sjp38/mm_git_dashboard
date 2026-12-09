@@ -1,36 +1,39 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 8 total, 1 (7) series, 1 non-series commits
+- mm-stable: 6 total, 0 (6) series, 0 non-series commits
   - author/reviewer role stat
-    - no role, maintainer: 1 commits
-    - maintainer, no role : 4 commits
+    - maintainer, no role : 3 commits
     - maintainer, maintainer: 3 commits
   - full commits list
-      - a0bf47b0de9b "zsmalloc: return handle from obj_allocated()" (2/11)
+      - 180fb00fe8e0 "zsmalloc: return handle from obj_allocated()" (2/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-4-senozhatsky@chromium.org
-      - 6570936a0bdd "zsmalloc: switch handle type to struct zs_handle" (3/11)
+      - 16cafb05a73b "zsmalloc: switch handle type to struct zs_handle" (3/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-5-senozhatsky@chromium.org
-      - dca60ad60aa4 "zsmalloc: encode 1-based obj_idx so valid obj is never 0" (7/11)
+      - 9d7687994290 "zsmalloc: encode 1-based obj_idx so valid obj is never 0" (7/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-9-senozhatsky@chromium.org
-      - 513662dcb4dc "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
+      - e26c5a875a8f "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-10-senozhatsky@chromium.org
-      - 1f2e48eaa41e "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
+      - 6dd137e3457f "zsmalloc: fold zs_obj_write() into zs_store()" (9/11)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261111064707.2568433-11-senozhatsky@chromium.org
-      - 3a427b9fff0b "zsmalloc: populate new zspage outside class->lock in zs_store()" (10/11)
+      - 72bfdbd47795 "zsmalloc: populate new zspage outside class->lock in zs_store()" (10/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-12-senozhatsky@chromium.org
-    - 3b3b9f29775b "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
+- mm-unstable: 2 total, 1 (1) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, maintainer: 1 commits
+    - maintainer, no role : 1 commits
+  - full commits list
+    - b63eb26460ad "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-zsmalloc_stat-v4-1-fa9197a2e580@gmail.com
     - series "zram: zsmalloc: speed up zspage free path", v3. (2 commits)
-      - 8cdb41095b9f "zsmalloc: free a zspage's pages in one batch" (0/2)
+      - ad895891b5ee "zsmalloc: free a zspage's pages in one batch" (0/2)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://lore.kernel.org/20261123054746.2579253-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261123054746.2579253-2-senozhatsky@chromium.org
@@ -43,9 +46,9 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - 65fcbc82de1c "zsmalloc: fix SPDX license identifier"
+    - 904555d595a9 "zsmalloc: fix SPDX license identifier"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://patch.msgid.link/39f6056e0c8834fc3eca2001fcb44f3b6048f74d.1795061575.git.senozhatsky@chromium.org
-      - b19d7a03ea54 "mm/zsmalloc: remove unused zpdesc_lock()" (3/5)
+      - 95e91d1c1199 "mm/zsmalloc: remove unused zpdesc_lock()" (3/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-4-2f845e94dd50@amd.com

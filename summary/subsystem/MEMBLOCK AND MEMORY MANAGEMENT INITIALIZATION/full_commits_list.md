@@ -1,51 +1,53 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 12 total, 1 (11) series, 1 non-series commits
+- mm-stable: 1 total, 0 (1) series, 0 non-series commits
+  - author/reviewer role stat
+    - maintainer, maintainer: 1 commits
+  - full commits list
+      - 8818ea167e4e "mm: hugetlb_vmemmap: simplify shared tail page handling" (7/13)
+        - Authored by a maintainer, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261107022756.77731-9-songmuchun@bytedance.com
+- mm-unstable: 11 total, 1 (10) series, 1 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
     - no role, no role : 10 commits
-    - maintainer, maintainer: 1 commits
   - full commits list
-      - 28110e1aaf17 "mm: hugetlb_vmemmap: simplify shared tail page handling" (7/13)
-        - Authored by a maintainer, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261107022756.77731-9-songmuchun@bytedance.com
-    - 57d79d6d1528 "arch_numa: fix broken NUMA emulation with dummy_numa_init()"
+    - 3a6e30fbc564 "arch_numa: fix broken NUMA emulation with dummy_numa_init()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261114132625.1710476-1-ekffu200098@gmail.com
     - series "mm: Unify memmap initialization for compound pages", v3. (11 commits)
-      - 38506f6311aa "mm/mm_init: verify zones for template-initialized pages" (0/11)
+      - 010f13173b02 "mm/mm_init: verify zones for template-initialized pages" (0/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261120100856.16929-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261120100856.16929-2-songmuchun@bytedance.com
         - Link: https://lore.kernel.org/20260513130542.35604-1-songmuchun@bytedance.com/ [1]
         - Link: https://lore.kernel.org/20261112112816.55095-1-lizhe.67@bytedance.com/ [2]
-      - 7e644529217a "mm/mm_init: factor out common struct page initialization" (1/11)
+      - b898196b1fc9 "mm/mm_init: factor out common struct page initialization" (1/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-3-songmuchun@bytedance.com
-      - 66e864d0dd35 "mm/mm_init: simplify zone device page initialization" (2/11)
+      - 39af919c0f01 "mm/mm_init: simplify zone device page initialization" (2/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-4-songmuchun@bytedance.com
-      - dd46ddd8a726 "mm/mm_init: factor out compound page initialization" (3/11)
+      - a7eab469315d "mm/mm_init: factor out compound page initialization" (3/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-5-songmuchun@bytedance.com
-      - eab7d06232e9 "mm/hugetlb: use common compound page initialization helper" (6/11)
+      - 0ed51814ae79 "mm/hugetlb: use common compound page initialization helper" (6/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-8-songmuchun@bytedance.com
-      - c5833d2e18b7 "mm/mm_init: make __init_single_page() static" (7/11)
+      - 0417a60fa5f0 "mm/mm_init: make __init_single_page() static" (7/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-9-songmuchun@bytedance.com
-      - a2ffe664e812 "mm/cma: localize init_cma_pageblock() to cma.c" (9/11)
+      - 04cbef413819 "mm/cma: localize init_cma_pageblock() to cma.c" (9/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-11-songmuchun@bytedance.com
-      - 71f490e062d5 "mm/mm_init: move pageblock migratetype init to memmap helpers" (10/11)
+      - c3560ddb1cbf "mm/mm_init: move pageblock migratetype init to memmap helpers" (10/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-12-songmuchun@bytedance.com
-      - ec7f8c91eddd "mm/page_ext: use common allocation and initialization entry points" (3/7)
+      - 2653ca704066 "mm/page_ext: use common allocation and initialization entry points" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-5-songmuchun@bytedance.com
-      - cd100991c6b4 "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
+      - f538a4826a8e "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-6-songmuchun@bytedance.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

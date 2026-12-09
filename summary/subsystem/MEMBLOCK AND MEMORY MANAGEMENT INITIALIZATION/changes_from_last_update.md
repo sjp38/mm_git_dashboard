@@ -3,13 +3,20 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 12 -> 12 commits (no change)
-  - series: 1 (11) -> 1 (11) (no change)
+- mm-stable: 0 -> 1 commits
+  - series: 0 (0) -> 0 (1)
+    - maintainer, maintainer: 0 -> 1 commits
+  - changed commits
+    - series "mm: Decouple folio-based vmemmap optimization from HugeTLB", v4. (13)
+      - 8818ea167e4e "mm: hugetlb_vmemmap: simplify shared tail page handling (7/13)"
+        - Authored by a maintainer, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261107022756.77731-9-songmuchun@bytedance.com
+- mm-unstable: 12 -> 11 commits
+  - series: 1 (11) -> 1 (10)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 10 -> 10 commits (no change)
-    - maintainer, maintainer: 1 -> 1 commits (no change)
+    - maintainer, maintainer: 1 -> 0 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

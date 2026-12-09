@@ -5,25 +5,12 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 5 -> 7 commits
+- mm-unstable: 7 -> 7 commits (no change)
   - series: 1 (3) -> 1 (3) (no change)
-    - no role, no role : 2 -> 4 commits
+    - no role, no role : 4 -> 4 commits (no change)
     - no role, reviewer: 3 -> 3 commits (no change)
-  - changed commits
-    - e030595c2ffa "mm: list_lru: fix XArray node leak at destroy"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - added "Reviewed-by: Harry Yoo (Meta) <harry@kernel.org>"
-      - Link: https://patch.msgid.link/20261204173929.2355221-1-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXizDYakr9fde5J@chrisdown.name
-    - 7bf8e19c28c1 "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-- mm-new: 2 -> 0 commits
+- mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 2 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)
