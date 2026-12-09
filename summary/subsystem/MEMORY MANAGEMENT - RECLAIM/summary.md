@@ -2,16 +2,18 @@
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-unstable: 49 total, 5 (40) series, 9 non-series commits
+- mm-unstable: 50 total, 5 (40) series, 10 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
     - no role, no role : 5 commits
-    - no role, reviewer: 17 commits
+    - no role, reviewer: 18 commits
     - no role, maintainer: 12 commits
     - reviewer, nobody: 1 commits
     - maintainer, nobody: 1 commits
     - maintainer, no role : 9 commits
     - maintainer, reviewer: 3 commits
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, reviewer: 1 commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

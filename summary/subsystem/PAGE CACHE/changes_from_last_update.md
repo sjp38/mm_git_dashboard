@@ -1,21 +1,28 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
-- mm-hotfixes-stable: 1 -> 0 commits
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
+- mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 1 -> 0 commits
-  - dropped commits
-    - a0b98d51112d "mm: report all-zero cachestat for DAX mappings"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261125030432.274396-1-bsdhenrymartin@gmail.com
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-unstable: 14 -> 14 commits (no change)
   - series: 2 (7) -> 2 (7) (no change)
-    - no role, nobody: 2 -> 2 commits (no change)
+    - no role, nobody: 2 -> 1 commits
     - no role, no role : 2 -> 2 commits (no change)
-    - no role, maintainer: 9 -> 9 commits (no change)
+    - no role, maintainer: 9 -> 10 commits
     - maintainer, no role : 1 -> 1 commits (no change)
+  - changed commits
+    - 97bf0296834d "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
+      - Authored by no role player, reviewed by a maintainer
+      - added "Reviewed-by: Jan Kara <jack@suse.cz>"
+      - dropped "Cc: Jan Kara <jack@suse.cz>"
+      - Link: https://patch.msgid.link/tencent_8B77365D820A03A16DF87AB48716BB531C07@qq.com
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
+      - f88adc2c517f "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com"
+        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com"
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

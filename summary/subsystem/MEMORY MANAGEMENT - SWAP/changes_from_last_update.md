@@ -1,34 +1,40 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
-- mm-hotfixes-stable: 2 -> 0 commits
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
+- mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 0 commits
-    - no role, maintainer: 1 -> 0 commits
-  - dropped commits
-    - ef6d4a0d79c2 "mm: swap: make swap_header badpages a flexible array"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261120061750.2973004-1-kaleshsingh@google.com
-    - 65f208e1e608 "mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261105-swapin-large-unmapped-v3-1-d5906e4cf18d@columbia.edu
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 8 -> 9 commits
+- mm-unstable: 9 -> 10 commits
   - series: 2 (7) -> 2 (7) (no change)
+    - no role, no role : 0 -> 1 commits
     - no role, reviewer: 3 -> 3 commits (no change)
-    - no role, maintainer: 1 -> 2 commits
+    - no role, maintainer: 2 -> 2 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
   - changed commits
-    - 788558642733 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
-      - Authored by no role player, reviewed by a maintainer
+    - 7bf8e19c28c1 "mm: list_lru: charge per-memcg lists and XArray nodes"
+      - Authored by no role player, reviewed by no role player
       - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
-- mm-new: 2 -> 1 commits
+      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
+      - f88adc2c517f "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com"
+        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-17-64f81c876c15@tencent.com"
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
+- mm-new: 1 -> 2 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 0 commits
+    - no role, no role : 1 -> 0 commits
+    - maintainer, maintainer: 0 -> 2 commits
+  - new commits
+    - 806cc70dd329 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
+    - e8976ad66c10 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 2 -> 2 commits (no change)

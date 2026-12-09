@@ -1,24 +1,24 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 12 -> 13 commits
-  - series: 2 (8) -> 2 (9)
-    - no role, maintainer: 9 -> 10 commits
+- mm-unstable: 13 -> 13 commits (no change)
+  - series: 2 (9) -> 2 (9) (no change)
+    - no role, maintainer: 10 -> 10 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-  - changed commits
-    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
-      - a968f2c2f4f6 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB (3/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
-        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
-- mm-new: 1 -> 0 commits
-  - series: 0 (1) -> 0 (0)
-    - no role, maintainer: 1 -> 0 commits
+- mm-new: 0 -> 2 commits
+  - series: 0 (0) -> 0 (0) (no change)
+    - maintainer, maintainer: 0 -> 2 commits
+  - new commits
+    - 806cc70dd329 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
+    - e8976ad66c10 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

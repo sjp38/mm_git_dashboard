@@ -1,14 +1,33 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 5 -> 5 commits (no change)
-  - series: 0 (3) -> 0 (3) (no change)
-    - no role, no role : 4 -> 4 commits (no change)
+- mm-unstable: 5 -> 4 commits
+  - series: 0 (3) -> 0 (2)
+    - no role, no role : 4 -> 3 commits
     - no role, maintainer: 1 -> 1 commits (no change)
+  - changed commits
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - 81a7fe425e46 "hugetlbfs: fix deadlock between hole punching and memory failure (13/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
+      - 6d0d26db0090 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs (21/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-26-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org
+  - dropped commits
+    - series "mm/hugetlb: various fixes (2)", v2. (34)
+      - 22af3445cbc4 "mm/hugetlb: serialize private faults with truncation (21/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

@@ -1,30 +1,244 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
-- mm-hotfixes-stable: 1 -> 0 commits
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
+- mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 0 commits
-  - dropped commits
-    - 858187069c79 "mm/hugetlb: charge the copy made at fork to the parent"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://lore.kernel.org/20261125-hugetlb_fixes_2-v1-0-db27fd2f71a8@kernel.org
-      - Link: https://patch.msgid.link/20261125-hugetlb_fixes_2-v1-1-db27fd2f71a8@kernel.org
-      - Link: : https://lore.kernel.org/5dc5ea66-ba09-48d3-8c72-bcc5c141b6d9@kylinos.cn
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 93 -> 94 commits
-  - series: 6 (69) -> 6 (69) (no change)
-    - no role, nobody: 7 -> 7 commits (no change)
-    - no role, no role : 56 -> 57 commits
+- mm-unstable: 94 -> 99 commits
+  - series: 6 (69) -> 7 (70)
+    - no role, nobody: 7 -> 6 commits
+    - no role, no role : 57 -> 62 commits
     - no role, maintainer: 14 -> 14 commits (no change)
+    - maintainer, nobody: 0 -> 1 commits
     - maintainer, no role : 3 -> 3 commits (no change)
     - maintainer, maintainer: 13 -> 13 commits (no change)
   - new commits
-    - 54226caf3714 "hugetlbfs: don't update i_size and ctime when fallocate() is interrupted"
+    - 71b12cfca72a "hugetlbfs: report MF_DELAYED from hugetlbfs_error_remove_folio()"
       - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261208-for-truncate_error-v1-1-c9325c3cd376@kylinos.cn
+    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4)
+      - aff6bcea1db9 "mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h (0/4)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261208034431.2106799-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261208034431.2106799-2-songmuchun@bytedance.com
+        - Link: https://lore.kernel.org/20260903122128.12264-4-songmuchun@bytedance.com/ [1]
+        - Link: https://lore.kernel.org/20261205121205.83068-1-songmuchun@bytedance.com/ [2]
+      - 7580e6a6674c "mm/vmemmap-optimization: track optimization state in shared vmemmap pages (2/4)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208034431.2106799-4-songmuchun@bytedance.com
+      - 8545cd40aef0 "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized (3/4)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - 5d40ce970733 "mm/hugetlb: don't unshare PMDs without PMD table sharing (25/32)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-27-c58829b0625c@kernel.org
+    - 3f41d073d217 "mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261208-for-hugetlb-patch2-v1-1-0ef4fe6c7bed@kylinos.cn
+    - b06b07a58c7f "mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261208113446.10842-1-simplemessager@163.com
+    - 84360bf41c2c "mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261209004300.110088-1-wujianyue000@gmail.com
+    - 7c89c6b3b1c4 "mm/hugetlb: use vma_test() for reservation flag checks"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261209004300.110088-1-wujianyue000@gmail.com
+  - changed commits
+    - d0eadf0526bf "hugetlbfs: don't update i_size and ctime when fallocate() is interrupted"
+      - Authored by no role player, reviewed by no role player
+      - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
       - Link: https://patch.msgid.link/20261208-for-fallocate-v1-1-171b44e94598@kylinos.cn
-- mm-new: 0 -> 0 commits (no change)
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - eed8d2321afe "mm/hugetlb: restore the reservation if vma_needs_reservation() fails (0/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-2-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-2-9bbeabb555d2@kernel.org"
+        - dropped "Link: https://lore.kernel.org/20261203-hugetlb_fixes_2-v2-0-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-2-c58829b0625c@kernel.org
+      - 5877f6c91d0a "mm/hugetlb: restore the reservation when racing with another reservation (1/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-3-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-3-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-3-c58829b0625c@kernel.org
+      - e99bb7df2991 "mm/hugetlb: return the reservation to the subpool on error (2/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org"
+        - added "Fixes: d85f69b0b533 ("mm/hugetlb: alloc_huge_page handle areas hole punched by fallocate")"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-4-9bbeabb555d2@kernel.org"
+        - dropped "Fixes: 1c5ecae3a93f ("hugetlbfs: add minimum size accounting to subpools")"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org
+      - b8f714ca9031 "mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages() (3/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-5-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-5-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-5-c58829b0625c@kernel.org
+      - 7332b7e2ce5a "mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking (4/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-6-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-6-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-6-c58829b0625c@kernel.org
+      - 08e6ae0ba13f "mm/hugetlb: always mark new page cache folios migratable (5/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-7-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-7-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-7-c58829b0625c@kernel.org
+      - a24b784c5f0a "mm/hugetlb: free surplus folios of other nodes on free (7/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-9-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-9-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-9-c58829b0625c@kernel.org
+      - aac5b435ba6e "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it (8/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-10-c58829b0625c@kernel.org"
+        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-11-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-10-c58829b0625c@kernel.org
+      - 2665e290b9e4 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY (9/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-11-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-12-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-11-c58829b0625c@kernel.org
+      - 97c71268e4b5 "hugetlbfs: fix integer overflow when punching holes (11/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-13-c58829b0625c@kernel.org"
+        - added "Cc: "Jose A. Perez de Azpillaga" <azpijr@gmail.com>"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-14-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-13-c58829b0625c@kernel.org
+      - e6a778e2a65c "hugetlbfs: don't zero poisoned pages in a hole punch (12/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-14-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-15-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-14-c58829b0625c@kernel.org
+      - 81a7fe425e46 "hugetlbfs: fix deadlock between hole punching and memory failure (13/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-16-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
+      - acd5e614066e "hugetlbfs: don't overflow the pseudo VMA address in fallocate() (14/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-16-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-17-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-16-c58829b0625c@kernel.org
+      - 273ed0cc37e6 "hugetlbfs: don't overflow the end of the unmap range on 32-bit (15/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-17-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-18-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-17-c58829b0625c@kernel.org
+      - 2e078d5c2229 "hugetlbfs: recheck the vma range after the lock wait (16/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-18-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-19-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-18-c58829b0625c@kernel.org
+      - 67e3720aa177 "mm/hugetlb: don't zap non-present entries when unmapping a folio (17/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-19-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-20-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-19-c58829b0625c@kernel.org
+      - e3237520c135 "mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON (18/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-20-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-23-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-20-c58829b0625c@kernel.org
+      - bdca2cc1740f "hugetlbfs: seal SHM_HUGETLB files against growth (19/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-21-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-24-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-21-c58829b0625c@kernel.org
+      - b18b99bbc4a9 "hugetlbfs: zero all hugetlbfs-specific fields of new inodes (20/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-22-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-25-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-22-c58829b0625c@kernel.org
+      - 91488289ac38 "mm/hugetlb: don't share page tables of a VMA during mprotect() (24/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-26-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-29-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-26-c58829b0625c@kernel.org
+      - 0004b6ff1cc7 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails (26/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-28-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-30-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-28-c58829b0625c@kernel.org
+      - f7b1f8a04185 "mm/hugetlb: count migration entries at fork and unmap (27/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-29-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-31-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-29-c58829b0625c@kernel.org
+      - c59385fc8817 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared (28/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-30-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-32-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-30-c58829b0625c@kernel.org
+      - f67d1421e308 "mm/hugetlb_cgroup: track in-use folios per cgroup (29/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-31-c58829b0625c@kernel.org"
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-33-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-31-c58829b0625c@kernel.org
+      - ac2442ab2919 "mm/hugetlb_cgroup: charge faults to mm->owner (30/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-32-c58829b0625c@kernel.org"
+        - added "Acked-by: Harry Yoo (Meta) <harry@kernel.org>"
+        - added "Reviewed-by: Hongfu Li <lihongfu@kylinos.cn>"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-34-9bbeabb555d2@kernel.org"
+        - dropped "Cc: Hongfu Li <lihongfu@kylinos.cn>"
+        - dropped "Cc: Harry Yoo <harry@kernel.org>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-32-c58829b0625c@kernel.org
+      - 16e8f2de23e5 "mm/hugetlb: resolve protnone faults without a uffd bit (31/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-33-c58829b0625c@kernel.org"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-35-9bbeabb555d2@kernel.org"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-33-c58829b0625c@kernel.org
+  - dropped commits
+    - series "mm/hugetlb: various fixes (2)", v2. (34)
+      - f7973b1091d9 "mm/hugetlb: wait for deferred frees before failing an allocation (8/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-10-9bbeabb555d2@kernel.org
+      - ad4933cff58d "hugetlbfs: correct the offset overflow comment (17/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/r/20261203-hugetlb_fixes_2-v2-18-9bbeabb555d2@kernel.org
+        - Link: https://lore.kernel.org/r/sashiko-outbox-247741@kernel.org
+      - 1bb6fb762010 "hugetlbfs: don't skip private VMAs when unmapping on truncation (20/34)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-21-9bbeabb555d2@kernel.org
+      - 22af3445cbc4 "mm/hugetlb: serialize private faults with truncation (21/34)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-22-9bbeabb555d2@kernel.org
+- mm-new: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
+    - no role, maintainer: 0 -> 1 commits
+  - new commits
+    - 12a7412dbd24 "mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261128133954.87349-1-enze.li@linux.dev
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

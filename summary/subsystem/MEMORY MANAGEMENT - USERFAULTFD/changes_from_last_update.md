@@ -1,14 +1,19 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 15 -> 15 commits (no change)
-  - series: 4 (9) -> 4 (9) (no change)
-    - no role, no role : 14 -> 14 commits (no change)
+- mm-unstable: 15 -> 16 commits
+  - series: 4 (9) -> 4 (10)
+    - no role, no role : 14 -> 15 commits
     - no role, maintainer: 1 -> 1 commits (no change)
+  - new commits
+    - series "mm/vma: ensure VMA flag operations are constant-folded". (2)
+      - f544234892ea "mm/vma: ensure constant-folding of VMA flag operations (1/2)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

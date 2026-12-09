@@ -1,68 +1,59 @@
-- baseline: v7.4-rc4-745-g6cce17ffe54a -> v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-unstable: 108 -> 103 commits
+- mm-unstable: 103 -> 106 commits
   - series: 9 (66) -> 9 (66) (no change)
-    - no role, nobody: 10 -> 10 commits (no change)
+    - no role, nobody: 10 -> 12 commits
     - no role, no role : 37 -> 37 commits (no change)
     - no role, reviewer: 3 -> 3 commits (no change)
     - no role, maintainer: 26 -> 26 commits (no change)
-    - maintainer, nobody: 10 -> 5 commits
+    - reviewer, nobody: 0 -> 2 commits
+    - maintainer, nobody: 5 -> 4 commits
     - maintainer, no role : 11 -> 11 commits (no change)
     - maintainer, maintainer: 11 -> 11 commits (no change)
-  - changed commits
-    - series "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro", v7. (3)
-      - f890b80cf39a "kselftest: mm: rename read_pmd_pagesize() to pmd_psize() (0/3)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "[akpm@linux-foundation.org: add a temporary back-compat define for -next integration reasons]"
-        - Link: https://lore.kernel.org/20261013-fix_hpage_macro-v7-0-3d77129e0557@arm.com
-        - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-1-3d77129e0557@arm.com
-    - series "selftests/mm: add MADV_COLD and MADV_PAGEOUT contract tests", v3. (7)
-      - 3fb61bf7f49d "selftests/mm: check MADV_COLD and MADV_PAGEOUT on partly advised THPs (4/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "[akpm@linux-foundation.org: read_pmd_pagesize() was renamed to pmd_psize()]"
-        - Link: https://patch.msgid.link/20261019171206.3331374-6-gourry@gourry.net
-    - 7f6c26beab46 "selftests/mm: allocate nr_pages based on pmd size for uffd pmd_move tests"
-      - Authored by no role player, reviewed by nobody
-      - added "[akpm@linux-foundation.org: retain move-pmd coverage and verify huge PMDs]"
-      - Link: https://lore.kernel.org/20261113040045.1439391-1-jocolema@redhat.com
-      - Link: https://lore.kernel.org/all/20261103202049.499206-1-jocolema@redhat.com
-      - Link: : https://lore.kernel.org/38118330-5cd6-4f32-9098-a3d07cc7b3cf@linux.dev
-    - 1c6a9f466082 "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "[akpm@linux-foundation.org: fix sashiko thing]"
-      - added "Closes:  https://sashiko.dev/#/patchset/1c93b263b19d4465899bb81efd62bcb3.1@linux-foundation.org?part=4"
-    - series "mm/mlock: make zero length requests a no-op and reject wrapping ranges". (3)
-      - 80ce2f311ffe "selftests/mm: test mlock() and munlock() range normalisation (2/3)"
-        - Authored by no role player, reviewed by nobody
-        - added "[akpm@linux-foundation.org: fix 32-on-64 checking]Link: https://patch.msgid.link/20261102074412.189554-4-azpijr@gmail.com"
-        - dropped "Link: https://patch.msgid.link/20261102074412.189554-4-azpijr@gmail.com"
-  - dropped commits
-    - series "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro", v7. (3)
-      - a91c479bd3b2 "kselftest-mm-rename-read_pmd_pagesize-to-pmd_psize-fix (1/3)"
-        - Authored by a maintainer, reviewed by nobody
-    - series "selftests/mm: add MADV_COLD and MADV_PAGEOUT contract tests", v3. (7)
-      - 83c3db3d325b "selftests-mm-check-madv_cold-and-madv_pageout-on-partly-advised-thps-fix (5/7)"
-        - Authored by a maintainer, reviewed by nobody
-    - 65f3f09f69c5 "selftests/mm: retain move-pmd coverage and verify huge PMDs"
-      - Authored by a maintainer, reviewed by nobody
-      - Link: https://lore.kernel.org/r/20261113040045.1439391-1-jocolema@redhat.com [1]
-      - Link: : https://lore.kernel.org/20261115153013.1801047-1-jocolema@redhat.com
-    - 27eefc73dcb7 "selftests/mm/memory-failure: clean up page-cache files after failed assertions"
-      - Authored by a maintainer, reviewed by nobody
-    - 5208b37b829f "selftests-mm-test-mlock-and-munlock-range-normalisation-fix"
-      - Authored by a maintainer, reviewed by nobody
-- mm-new: 4 -> 5 commits
-  - series: 1 (4) -> 1 (4) (no change)
-    - no role, nobody: 4 -> 5 commits
   - new commits
-    - fb7215802075 "selftests/mm: check mprotect return values in soft-dirty test"
+    - 826116e550e0 "selftests-mm-free-the-test-context-when-uffd_test_ctx_init-fails-fix-2"
+      - Authored by a reviewer, reviewed by nobody
+      - Link: https://patch.msgid.link/w70kCZ1GO7HQGFn@kernel.org
+    - cc8a9d5d6fbf "fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch"
+      - Authored by a reviewer, reviewed by nobody
+      - Link: https://patch.msgid.link/20261203084013.13396-1-baohua@kernel.org
+    - a33e7b802d3b "selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions"
       - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/AD4070258BC5165A%2B20261130053820.66354-1-warren.xiong@ugreen.com
+  - changed commits
+    - 86971b43f2bc "selftests/mm: check mprotect return values in soft-dirty test"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-new -> mm-unstable
       - Link: https://patch.msgid.link/28A603EA0DDD56D6%2B20261208061340.3146-1-warren.xiong@ugreen.com
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - e99bb7df2991 "mm/hugetlb: return the reservation to the subpool on error (2/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org"
+        - added "Fixes: d85f69b0b533 ("mm/hugetlb: alloc_huge_page handle areas hole punched by fallocate")"
+        - added "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
+        - dropped "Link: https://patch.msgid.link/20261203-hugetlb_fixes_2-v2-4-9bbeabb555d2@kernel.org"
+        - dropped "Fixes: 1c5ecae3a93f ("hugetlbfs: add minimum size accounting to subpools")"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
+      - 60008fde3b45 "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com"
+        - added "Cc: Zhao Zhengzhuo <zhaozhengzhuo@uniontech.com>"
+        - dropped "Link: https://patch.msgid.link/20261204-mglru-fg-v8-18-64f81c876c15@tencent.com"
+        - dropped "Cc: zhaozhengzhuo <zhaozhengzhuo@uniontech.com>"
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
+  - dropped commits
+    - a20224483ad9 "selftests/mm: release partial hugetlb area on allocation failure"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261203-fixes-uffd-sashiko-v2-4-308ce557a7b6@kernel.org
+- mm-new: 5 -> 4 commits
+  - series: 1 (4) -> 1 (4) (no change)
+    - no role, nobody: 5 -> 4 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)
