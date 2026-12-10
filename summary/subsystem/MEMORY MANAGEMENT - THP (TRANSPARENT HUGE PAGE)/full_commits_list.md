@@ -46,54 +46,54 @@
     - no role, maintainer: 4 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - 6580fd2668e0 "mm/userfaultfd: prevent poison marker loss"
+    - 6ed36bbe6665 "mm/userfaultfd: prevent poison marker loss"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261116-b4-uffd_marker_loss-v2-1-0fe9c5d1b43a@kernel.org
-    - ce2b2691e202 "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
+    - 545d013e0f90 "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
       - Authored by no role player, reviewed by nobody
       - Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
       - Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-      - f0151b0958db "mm/huge_memory: build the moved huge zero PMD from the destination VMA" (4/7)
+      - cf2daa4d83ac "mm/huge_memory: build the moved huge zero PMD from the destination VMA" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-6-b617009d1a4a@columbia.edu
-      - 11be06da1a2a "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
+      - ebbde4a5af78 "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
     - series "mm: fix memcg_data reads during a THP split". (2 commits)
-      - 48c2ef352b3f "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
+      - b5d2c4d2ecef "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
         - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
         - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
         - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-    - 6b5bbfe9d53c "mm: use softleaf_migration_mkreadable() in change_protection()"
+    - 93098195926c "mm: use softleaf_migration_mkreadable() in change_protection()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
-      - 78c461903cdb "userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty" (2/4)
+      - 98ba8e8e94ea "userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty" (2/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-3-308ce557a7b6@kernel.org
-      - 4c731c32c83d "mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker" (2/4)
+      - 63f6d28b36ed "mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker" (2/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261123105334.2524066-4-qinyuntan@linux.alibaba.com
         - Link: https://lore.kernel.org/all/ah9PGv12mqai84ES@cmpxchg.org/
         - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
-    - f18869aae5fb "mm: list_lru: charge per-memcg lists and XArray nodes"
+    - c265c9821d0e "mm: list_lru: charge per-memcg lists and XArray nodes"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
       - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-      - 53ccaa2cfbf6 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - 1801fd30c5a1 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
-      - 68b260cb2676 "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
+      - bc4ec4b33dd7 "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-13-9a20fce0c70d@tencent.com
-      - d6aa898afea3 "mm: factor out folio_mark_accessed_vma()" (14/19)
+      - 9f09b2fedbf7 "mm: factor out folio_mark_accessed_vma()" (14/19)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
         - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - b95de31e0837 "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
+      - da6a2e234fed "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-16-9a20fce0c70d@tencent.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

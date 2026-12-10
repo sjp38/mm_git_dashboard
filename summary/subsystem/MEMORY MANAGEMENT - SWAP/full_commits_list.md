@@ -40,24 +40,24 @@
     - no role, maintainer: 1 commits
     - maintainer, no role : 1 commits
   - full commits list
-    - 0437816aeb1f "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
+    - 2c45e71a0a8c "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
-    - f18869aae5fb "mm: list_lru: charge per-memcg lists and XArray nodes"
+    - c265c9821d0e "mm: list_lru: charge per-memcg lists and XArray nodes"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
       - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-      - ef15a7de88b3 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - 99bab4c00a0d "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
 - mm-new: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
     - maintainer, maintainer: 2 commits
   - full commits list
-    - 3b11d3b5d210 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - b609f731aba6 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 7a83dc5c77d2 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 98f30421e3b6 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
@@ -65,9 +65,9 @@
   - author/reviewer role stat
     - no role, reviewer: 2 commits
   - full commits list
-      - 8d56ac73044e "mm/swapops: remove unused make_guard_swp_entry()" (1/5)
+      - 5d60f88af192 "mm/swapops: remove unused make_guard_swp_entry()" (1/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-2-2f845e94dd50@amd.com
-      - 1c50805f9875 "mm/swap: remove unused folio_to_swp_tb()" (2/5)
+      - c585e1b205dc "mm/swap: remove unused folio_to_swp_tb()" (2/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-3-2f845e94dd50@amd.com

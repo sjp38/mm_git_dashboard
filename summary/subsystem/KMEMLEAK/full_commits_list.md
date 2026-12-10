@@ -13,20 +13,20 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 3 commits
   - full commits list
-    - d4fa78785d5c "mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended"
+    - 834a309bc917 "mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261112-kmemleak-scan-lock-break-v1-1-95808108d03c@debian.org
     - series "mm: kmemleak: fix the disable-time cleanup races". (3 commits)
-      - ba8e98a10b5c "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup" (0/3)
+      - b5bfa4df5180 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup" (0/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
         - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
         - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
         - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
-      - e58df3e69ce9 "mm: kmemleak: do not hex dump objects once free tracking has stopped" (1/3)
+      - 2c9d1e130910 "mm: kmemleak: do not hex dump objects once free tracking has stopped" (1/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
-      - 8852d03cee33 "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
+      - 5871d58de5fa "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
