@@ -71,44 +71,44 @@
     - maintainer, nobody: 3 commits
     - maintainer, no role : 2 commits
   - full commits list
-    - 64e33432fd7b "memcg: warn when memory cgroup IDs run out"
+    - 8fe2a877fcf9 "memcg: warn when memory cgroup IDs run out"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://patch.msgid.link/20261124020800.2313930-1-shakeel.butt@linux.dev
-    - 3923b53082d5 "mm/memcontrol: expose anon and file reclaim statistics in memory.stat"
+    - 04fcba25666d "mm/memcontrol: expose anon and file reclaim statistics in memory.stat"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261124-memcg-reclain-stat-v1-1-c6cb14b0d917@gmail.com
     - series "mm: fix memcg_data reads during a THP split". (2 commits)
-      - 33fc993967f1 "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
+      - bd9cf62a5f48 "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
         - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
         - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
         - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-    - 54f81e876d9d "mm/bpf: always flush memcg stats when explicitly requested"
+    - e4a7df38dfc4 "mm/bpf: always flush memcg stats when explicitly requested"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
       - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
     - series "memcg: fix memcg stat updates made in NMI". (2 commits)
-      - c92f587cf546 "memcg: add NMI stat deltas before marking the css updated" (0/2)
+      - 77b959c202dc "memcg: add NMI stat deltas before marking the css updated" (0/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261204215709.4129739-1-shakeel.butt@linux.dev
         - Link: https://patch.msgid.link/20261204215709.4129739-2-shakeel.butt@linux.dev
-      - 727cf9233da4 "memcg: make memcg_uncharge_kmem() NMI safe" (1/2)
+      - bfb7d5a93398 "memcg: make memcg_uncharge_kmem() NMI safe" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261204215709.4129739-3-shakeel.butt@linux.dev
     - series "mm: memcg: fix memory.high allocator throttling", v2. (2 commits)
-      - 1f42e440d15c "mm: memcg: fix zero throttle delay on 32-bit kernels" (0/2)
+      - 2ecafea68341 "mm: memcg: fix zero throttle delay on 32-bit kernels" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1796367145.git.zhuhui@kylinos.cn
         - Link: https://patch.msgid.link/1ef1fa130f9bd4a94bf92335486729f05034c30d.1796367145.git.zhuhui@kylinos.cn
-      - 0b35237245e8 "mm: memcg: fix memory.high throttle lost to u64 overflow" (1/2)
+      - 250329d82cf5 "mm: memcg: fix memory.high throttle lost to u64 overflow" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/32198723709067dfefc0d7048e03586a25714453.1796367145.git.zhuhui@kylinos.cn
         - Link: https://lore.kernel.org/all/20260818012115.65838-1-husong@kylinos.cn/
         - Link: https://lore.kernel.org/all/20261029073857.974-1-zhangjiao2@cmss.chinamobile.com/
     - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4 commits)
-      - 9eedae25a73a "mm: list_lru: index per-memcg lists by memory CSS ID" (0/4)
+      - 552f3317b87d "mm: list_lru: index per-memcg lists by memory CSS ID" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
         - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com
@@ -120,34 +120,34 @@
         - Link: https://lore.kernel.org/lkml/20261013031221.1997194-1-qinyuntan@linux.alibaba.com/ [6]
         - Link: https://lore.kernel.org/lkml/20261120191122.f31167fc1c987196e5a0b86b@linux-foundation.org/ [7]
     - series "mm/vmscan: move tracepoints to mm/ and add MGLRU tracepoints", v7. (7 commits)
-      - 70cb48e45645 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
+      - 52eede1cf91a "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104130817.849089-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261104130817.849089-2-ridong.chen@linux.dev
         - Link: https://lore.kernel.org/linux-mm/20260916095122.50cbb620@robin/ [1]
-    - e1e38c2033a6 "mm/vmscan: scope freeze writeback skip to the reclaim target"
+    - dd3632da2821 "mm/vmscan: scope freeze writeback skip to the reclaim target"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
-    - d9ad676eecb0 "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
+    - 48e8a27247c1 "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
       - Authored by a maintainer, reviewed by nobody
-    - 0ce63efd9831 "mm: memcg: always move nr_pages on reparenting for all zones"
+    - 37875b13ccf1 "mm: memcg: always move nr_pages on reparenting for all zones"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
       - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-      - 0611ddac376b "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
+      - aaceaad8cd2d "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com
-      - de1d7e21bf43 "mm/memcg: add folio-based lruvec live helper" (2/19)
+      - 6abfe8deedf3 "mm/memcg: add folio-based lruvec live helper" (2/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-3-9a20fce0c70d@tencent.com
 - mm-new: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
     - maintainer, maintainer: 2 commits
   - full commits list
-    - b2fbb842544f "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - bb1d5ca6c97c "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - ddd02a13e8af "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 50fd0f215660 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

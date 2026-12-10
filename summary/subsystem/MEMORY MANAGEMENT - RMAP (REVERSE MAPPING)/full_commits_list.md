@@ -13,14 +13,14 @@
   - author/reviewer role stat
     - no role, no role : 3 commits
   - full commits list
-    - d4d566ce055d "mm/hugetlb: serialize page-cache allocations with truncation"
+    - a85025f00ed4 "mm/hugetlb: serialize page-cache allocations with truncation"
       - Authored by no role player, reviewed by no role player
       - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
-      - f6e3052e7eaf "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
+      - 954908e19142 "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
-      - b209bc87517d "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
+      - 487da99e4acd "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

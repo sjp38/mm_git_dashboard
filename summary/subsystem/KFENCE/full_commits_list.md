@@ -17,15 +17,15 @@
   - author/reviewer role stat
     - no role, maintainer: 1 commits
   - full commits list
-    - f8faca5fea12 "kfence: use a nofault store to zero the guard page"
+    - ccd4fd4a69f8 "kfence: use a nofault store to zero the guard page"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261129-kfence_guard_zero-v2-1-d99b004b1671@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-unstable: 1 total, 0 (1) series, 0 non-series commits
+- mm-nonmm-stable: 1 total, 0 (1) series, 0 non-series commits
   - author/reviewer role stat
     - no role, no role : 1 commits
   - full commits list
-      - 0203cf3fc895 "hibernation, KFENCE: explicitly map/unmap KFENCE pages" (3/5)
+      - 46860cfd6cbe "hibernation, KFENCE: explicitly map/unmap KFENCE pages" (3/5)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20260926-hibernation-v2-4-235f69f3ab2a@kernel.org
+- mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

@@ -1,59 +1,16 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
-- mm-hotfixes-stable: 0 -> 1 commits
+- mm-hotfixes-stable: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 1 commits
-  - changed commits
-    - 6700cf10f714 "mm/vmalloc: bail out if in softirq context"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-hotfixes-unstable -> mm-hotfixes-stable
-      - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
-- mm-hotfixes-unstable: 1 -> 0 commits
+    - no role, no role : 1 -> 1 commits (no change)
+- mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 0 commits
-- mm-stable: 0 -> 6 commits
-  - series: 0 (0) -> 0 (6)
-    - no role, no role : 0 -> 6 commits
-  - changed commits
-    - series "mm/vmalloc: Speed up ioremap, vmalloc and vmap with contiguous memory", v12. (10)
-      - c7829fa72402 "mm/vmalloc: use vmap_pte_set_huge()/vmap_pte_clear_huge() for PTE-level block mappings (2/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107134953.748622-4-jiangwenxiaomi@gmail.com
-      - 52714265cc1c "mm/vmalloc: extract vmap_set_ptes() to consolidate PTE mapping logic (5/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107134953.748622-7-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-7-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-7-jiangwenxiaomi@gmail.com
-      - 8b1a3bd7b1c5 "mm/vmalloc: extend page table walk to support larger page_shift sizes and eliminate page table rewalk (6/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: : https://patch.msgid.link/20261111030920.1297625-1-jiangwenxiaomi@gmail.com
-        - Link: https://patch.msgid.link/20261107134953.748622-8-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-8-jiangwenxiaomi@gmail.com
-      - 8d12b2f439da "mm/vmalloc: extract vm_shift() to consolidate mapping shift selection (7/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107134953.748622-9-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-9-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-9-jiangwenxiaomi@gmail.com
-      - 3d790911a4fd "mm/vmalloc: map contiguous pages in batches for vmap() if possible (8/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107134953.748622-10-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-10-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-10-jiangwenxiaomi@gmail.com
-      - f84a63a37b6e "mm/vmalloc: align vm_area so vmap() can batch mappings (9/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107134953.748622-11-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-11-jiangwenxiaomi@gmail.com
-        - Link: : https://lore.kernel.org/20261107134953.748622-11-jiangwenxiaomi@gmail.com
-- mm-unstable: 11 -> 5 commits
-  - series: 1 (9) -> 1 (3)
+- mm-stable: 6 -> 6 commits (no change)
+  - series: 0 (6) -> 0 (6) (no change)
+    - no role, no role : 6 -> 6 commits (no change)
+- mm-unstable: 5 -> 5 commits (no change)
+  - series: 1 (3) -> 1 (3) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 10 -> 4 commits
+    - no role, no role : 4 -> 4 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

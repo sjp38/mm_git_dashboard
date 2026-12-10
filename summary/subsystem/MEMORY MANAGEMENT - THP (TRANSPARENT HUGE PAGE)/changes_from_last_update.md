@@ -3,58 +3,26 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 8 commits
-  - series: 0 (0) -> 2 (5)
-    - no role, nobody: 0 -> 2 commits
-    - no role, no role : 0 -> 4 commits
-    - no role, reviewer: 0 -> 1 commits
-    - no role, maintainer: 0 -> 1 commits
-  - changed commits
-    - 29f83c8bb5f2 "selftests/mm: skip collapse_compound_extreme() on THP allocation failure"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261028100119.11340-1-zenghui.yu@linux.dev
-      - Link: https://lore.kernel.org/all/atiQmWnz8zx2AKI7@thinkstation
-    - series "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro", v7. (3)
-      - 50418b28f4b2 "kselftest: mm: rename read_pmd_pagesize() to pmd_psize() (0/3)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261013-fix_hpage_macro-v7-0-3d77129e0557@arm.com
-        - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-1-3d77129e0557@arm.com
-      - e4e16f447e14 "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro (1/3)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-2-3d77129e0557@arm.com
-    - series "tools/mm/thpmaps: fix THP statistics and mapping names". (3)
-      - 5e4695884f55 "tools/mm/thpmaps: fix partial THP anon/file accounting (0/3)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261027074904.3328878-1-tongweilin@linux.alibaba.com
-        - Link: https://patch.msgid.link/20261027074904.3328878-2-tongweilin@linux.alibaba.com
-      - e3edc7d9867a "tools/mm/thpmaps: fix missing order-1 file THP statistics (1/3)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261027074904.3328878-3-tongweilin@linux.alibaba.com
-      - 191623be2e2f "tools/mm/thpmaps: fix missing mapping names (2/3)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
-    - 41e1b45fa094 "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
-      - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
-    - 6dfcda84a6f8 "selftests/mm: handle child status safely in khugepaged"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261102185130.30504-1-ampr.mhd@gmail.com
-- mm-unstable: 21 -> 13 commits
-  - series: 3 (14) -> 1 (9)
-    - no role, nobody: 3 -> 1 commits
-    - no role, no role : 10 -> 6 commits
-    - no role, reviewer: 2 -> 1 commits
-    - no role, maintainer: 5 -> 4 commits
+- mm-stable: 8 -> 8 commits (no change)
+  - series: 2 (5) -> 2 (5) (no change)
+    - no role, nobody: 2 -> 2 commits (no change)
+    - no role, no role : 4 -> 4 commits (no change)
+    - no role, reviewer: 1 -> 1 commits (no change)
+    - no role, maintainer: 1 -> 1 commits (no change)
+- mm-unstable: 13 -> 13 commits (no change)
+  - series: 1 (9) -> 1 (9) (no change)
+    - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 6 -> 5 commits
+    - no role, reviewer: 1 -> 2 commits
+    - no role, maintainer: 4 -> 4 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
+  - changed commits
+    - e371f81f360c "mm: list_lru: charge per-memcg lists and XArray nodes"
+      - Authored by no role player, reviewed by a reviewer
+      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

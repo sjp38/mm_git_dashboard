@@ -13,41 +13,41 @@
     - no role, nobody: 1 commits
     - no role, no role : 10 commits
   - full commits list
-    - 3a6e30fbc564 "arch_numa: fix broken NUMA emulation with dummy_numa_init()"
+    - 408b0aa6ddac "arch_numa: fix broken NUMA emulation with dummy_numa_init()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261114132625.1710476-1-ekffu200098@gmail.com
     - series "mm: Unify memmap initialization for compound pages", v3. (11 commits)
-      - 010f13173b02 "mm/mm_init: verify zones for template-initialized pages" (0/11)
+      - 1624710ef85b "mm/mm_init: verify zones for template-initialized pages" (0/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261120100856.16929-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261120100856.16929-2-songmuchun@bytedance.com
         - Link: https://lore.kernel.org/20260513130542.35604-1-songmuchun@bytedance.com/ [1]
         - Link: https://lore.kernel.org/20261112112816.55095-1-lizhe.67@bytedance.com/ [2]
-      - b898196b1fc9 "mm/mm_init: factor out common struct page initialization" (1/11)
+      - 02e9c8568a3e "mm/mm_init: factor out common struct page initialization" (1/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-3-songmuchun@bytedance.com
-      - 39af919c0f01 "mm/mm_init: simplify zone device page initialization" (2/11)
+      - de9eafa9851e "mm/mm_init: simplify zone device page initialization" (2/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-4-songmuchun@bytedance.com
-      - a7eab469315d "mm/mm_init: factor out compound page initialization" (3/11)
+      - b693330a0547 "mm/mm_init: factor out compound page initialization" (3/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-5-songmuchun@bytedance.com
-      - 0ed51814ae79 "mm/hugetlb: use common compound page initialization helper" (6/11)
+      - 4feb7fa27c76 "mm/hugetlb: use common compound page initialization helper" (6/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-8-songmuchun@bytedance.com
-      - 0417a60fa5f0 "mm/mm_init: make __init_single_page() static" (7/11)
+      - 7af3a005f15f "mm/mm_init: make __init_single_page() static" (7/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-9-songmuchun@bytedance.com
-      - 04cbef413819 "mm/cma: localize init_cma_pageblock() to cma.c" (9/11)
+      - 351f38e9aadf "mm/cma: localize init_cma_pageblock() to cma.c" (9/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-11-songmuchun@bytedance.com
-      - c3560ddb1cbf "mm/mm_init: move pageblock migratetype init to memmap helpers" (10/11)
+      - 26bc1a04463f "mm/mm_init: move pageblock migratetype init to memmap helpers" (10/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-12-songmuchun@bytedance.com
-      - 2653ca704066 "mm/page_ext: use common allocation and initialization entry points" (3/7)
+      - c6b35840d06a "mm/page_ext: use common allocation and initialization entry points" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-5-songmuchun@bytedance.com
-      - f538a4826a8e "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
+      - 52f84eda2f7c "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-6-songmuchun@bytedance.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

@@ -45,21 +45,21 @@
     - no role, nobody: 1 commits
     - no role, no role : 4 commits
   - full commits list
-    - 374cae28ba2a "mm/vmalloc: reject overflowing vm_map_ram page counts"
+    - 7954638c00f6 "mm/vmalloc: reject overflowing vm_map_ram page counts"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261022-vmalloc-reject-overflow-v2-1-0db7a20c53f0@gentwo.org
     - series "mm/vmalloc: harden remap_vmalloc_range_partial against NULL pages", v2. (2 commits)
-      - 525b77da8b1a "mm/vmalloc: drop VM_DMA_COHERENT from remap_vmalloc_range_partial" (0/2)
+      - 0a285e2b0ffa "mm/vmalloc: drop VM_DMA_COHERENT from remap_vmalloc_range_partial" (0/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261029-vmalloc_remap-v2-0-c4705cbf26c2@linux.dev
         - Link: https://patch.msgid.link/20261029-vmalloc_remap-v2-1-c4705cbf26c2@linux.dev
-      - ce8c2a6c8a1f "mm/vmalloc: reject NULL pages in remap_vmalloc_range_partial" (1/2)
+      - 740223aac3ac "mm/vmalloc: reject NULL pages in remap_vmalloc_range_partial" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261029-vmalloc_remap-v2-2-c4705cbf26c2@linux.dev
-      - c47a903e0244 "mm/vmalloc: avoid false sharing with drain_vmap_work" (12/13)
+      - d4982059d1bc "mm/vmalloc: avoid false sharing with drain_vmap_work" (12/13)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20260825104659.100134-1-jonaszhou-oc@zhaoxin.com
-    - fd546d01da31 "lib/test_vmalloc: check vrealloc page counts and data ranges"
+    - 53161f1df008 "lib/test_vmalloc: check vrealloc page counts and data ranges"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261128063608.3434982-1-wangxuewen_ky@163.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

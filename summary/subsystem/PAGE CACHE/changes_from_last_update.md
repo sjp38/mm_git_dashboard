@@ -3,32 +3,14 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 4 commits
+- mm-stable: 4 -> 4 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 0 -> 4 commits
-  - changed commits
-    - 22e5858710d8 "mm/filemap: clear page cache marks once when removing a folio"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261102-bug-mm-filemap-init-marks-once-v2-1-985753b11173@gmail.com
-    - 9cd5390f4815 "mm/page-writeback: avoid overflow when reporting BDI byte limits"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261103193627.71959-1-dennylin0707@gmail.com
-    - a1f89f5b1e87 "mm/page-writeback: avoid unnecessary strictlimit background wakeups"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261108085456.2093096-2-thnkslprpt@gmail.com
-    - 39cdca3de6d0 "mm: skip empty finite ranges in truncate_pagecache_range"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://lore.kernel.org/20261104182700.88789-1-dennylin0707@gmail.com
-      - Link: https://lore.kernel.org/r/20261027211505.22044-1-dennylin0707@gmail.com
-- mm-unstable: 14 -> 10 commits
+    - no role, maintainer: 4 -> 4 commits (no change)
+- mm-unstable: 10 -> 10 commits (no change)
   - series: 2 (7) -> 2 (7) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 2 -> 2 commits (no change)
-    - no role, maintainer: 10 -> 6 commits
+    - no role, maintainer: 6 -> 6 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)

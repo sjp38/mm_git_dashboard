@@ -13,7 +13,7 @@
   - author/reviewer role stat
     - no role, reviewer: 1 commits
   - full commits list
-      - 27e165e8330a "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - 6e48f63f3a78 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

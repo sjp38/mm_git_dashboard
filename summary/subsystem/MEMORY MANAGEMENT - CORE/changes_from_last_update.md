@@ -3,76 +3,28 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 11 commits
-  - series: 0 (0) -> 2 (8)
-    - no role, no role : 0 -> 5 commits
-    - no role, reviewer: 0 -> 1 commits
-    - no role, maintainer: 0 -> 4 commits
-    - maintainer, no role : 0 -> 1 commits
-  - changed commits
-    - 85538ea66fec "mm/vmstat: annotate data race in zone_page_state_snapshot()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261028100549.70689-1-hui.zhu@linux.dev
-    - series "mm: Enforce read-only shared vmemmap tail mappings", v1. (4)
-      - 03df96ef4557 "mm/hugetlb_vmemmap: remove vmemmap_wrprotect_hvo() (2/4)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261019090830.1917657-4-songmuchun@bytedance.com
-    - series "mm: Remove pagetable_dtor_free()". (2)
-      - 41102f527778 "mm: remove pagetable_dtor_free() (0/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261030083800.599152-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261030083800.599152-2-songmuchun@bytedance.com
-        - Link: https://lore.kernel.org/r/20261023063428.3658761-1-songmuchun@bytedance.com [1]
-    - 69c4051921be "mm: bypass swap readahead for zswap"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261102144835.304017-1-alex@ghiti.fr
-    - series "mm/vmscan: remove obsolete offlined memcg reclaim handling". (2)
-      - a7dda4fa096e "mm/vmscan: remove redundant !mem_cgroup_online() checks (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261028010611.3929937-1-tjmercier@google.com
-        - Link: https://patch.msgid.link/20261028010611.3929937-2-tjmercier@google.com
-      - c282fcb5008b "mm/mglru: stop rotating offlined memcgs to the old generation (1/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261028010611.3929937-3-tjmercier@google.com
-    - series "mm/swap, zswap: fix stale zswap data and swap-in bugs", v2. (4)
-      - 84f3c9395508 "mm, swap: fix large swap-in across swap file extents (1/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261104-swap-fixes-v2-2-204be064be5b@tencent.com
-    - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
-      - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-    - series "mm: Simplify device DAX vmemmap optimization plumbing", v3. (5)
-      - c5af69f4f96a "mm/sparse-vmemmap: drop vmemmap_can_optimize() (3/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107043122.25650-5-songmuchun@bytedance.com
-      - 7edbed3f17a6 "mm/sparse-vmemmap: drop @pgmap from vmemmap population APIs (4/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107043122.25650-6-songmuchun@bytedance.com
-    - series "mm/vmalloc: Speed up ioremap, vmalloc and vmap with contiguous memory", v12. (10)
-      - c7829fa72402 "mm/vmalloc: use vmap_pte_set_huge()/vmap_pte_clear_huge() for PTE-level block mappings (2/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107134953.748622-4-jiangwenxiaomi@gmail.com
-- mm-unstable: 37 -> 26 commits
-  - series: 4 (27) -> 2 (19)
+- mm-stable: 11 -> 11 commits (no change)
+  - series: 2 (8) -> 2 (8) (no change)
+    - no role, no role : 5 -> 5 commits (no change)
+    - no role, reviewer: 1 -> 1 commits (no change)
+    - no role, maintainer: 4 -> 4 commits (no change)
+    - maintainer, no role : 1 -> 1 commits (no change)
+- mm-unstable: 26 -> 26 commits (no change)
+  - series: 2 (19) -> 2 (19) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 20 -> 15 commits
-    - no role, reviewer: 2 -> 1 commits
-    - no role, maintainer: 8 -> 4 commits
+    - no role, no role : 15 -> 14 commits
+    - no role, reviewer: 1 -> 2 commits
+    - no role, maintainer: 4 -> 4 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 3 -> 2 commits
+    - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, reviewer: 2 -> 2 commits (no change)
+  - changed commits
+    - e371f81f360c "mm: list_lru: charge per-memcg lists and XArray nodes"
+      - Authored by no role player, reviewed by a reviewer
+      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

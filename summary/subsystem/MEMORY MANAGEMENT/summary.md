@@ -16,9 +16,9 @@
     - maintainer, maintainer: 17 commits
 - mm-unstable: 278 total, 36 (203) series, 75 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 17 commits
+    - no role, nobody: 16 commits
     - no role, no role : 119 commits
-    - no role, reviewer: 22 commits
+    - no role, reviewer: 23 commits
     - no role, maintainer: 59 commits
     - reviewer, nobody: 1 commits
     - maintainer, nobody: 15 commits
@@ -29,10 +29,13 @@
     - no role, reviewer: 1 commits
     - no role, maintainer: 1 commits
     - maintainer, maintainer: 2 commits
-- mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-unstable: 6 total, 0 (4) series, 2 non-series commits
+- mm-nonmm-stable: 2 total, 0 (1) series, 1 non-series commits
   - author/reviewer role stat
-    - no role, no role : 2 commits
-    - no role, reviewer: 2 commits
+    - no role, no role : 1 commits
+    - no role, reviewer: 1 commits
+- mm-nonmm-unstable: 4 total, 0 (3) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 1 commits
+    - no role, reviewer: 1 commits
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits

@@ -22,32 +22,32 @@
     - no role, reviewer: 1 commits
     - no role, maintainer: 1 commits
   - full commits list
-      - 90e1db68cc6c "mm/page_ext: fix client data alignment" (1/7)
+      - caa152a35fe1 "mm/page_ext: fix client data alignment" (1/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-3-songmuchun@bytedance.com
-      - 60f58f72ab23 "mm/page_ext: always use vmalloc for section page extensions" (2/7)
+      - f8aec6bd306d "mm/page_ext: always use vmalloc for section page extensions" (2/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-4-songmuchun@bytedance.com
-      - 2653ca704066 "mm/page_ext: use common allocation and initialization entry points" (3/7)
+      - c6b35840d06a "mm/page_ext: use common allocation and initialization entry points" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-5-songmuchun@bytedance.com
-      - f538a4826a8e "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
+      - 52f84eda2f7c "mm/page_ext: allocate page extensions early for SPARSEMEM" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-6-songmuchun@bytedance.com
-      - 915f227e03fb "mm/page_ext: inline unchecked page extension lookup" (5/7)
+      - 8f9fdc587ffd "mm/page_ext: inline unchecked page extension lookup" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-7-songmuchun@bytedance.com
-      - 729ac055f8c8 "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
+      - 6d0c0bcc6bbf "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-8-songmuchun@bytedance.com
-    - 9f55da9ece92 "tools/mm/page_owner_sort: fix slab allocator labelling"
+    - 5988771125fb "tools/mm/page_owner_sort: fix slab allocator labelling"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
-      - e369ce845db4 "mm/page_owner: also check PageTail before reading memcg_data" (1/2)
+      - a60196eb7c61 "mm/page_owner: also check PageTail before reading memcg_data" (1/2)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - 9d8cd61fd86d "alloc_tag: add trace events for tracing allocations" (0/5)
+      - 9fdf0c0f52d3 "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com

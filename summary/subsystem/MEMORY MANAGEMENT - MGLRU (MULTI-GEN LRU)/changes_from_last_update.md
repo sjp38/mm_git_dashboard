@@ -3,57 +3,29 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 5 commits
-  - series: 0 (0) -> 2 (4)
-    - no role, reviewer: 0 -> 2 commits
-    - no role, maintainer: 0 -> 3 commits
-  - changed commits
-    - series "mm: multi-gen LRU: replace get_lruvec() with mem_cgroup_lruvec()", v2. (2)
-      - ef67649c0bb3 "mm: multi-gen LRU: use mem_cgroup_lruvec() in get_lruvec() (0/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261026202313.63122-1-sidchintamaneni@gmail.com
-        - Link: https://patch.msgid.link/20261026202313.63122-2-sidchintamaneni@gmail.com
-        - Link: https://lore.kernel.org/linux-mm/20261017050928.128582-2-sidchintamaneni@gmail.com/ [1]
-      - c02ff3847e72 "mm: multi-gen LRU: remove get_lruvec() (1/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261026202313.63122-3-sidchintamaneni@gmail.com
-    - series "mm/vmscan: remove obsolete offlined memcg reclaim handling". (2)
-      - a7dda4fa096e "mm/vmscan: remove redundant !mem_cgroup_online() checks (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261028010611.3929937-1-tjmercier@google.com
-        - Link: https://patch.msgid.link/20261028010611.3929937-2-tjmercier@google.com
-      - c282fcb5008b "mm/mglru: stop rotating offlined memcgs to the old generation (1/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261028010611.3929937-3-tjmercier@google.com
-    - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
-      - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
-- mm-unstable: 62 -> 57 commits
-  - series: 7 (50) -> 5 (46)
+- mm-stable: 5 -> 5 commits (no change)
+  - series: 2 (4) -> 2 (4) (no change)
+    - no role, reviewer: 2 -> 2 commits (no change)
+    - no role, maintainer: 3 -> 3 commits (no change)
+- mm-unstable: 57 -> 57 commits (no change)
+  - series: 5 (46) -> 5 (46) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 7 -> 7 commits (no change)
-    - no role, reviewer: 20 -> 18 commits
-    - no role, maintainer: 12 -> 9 commits
+    - no role, reviewer: 18 -> 18 commits (no change)
+    - no role, maintainer: 9 -> 9 commits (no change)
     - reviewer, nobody: 2 -> 2 commits (no change)
     - maintainer, nobody: 2 -> 2 commits (no change)
     - maintainer, no role : 14 -> 14 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
-  - changed commits
-    - 0ce63efd9831 "mm: memcg: always move nr_pages on reparenting for all zones"
-      - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
-      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
-      - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
-      - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
 - mm-new: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, reviewer: 1 -> 1 commits (no change)
+  - changed commits
+    - c8c5dd5ea550 "mm/mglru: prefetch the previous folio in scan_folios()"
+      - Authored by no role player, reviewed by a reviewer
+      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - Link: https://patch.msgid.link/20261207071321.3788560-1-ridong.chen@linux.dev
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

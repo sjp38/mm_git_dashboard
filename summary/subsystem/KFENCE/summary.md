@@ -8,7 +8,7 @@
   - author/reviewer role stat
     - no role, maintainer: 1 commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-unstable: 1 total, 0 (1) series, 0 non-series commits
+- mm-nonmm-stable: 1 total, 0 (1) series, 0 non-series commits
   - author/reviewer role stat
     - no role, no role : 1 commits
+- mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

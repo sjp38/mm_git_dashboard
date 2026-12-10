@@ -10,8 +10,8 @@
 - mm-unstable: 13 total, 1 (9) series, 4 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
-    - no role, no role : 6 commits
-    - no role, reviewer: 1 commits
+    - no role, no role : 5 commits
+    - no role, reviewer: 2 commits
     - no role, maintainer: 4 commits
     - maintainer, nobody: 1 commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

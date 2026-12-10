@@ -3,140 +3,33 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 27 commits
-  - series: 0 (0) -> 3 (23)
-    - no role, nobody: 0 -> 1 commits
-    - no role, no role : 0 -> 5 commits
-    - no role, maintainer: 0 -> 5 commits
-    - maintainer, no role : 0 -> 3 commits
-    - maintainer, maintainer: 0 -> 13 commits
-  - changed commits
-    - series "mm: Enforce read-only shared vmemmap tail mappings", v1. (4)
-      - 82776d66101f "mm/sparse-vmemmap: map shared vmemmap tail pages as read-only (0/4)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/all/20260513130542.35604-1-songmuchun@bytedance.com/ [1]
-        - Link: https://lore.kernel.org/20261019090830.1917657-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261019090830.1917657-2-songmuchun@bytedance.com
-      - 03df96ef4557 "mm/hugetlb_vmemmap: remove vmemmap_wrprotect_hvo() (2/4)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261019090830.1917657-4-songmuchun@bytedance.com
-      - 5f822d0a404f "mm/hugetlb_vmemmap: remove hugetlb_vmemmap_optimize_bootmem_folios() (3/4)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261019090830.1917657-5-songmuchun@bytedance.com
-    - series "kfence: fix pool allocation failure handling", v2. (3)
-      - b271b9079678 "docs: hugetlbpage.rst: clarify HugePages_Total in hugetlbpage.rst (2/3)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261026080856.76175-1-lienze@kylinos.cn
-    - 45b05c23fcc9 "mm/hugetlb: drop unused mm parameter from unmap_ref_private()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261021061901.376104-1-lienze@kylinos.cn
-    - 523b36d16813 "mm/hugetlb_cma: remove two unused include files"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261005142040.675204-1-lienze@kylinos.cn
-    - series "mm/hugetlb: Fix CMA parsing, flags and usage accounting", v3. (4)
-      - 50394456e507 "mm/hugetlb_cma: fix incorrect hugetlb_cma_size assignment on malformed input (0/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261106100521.30099-1-kaitao.cheng@linux.dev
-        - Link: https://lore.kernel.org/20261106100521.30099-2-kaitao.cheng@linux.dev
-      - b43417f964b7 "mm/hugetlb: preserve persistent flags when returning folios to the pool (1/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261106100521.30099-3-kaitao.cheng@linux.dev
-      - a5d15bf4ec29 "mm/hugetlb: fix NR_HUGETLB accounting for unused surplus folios (2/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261106100521.30099-4-kaitao.cheng@linux.dev
-      - 067604b814e9 "mm/hugetlb: account NR_HUGETLB at folio state transitions (3/4)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261106100521.30099-5-kaitao.cheng@linux.dev
-    - series "mm: Decouple folio-based vmemmap optimization from HugeTLB", v4. (13)
-      - 33db88825793 "mm: hugetlb_vmemmap: fix OOM during head page allocation (0/13)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261107022756.77731-1-songmuchun@bytedance.com
-        - Link: https://lore.kernel.org/20261107022756.77731-2-songmuchun@bytedance.com
-      - 65c18f9e2cff "mm: hugetlb_vmemmap: remove HugeTLB-specific vmemmap optimization macros (1/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-3-songmuchun@bytedance.com
-      - 8afaefbefb08 "mm: hugetlb_vmemmap: unify VMEMMAP_{SPLIT,REMAP}_NO_TLB_FLUSH (2/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-4-songmuchun@bytedance.com
-      - ea82e1a29d1f "mm: hugetlb_vmemmap: simplify vmemmap head page handling (3/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-5-songmuchun@bytedance.com
-      - ac8eb3e90a5b "mm: hugetlb_vmemmap: generalize vmemmap page allocation (4/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-6-songmuchun@bytedance.com
-      - ff158d6a0fa8 "mm: hugetlb_vmemmap: unify writable vmemmap page preparation (5/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-7-songmuchun@bytedance.com
-      - 75b92244619d "mm: hugetlb_vmemmap: rename vmemmap_remap_pte() to vmemmap_optimize_pte() (6/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-8-songmuchun@bytedance.com
-      - 8818ea167e4e "mm: hugetlb_vmemmap: simplify shared tail page handling (7/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-9-songmuchun@bytedance.com
-      - 45d1fb0e9330 "mm: hugetlb_vmemmap: move alloc_vmemmap_page_list() next to its free helper (8/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-10-songmuchun@bytedance.com
-      - 1bc5cc1605cf "mm: hugetlb_vmemmap: make vmemmap optimization folio-oriented (9/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-11-songmuchun@bytedance.com
-      - 261260625875 "mm: hugetlb_vmemmap: make vmemmap restoration folio-oriented (10/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-12-songmuchun@bytedance.com
-      - d8b8f5f7bfbd "mm: hugetlb_vmemmap: unify vmemmap range restoration (11/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-13-songmuchun@bytedance.com
-      - dc6c0e21b833 "mm: hugetlb_vmemmap: make vmemmap PTE conversion folio-oriented (12/13)"
-        - Authored by a maintainer, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107022756.77731-14-songmuchun@bytedance.com
-    - d265d078142e "mm/hugetlb: fix validation of unsupported HugeTLB orders"
-      - Authored by a maintainer, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261104071858.757793-1-songmuchun@bytedance.com
-    - 990de25e042d "mm/hugetlb_cgroup: prevent use-after-free during cgroup offlining"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://lore.kernel.org/20261022022146.506005-1-4ncienth@gmail.com
-      - Link: https://lore.kernel.org/20261106060347.637480-1-4ncienth@gmail.com
-    - series "mm: Simplify device DAX vmemmap optimization plumbing", v3. (5)
-      - 37ad62a8aa1e "powerpc/mm: drop powerpc vmemmap_can_optimize() (1/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107043122.25650-3-songmuchun@bytedance.com
-      - c5af69f4f96a "mm/sparse-vmemmap: drop vmemmap_can_optimize() (3/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261107043122.25650-5-songmuchun@bytedance.com
-- mm-unstable: 99 -> 72 commits
-  - series: 7 (70) -> 4 (47)
-    - no role, nobody: 6 -> 5 commits
-    - no role, no role : 62 -> 57 commits
-    - no role, maintainer: 14 -> 9 commits
+- mm-stable: 27 -> 27 commits (no change)
+  - series: 3 (23) -> 3 (23) (no change)
+    - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 5 -> 5 commits (no change)
+    - no role, maintainer: 5 -> 5 commits (no change)
+    - maintainer, no role : 3 -> 3 commits (no change)
+    - maintainer, maintainer: 13 -> 13 commits (no change)
+- mm-unstable: 72 -> 72 commits (no change)
+  - series: 4 (47) -> 4 (47) (no change)
+    - no role, nobody: 5 -> 4 commits
+    - no role, no role : 57 -> 58 commits
+    - no role, maintainer: 9 -> 9 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 3 -> 0 commits
-    - maintainer, maintainer: 13 -> 0 commits
+  - changed commits
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - 06b7075a6ef3 "hugetlbfs: fix integer overflow when punching holes (11/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - dropped "Cc: "Jose A. Perez de Azpillaga" <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-13-c58829b0625c@kernel.org
+      - 9ded4b1dbcb8 "mm/hugetlb: don't unshare PMDs without PMD table sharing (25/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
+        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
+        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
+        - dropped "Cc: "Jose A. Perez de Azpillaga" <azpijr@gmail.com>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-27-c58829b0625c@kernel.org
 - mm-new: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
