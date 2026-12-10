@@ -6,7 +6,7 @@
   - author/reviewer role stat
     - no role, nobody: 1 commits
   - full commits list
-    - b1c757f9fd69 "mm/execmem: make sure freed memory is removed from busy_areas"
+    - 6202fe61c21a "mm/execmem: make sure freed memory is removed from busy_areas"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261129-fixes-execmem-cache-free-v1-1-66a4c9c99272@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

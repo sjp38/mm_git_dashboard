@@ -12,19 +12,12 @@
 - mm-unstable: 26 -> 26 commits (no change)
   - series: 2 (19) -> 2 (19) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 15 -> 14 commits
-    - no role, reviewer: 1 -> 2 commits
+    - no role, no role : 14 -> 14 commits (no change)
+    - no role, reviewer: 2 -> 2 commits (no change)
     - no role, maintainer: 4 -> 4 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, reviewer: 2 -> 2 commits (no change)
-  - changed commits
-    - e371f81f360c "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

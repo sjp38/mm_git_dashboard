@@ -19,581 +19,189 @@
     - maintainer, maintainer: 17 -> 17 commits (no change)
 - mm-unstable: 415 -> 415 commits (no change)
   - series: 55 (301) -> 55 (301) (no change)
-    - no role, nobody: 35 -> 34 commits
+    - no role, nobody: 34 -> 34 commits (no change)
     - no role, no role : 168 -> 168 commits (no change)
-    - no role, reviewer: 26 -> 27 commits
+    - no role, reviewer: 27 -> 27 commits (no change)
     - no role, maintainer: 78 -> 78 commits (no change)
     - reviewer, nobody: 3 -> 3 commits (no change)
     - maintainer, nobody: 30 -> 30 commits (no change)
     - maintainer, no role : 62 -> 62 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
     - maintainer, maintainer: 9 -> 9 commits (no change)
-  - changed commits
-    - e371f81f360c "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-    - series "mm/hugetlb: various fixes (2)", v3. (32)
-      - 06b7075a6ef3 "hugetlbfs: fix integer overflow when punching holes (11/32)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
-        - dropped "Cc: "Jose A. Perez de Azpillaga" <azpijr@gmail.com>"
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-13-c58829b0625c@kernel.org
-      - 9ded4b1dbcb8 "mm/hugetlb: don't unshare PMDs without PMD table sharing (25/32)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
-        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-        - dropped "Cc: "Jose A. Perez de Azpillaga" <azpijr@gmail.com>"
-        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-27-c58829b0625c@kernel.org
 - mm-new: 8 -> 8 commits (no change)
   - series: 1 (4) -> 1 (4) (no change)
     - no role, nobody: 4 -> 4 commits (no change)
     - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
-  - changed commits
-    - c8c5dd5ea550 "mm/mglru: prefetch the previous folio in scan_folios()"
-      - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - Link: https://patch.msgid.link/20261207071321.3788560-1-ridong.chen@linux.dev
-- mm-nonmm-stable: 0 -> 123 commits
-  - series: 0 (0) -> 11 (88)
-    - no role, nobody: 0 -> 26 commits
-    - no role, no role : 0 -> 24 commits
-    - no role, reviewer: 0 -> 5 commits
-    - no role, maintainer: 0 -> 9 commits
-    - maintainer, nobody: 0 -> 59 commits
-  - changed commits
-    - 1c362c225986 "fat: improve fat_sync_bhs() write submission"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261026163941.495833-3-matheus.aalmeida@inf.ufrgs.br
-    - 2f6a1776cd0f "ipc/msg: fix saturation of percpu counts in msgctl_info()"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20251119224140.8616-6-david.laight.linux@gmail.com
-    - 77463c2478c1 "ipc/msg: clamp negative MSG_INFO usage counts"
-      - Authored by a maintainer, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-    - series "treewide: switch to __nonnull_args() macro", v1. (10)
-      - 68a46fa581b4 "docs: xforms_lists: support __nonnull_args() (0/10)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/cover.1793027261.git.d@ilvokhin.com
-        - Link: https://patch.msgid.link/fd33c32bb1f1cf80721887b6e9bfa49749e03d20.1793027261.git.d@ilvokhin.com
-        - Link: https://lore.kernel.org/all/20261019175633.415493-19-bvanassche@acm.org/ [1]
-      - 010d796bdf5d "string: switch to __nonnull_args() macro (1/10)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/f0d7b2f0dce916f4cde3dd466a5b51a4b88fbdd8.1793027261.git.d@ilvokhin.com
-      - f44c28445eca "lib/list_sort: switch to __nonnull_args() macro (2/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/580fdfbe2eb6694438cbd8f5337bd2f1edac564b.1793027261.git.d@ilvokhin.com
-      - 980243435bfc "xarray: switch to __nonnull_args() macro (3/10)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/e2660c4c9f5e6f97be2ef7bd3752d259bce77d81.1793027261.git.d@ilvokhin.com
-      - 5b730274d1af "drm/amdgpu: switch to __nonnull_args() macro (4/10)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/d57489b8bec240794a7a8aaac6e1e3e0d78ea331.1793027261.git.d@ilvokhin.com
-      - 9fee44b16eaf "drm/gem: awitch to __nonnull_args() macro (5/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/5bfdc1491d297b5e98cf42322c790f06481c28c7.1793027261.git.d@ilvokhin.com
-      - 373b46daec51 "leds: pwm: switch to __nonnull_args() macro (6/10)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/ed2b0b67c306bb458ba389f16dc92904203a104b.1793027261.git.d@ilvokhin.com
-      - dd6dba9196e1 "soc: aspeed: lpc-snoop: switch to __nonnull_args() macro (7/10)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/6b82201d601c23bf8545f8d581fd6632c36cd208.1793027261.git.d@ilvokhin.com
-      - b9f83c27e812 "checkpatch: suggest nonnull attribute conversion (8/10)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/bc2cd702455e58feb777cdb230e3ba4f7e1db60f.1793027261.git.d@ilvokhin.com
-    - series "raid: remove obsolete MMX optimized code", v1. (3)
-      - f88f83a5ab67 "xor: remove obsolete MMX optimized code (0/3)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20261025191207.86590-1-ebiggers@kernel.org
-        - Link: https://patch.msgid.link/20261025191207.86590-2-ebiggers@kernel.org
-      - 6d5c72ef72c1 "raid6: remove obsolete MMX optimized code (1/3)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261025191207.86590-3-ebiggers@kernel.org
-      - 91c8ed23be69 "raid6: simplify CPU feature checks (2/3)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261025191207.86590-4-ebiggers@kernel.org
-    - 93ca3c0e3325 "delayacct: preserve delay extrema when aggregating taskstats"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261022160648.37411-1-dennylin0707@gmail.com
-    - series "ocfs2: clean up falloc and inode flag definitions", v2. (2)
-      - 86495368652b "ocfs2: replace ocfs2-specific falloc ioctls with generic ones (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20261022130457.69343-1-ailiop@suse.com
-        - Link: https://patch.msgid.link/20261022130457.69343-2-ailiop@suse.com
-      - 8d23f36f629d "ocfs2: replace ocfs2-specific inode flags with generic ones (1/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261022130457.69343-3-ailiop@suse.com
-    - 5664817c244c "proc: use pid_has_task() in proc_inode_is_dead()"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/atObuVZXbl9n-zFq@redhat.com
-    - adc40dad6b85 "include/linux/jhash.h: fix kernel-doc parameter name"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261030093834.13043-1-zhangcoder@yeah.net
-    - 377cda32c843 "lib/plist: add a plist_test case for plist_requeue() on the last priority bucket"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261011115136.767838-1-nickolai@csail.mit.edu
-    - 623086d3e7f6 "ipc/msg: fix msg_qbytes truncation in IPC_SET"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261029-ipc-msg-qbytes-v3-1-fc3f4307c85b@gentwo.org
-    - a354272b1eac "ipc/msg: align compat version-0 msqid_ds with native IPC_OLD"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/179328314077.648427.7284615104475689945@gmail.com
-    - series "hibernation: make safe_copy_page more robust and remove debug_pagealloc support", v2. (5)
-      - 3b7e5c669cec "hibernation: make swsusp_page helpers static (0/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20260926-hibernation-v2-0-235f69f3ab2a@kernel.org
-        - Link: https://patch.msgid.link/20260926-hibernation-v2-1-235f69f3ab2a@kernel.org
-      - 3665ce8aa937 "hibernation: ensure secretmem pages don't reach a snapshot (1/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20260926-hibernation-v2-2-235f69f3ab2a@kernel.org
-      - 4a26370e417e "hibernate: handle potential errors in hibernate_{map,unmap}_page() (2/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20260926-hibernation-v2-3-235f69f3ab2a@kernel.org
-      - 46860cfd6cbe "hibernation, KFENCE: explicitly map/unmap KFENCE pages (3/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20260926-hibernation-v2-4-235f69f3ab2a@kernel.org
-      - 38eac3375fc3 "hibernation: make hibernation unavailable when debug_pagealloc is on (4/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20260926-hibernation-v2-5-235f69f3ab2a@kernel.org
-    - series "delaytop: add delay max, timestamp and sorting for top latency analysis", v5. (3)
-      - 09706ce5464b "delaytop: add delay max for delaytop (0/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20260923210149015t-X8AvGrXfHE4PDn9gZOM@zte.com.cn
-        - Link: https://patch.msgid.link/202609232103177521ISAibnqneYbXXYDwURYL@zte.com.cn
-      - 0b2d3d334b98 "delaytop: add timestamp of delay max (1/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/202609232104322217DtZVWdYNJmwhuvwqdJqw@zte.com.cn
-      - 70cb08945932 "delaytop: sort by max delay to highlight top latency processes (2/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20260923210542517bP5gb_zEY1jsriLQHagUT@zte.com.cn
-    - series "lib/sort: Clean up sort_nonatomic() and sort_r_nonatomic()", v2. (2)
-      - 43ad248a8c45 "bpf: replace sort_r_nonatomic() with sort_r() in check_dup_ids() (0/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20260910165222.1186628-1-visitorckw@gmail.com
-        - Link: https://lore.kernel.org/20260910165222.1186628-2-visitorckw@gmail.com
-      - 78d0cd308a4c "Revert "lib/sort.c: add _nonatomic() variants with cond_resched()" (1/2)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20260910165222.1186628-3-visitorckw@gmail.com
-    - 375ab03e4cda "params: serialize lookup_or_create_module_kobject()"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20260918100712.3124994-1-xujiakai24@mails.ucas.ac.cn
-    - 90cabb2aad38 "ipc: mqueue: reject negative queues_max values"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/tencent_0D48FFD2E604EA5FED532748CCAAD5139905@qq.com
-    - 6d677449409f "selftests/uevent: gracefully handle receive buffer overrun"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20260902085030.1378789-1-christian.gellermann@codasip.com
-    - 18e98cc325ee "ipc/sem: fix malformed kernel-doc comment"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20260522190507.97175-1-alexander@lechthaler.online
-    - 09eda64aade2 "ipc: sem: fix used_sems overflow in newary()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/849fb1fdecd1cc241fd5b032602dbffa90f9dd93.1778477179.git.caoruide123@gmail.com
-    - c7b7112a14c1 "get_maintainer.pl: fix inexact file pattern matching"
-      - Authored by a maintainer, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/9d9626b16393901994012fa59824a63e96acd6ab.camel@perches.com
-    - series "taskstats: four more tidy-ups in the genl path". (4)
-      - f24d44c6bfca "taskstats: use nla_put_u32() in mk_reply() (0/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20261101005616.3022705-1-brads@mainlining.org
-        - Link: https://patch.msgid.link/20261101005743.3022780-1-brads@mainlining.org
-      - 2c41b4c57e83 "taskstats: take the inode once in exe_add_tsk() (1/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261101005743.3022780-2-brads@mainlining.org
-      - bf690400dcd0 "taskstats: reuse na in cgroupstats_user_cmd() (2/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261101005743.3022780-3-brads@mainlining.org
-      - 14d9811bd05f "taskstats: use div_u64() for the elapsed time in tgid_stats_add_task() (3/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261101005743.3022780-4-brads@mainlining.org
-    - b52cf48e8d20 "selftests/proc: proc-empty-vm: wait for child's SIGSEGV instead of sleep(1)"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261023183434.9109-1-drifabdelmalekmohamedsaid@gmail.com
-    - series "checkpatch: skip more kernel-only checks for userspace code". (4)
-      - 7157b8a5ab5e "checkpatch: is_userspace: exclude kernel code under tools/ (0/4)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20261022224426.2756960-1-kolyshkin@gmail.com
-        - Link: https://patch.msgid.link/20261022224426.2756960-2-kolyshkin@gmail.com
-      - 76ccc059aa52 "checkpatch: don't warn about ENOSYS in userspace code (1/4)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261022224426.2756960-3-kolyshkin@gmail.com
-      - 3fff1cd94c6e "checkpatch: don't warn about BUG() in userspace code (2/4)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261022224426.2756960-4-kolyshkin@gmail.com
-      - 7e36b1272397 "checkpatch: don't suggest kstrto<type> in userspace code (3/4)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261022224426.2756960-5-kolyshkin@gmail.com
-    - c319486759a2 "async: use ktime_us_delta() for debug timings"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/tencent_58D610F93574D60C9AE734253AF69A528506@qq.com
-    - 3d8631a71c8f "shmem: clamp negative used-block samples in statfs"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261028051826.23058-1-dennylin0707@gmail.com
-    - 80d27a5bbcfe "scripts: decode_stacktrace: preserve input while reading lines"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261103164203.129660-1-info@daylightlinux.ch
-    - 5cb5609a6128 "tools/laptop/dslm: fix inverted open() error check"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261104064839.1790-1-gubin@cmss.chinamobile.com
-    - 6faf7a37fda8 "rapidio: use dmaengine_desc_set_callback()"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261103143759.1168880-1-Frank.Li@oss.nxp.com
-    - 57796327d1c0 "selftests/proc: search the kernel headers before the tools copies"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261103142304.122564-1-sashal@kernel.org
-    - 8622a22b3120 "ratelimit: fix data race on ->burst in ___ratelimit()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261103-ratelimit_race-v1-1-07486c49ec12@debian.org
-    - a695afaa9e91 "stackdepot: don't WARN when the depot runs out of pools"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261103-stackdepot-full-warn-v1-1-41f1fc651b64@debian.org
-    - 95ae144471df "selftests/prctl: select the tests by ARCH alone"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261104193639.333186-1-sashal@kernel.org
-    - 56b7d589a206 "compat: make compat_sysinfo() scale far enough to actually fit"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261105003129.3130709-4-brads@mainlining.org
-    - 1b49a3f1b896 "rapidio/tsi721: include dmaengine private header"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261105170511.1262005-1-Frank.Li@oss.nxp.com
-    - ca576dfdfc22 "squashfs: fix leaked page locks when page actor allocation fails"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - added "[akpm@linux-foundation.org: build fix]"
-      - Link: https://patch.msgid.link/20260927060541.45780-1-ngocthang2710.1999@gmail.com
-    - 5077296397ca "lib/tests: add KUnit tests for the priority sorted list (plist)"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261107-plist-kunit-v3-1-yuehongwu@cmss.chinamobile.com
-    - 041a6d9450ec "checkpatch: fix bad FILE_PATH_CHANGES on headers"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261107-checkpatch-file_path_changes-v1-1-8b11814560d8@google.com
-    - a8ca730ff15c "checkpatch: fix bad COMPLEX_MACRO on asm volatile"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261107-checkpatch-asm-complex_macro-v1-1-9a7b3c69fc28@google.com
-    - series "ocfs2: split dinode validation into shared predicates", v3. (31)
-      - b2fcf1161588 "ocfs2: exempt orphaned dinodes from the zero nlink check (0/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20261109122121.21473-1-joseph.qi@linux.alibaba.com
-        - Link: https://patch.msgid.link/20261109122121.21473-2-joseph.qi@linux.alibaba.com
-      - 3db1ad7c243d "ocfs2: abstract the zero nlink or mode dinode check (1/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-3-joseph.qi@linux.alibaba.com
-      - 0478b86969e4 "ocfs2: abstract the dinode i_blkno mismatch check (2/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-4-joseph.qi@linux.alibaba.com
-      - ad621b1ecbfb "ocfs2: abstract the dinode OCFS2_VALID_FL check (3/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-5-joseph.qi@linux.alibaba.com
-      - 03e74701a4b8 "ocfs2: abstract the dinode fs_generation mismatch check (4/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-6-joseph.qi@linux.alibaba.com
-      - fc92fd01abad "ocfs2: abstract the dinode suballoc slot checks (5/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-7-joseph.qi@linux.alibaba.com
-      - def59e38e4b8 "ocfs2: abstract the dinode suballoc bit check (6/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-8-joseph.qi@linux.alibaba.com
-      - 750b49410770 "ocfs2: abstract the dinode orphaned slot check (7/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-9-joseph.qi@linux.alibaba.com
-      - 67c5c13e83dd "ocfs2: abstract the dinode DIO orphaned slot check (8/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-10-joseph.qi@linux.alibaba.com
-      - 8a5e1e7a2537 "ocfs2: abstract the inline data dinode guard and cluster check (9/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-11-joseph.qi@linux.alibaba.com
-      - dcf938718ba6 "ocfs2: abstract the inline data id_count bound check (10/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-12-joseph.qi@linux.alibaba.com
-      - 6067f270672c "ocfs2: abstract the inline data i_size bound check (11/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-13-joseph.qi@linux.alibaba.com
-      - cb57bdcc60e7 "ocfs2: abstract the fast symlink dinode guard and size check (12/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-14-joseph.qi@linux.alibaba.com
-      - ef826d58c4e8 "ocfs2: abstract the fast symlink NUL-termination check (13/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-15-joseph.qi@linux.alibaba.com
-      - 0604c1985138 "ocfs2: abstract the chain list dinode guard and count check (14/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-16-joseph.qi@linux.alibaba.com
-      - daebe3c2dec4 "ocfs2: abstract the chain list next free record check (15/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-17-joseph.qi@linux.alibaba.com
-      - 85d775def1ac "ocfs2: abstract the chain list bits per cluster check (16/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-18-joseph.qi@linux.alibaba.com
-      - 4c08fd3a1e27 "ocfs2: abstract the dinode refcount location check (17/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-19-joseph.qi@linux.alibaba.com
-      - 90c4d71e7f98 "ocfs2: abstract the zero extent list count check (18/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-20-joseph.qi@linux.alibaba.com
-      - 29f5bb148bef "ocfs2: abstract the oversized extent list count check (19/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-21-joseph.qi@linux.alibaba.com
-      - 0b59c09cbaf2 "ocfs2: abstract the extent list next free record check (20/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-22-joseph.qi@linux.alibaba.com
-      - 6a2b2bd9cf41 "ocfs2: report unrepairable corruption from online filecheck fix (21/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-23-joseph.qi@linux.alibaba.com
-      - 2c9210c1605c "ocfs2: check dinode nlink and mode in online filecheck (22/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-24-joseph.qi@linux.alibaba.com
-      - 1311dd14c5b1 "ocfs2: check dinode suballoc slot in online filecheck (23/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-25-joseph.qi@linux.alibaba.com
-      - c259bcc452d3 "ocfs2: check dinode suballoc bit in online filecheck (24/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-26-joseph.qi@linux.alibaba.com
-      - b9e9e5049467 "ocfs2: check dinode orphaned slots in online filecheck (25/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-27-joseph.qi@linux.alibaba.com
-      - fc05c7e72c91 "ocfs2: check inline data dinodes in online filecheck (26/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-28-joseph.qi@linux.alibaba.com
-      - b6d8732550e5 "ocfs2: check fast symlink dinodes in online filecheck (27/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-29-joseph.qi@linux.alibaba.com
-      - 6324c6842cd0 "ocfs2: check chain list dinodes in online filecheck (28/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-30-joseph.qi@linux.alibaba.com
-      - e155bbaf0bb7 "ocfs2: check dinode refcount location in online filecheck (29/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-31-joseph.qi@linux.alibaba.com
-      - e9fc1b9537f4 "ocfs2: check extent list dinodes in online filecheck (30/31)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261109122121.21473-32-joseph.qi@linux.alibaba.com
-    - series "lib/genalloc: fix a NULL pool check and add KUnit tests". (2)
-      - 1f63d5b732f1 "lib/genalloc: don't dereference a NULL pool in gen_pool_dma_[z]alloc() (0/2)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20261106-kunit-genalloc-v1-0-ba1ea397dfd8@gmail.com
-        - Link: https://patch.msgid.link/20261106-kunit-genalloc-v1-1-ba1ea397dfd8@gmail.com
-      - 193c814d810c "lib/tests: add KUnit tests for genalloc (1/2)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261106-kunit-genalloc-v1-2-ba1ea397dfd8@gmail.com
-    - 9d519deaa5f3 "lib/tests: add KUnit tests for xxHash"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261106-kunit-xxhash-v1-1-7b79cb6a8998@gmail.com
-    - cb7e4ba6dee1 "lib/tests: add KUnit tests for the UCS-2 string helpers"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261106-kunit-ucs2-string-v1-1-28d8e134ba1f@gmail.com
-    - 9f2187c3fad8 "ocfs2: fix lockdep class of newly created directories"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/tencent_DEBEB3490E975A2C62C2D7DD573A9A254F05@qq.com
-    - series "Squashfs: fix a lot of AI issues and AI style issues", v4. (23)
-      - 717a0e28bb37 "Squashfs: convert SQUASHFS_COMPRESSED_* to inline functions (0/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://lore.kernel.org/20261125014737.347231-1-phillip@squashfs.org.uk
-        - Link: https://patch.msgid.link/20261125014737.347231-2-phillip@squashfs.org.uk
-      - bef7e657c703 "Squashfs: convert SQUASHFS_INODE_* and SQUASHFS_MKINODE to inline functions (1/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-3-phillip@squashfs.org.uk
-      - dcd1097ad1da "Squashfs: convert SQUASHFS_FRAGMENT_* to inline functions (2/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-4-phillip@squashfs.org.uk
-      - 311ea4e2c72d "Squashfs: convert SQUASHFS_LOOKUP_* to inline functions (3/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-5-phillip@squashfs.org.uk
-      - be162db79dcd "Squashfs: convert SQUASHFS_ID_* to inline functions (4/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-6-phillip@squashfs.org.uk
-      - 6346a0dda590 "Squashfs: convert SQUASHFS_XATTR_* to inline functions (5/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-7-phillip@squashfs.org.uk
-      - daf7e7341cc5 "Squashfs: fix offset in squashfs_read_inode() TRACE statements (6/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-8-phillip@squashfs.org.uk
-      - bba7bf6fe7fb "Squashfs: don't compute start or alloc memory on empty directory or index (7/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-9-phillip@squashfs.org.uk
-      - 96befaa656fd "Squashfs: fix fragment bytes overflow on 32-bit architectures (8/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-10-phillip@squashfs.org.uk
-      - e8eb6a0db8b0 "Squashfs: fix fragment index table length too large exploit (9/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-11-phillip@squashfs.org.uk
-      - e33c325bf8cf "Squashfs: sanity check inode metadata block location (10/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-12-phillip@squashfs.org.uk
-      - 006375d26787 "Squashfs: sanity check directory metadata block location (11/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-13-phillip@squashfs.org.uk
-      - 314d8f3af43a "Squashfs: widen xattr count variables and add sanity check (12/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-14-phillip@squashfs.org.uk
-      - e698cd803f8b "Squashfs: very large files can exceed an int or size_t (13/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-15-phillip@squashfs.org.uk
-      - 04f3d07d88c0 "Squashfs: add more sanity checking to squashfs_block_size() (14/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-16-phillip@squashfs.org.uk
-      - 80dfce629b0a "Squashfs: sanity check fragment block location and range (15/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-17-phillip@squashfs.org.uk
-      - 1e2e728578f9 "Squashfs: sanity check block list sizes and range (16/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-18-phillip@squashfs.org.uk
-      - c6752feecfac "Squashfs: don't store large export table indexes in memory (17/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-19-phillip@squashfs.org.uk
-      - aabe3596a616 "Squashfs: don't store large fragment table indexes in memory (18/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-20-phillip@squashfs.org.uk
-      - 3ded7d129869 "Squashfs: don't store large xattr id table indexes in memory (19/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-21-phillip@squashfs.org.uk
-      - 38d3c21670eb "Squashfs: fix variables in directory code and add more sanity checks (20/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-22-phillip@squashfs.org.uk
-      - 2c138452a6bc "Squashfs: fix regression in squashfs_copy_cache() (21/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-23-phillip@squashfs.org.uk
-      - 6e14de2ac7a3 "Squashfs: check index isn't greater than S64_MAX in squashfs_read_data() (22/23)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20261125014737.347231-24-phillip@squashfs.org.uk
-    - 20d27f411bd5 "squashfs: identify device in mount errors"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20260912145314.788588-1-christian.loehle@arm.com
-- mm-nonmm-unstable: 235 -> 118 commits
-  - series: 26 (135) -> 16 (54)
-    - no role, nobody: 74 -> 50 commits
-    - no role, no role : 53 -> 29 commits
-    - no role, reviewer: 9 -> 4 commits
-    - no role, maintainer: 22 -> 17 commits
+- mm-nonmm-stable: 123 -> 99 commits
+  - series: 11 (88) -> 10 (65)
+    - no role, nobody: 26 -> 26 commits (no change)
+    - no role, no role : 24 -> 24 commits (no change)
+    - no role, reviewer: 5 -> 5 commits (no change)
+    - no role, maintainer: 9 -> 8 commits
+    - maintainer, nobody: 59 -> 36 commits
+- mm-nonmm-unstable: 118 -> 135 commits
+  - series: 16 (54) -> 16 (70)
+    - no role, nobody: 50 -> 47 commits
+    - no role, no role : 29 -> 29 commits (no change)
+    - no role, reviewer: 4 -> 4 commits (no change)
+    - no role, maintainer: 17 -> 14 commits
     - reviewer, nobody: 4 -> 4 commits (no change)
     - reviewer, no role : 1 -> 1 commits (no change)
     - reviewer, maintainer: 2 -> 2 commits (no change)
-    - maintainer, nobody: 70 -> 11 commits
-  - new commits
+    - maintainer, nobody: 11 -> 34 commits
+  - changed commits
+    - series "Squashfs: fix a lot of AI issues and AI style issues", v5. (23)
+      - 7d4df55c2731 "Squashfs: fix regression in squashfs_copy_cache() (0/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://lore.kernel.org/20261209235049.821595-1-phillip@squashfs.org.uk"
+        - added "Link: https://patch.msgid.link/20261209235049.821595-2-phillip@squashfs.org.uk"
+        - added "Fixes: 5641371fd0b3 ("squashfs; convert squashfs_copy_cache() to take a folio")"
+        - added "Cc: <stable@vger.kernel.org>"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-23-phillip@squashfs.org.uk"
+        - Link: https://lore.kernel.org/20261209235049.821595-1-phillip@squashfs.org.uk
+        - Link: https://patch.msgid.link/20261209235049.821595-2-phillip@squashfs.org.uk
+      - bf686ef2b960 "Squashfs: convert SQUASHFS_COMPRESSED_* to inline functions (1/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-3-phillip@squashfs.org.uk"
+        - dropped "Link: https://lore.kernel.org/20261125014737.347231-1-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-2-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-3-phillip@squashfs.org.uk
+      - 68c0aca61fbc "Squashfs: convert SQUASHFS_INODE_* and SQUASHFS_MKINODE to inline functions (2/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-4-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-3-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-4-phillip@squashfs.org.uk
+      - 5e116efcbcac "Squashfs: convert SQUASHFS_FRAGMENT_* to inline functions (3/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-5-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-4-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-5-phillip@squashfs.org.uk
+      - c35cf89aacfd "Squashfs: convert SQUASHFS_LOOKUP_* to inline functions (4/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-6-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-5-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-6-phillip@squashfs.org.uk
+      - 4932248a70a8 "Squashfs: convert SQUASHFS_ID_* to inline functions (5/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-7-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-6-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-7-phillip@squashfs.org.uk
+      - d7fbbf9a6b53 "Squashfs: convert SQUASHFS_XATTR_* to inline functions (6/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-8-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-7-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-8-phillip@squashfs.org.uk
+      - 0ddf7c76fb1e "Squashfs: fix offset in squashfs_read_inode() TRACE statements (7/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-9-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-8-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-9-phillip@squashfs.org.uk
+      - 027b42d8a181 "Squashfs: don't compute start or alloc memory on empty directory or index (8/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-10-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-9-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-10-phillip@squashfs.org.uk
+      - 8452af3f1b9a "Squashfs: fix fragment bytes overflow on 32-bit architectures (9/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-11-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-10-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-11-phillip@squashfs.org.uk
+      - c5272aa8b954 "Squashfs: fix fragment index table length too large exploit (10/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-12-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-11-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-12-phillip@squashfs.org.uk
+      - 51fa6011339e "Squashfs: sanity check inode metadata block location (11/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-13-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-12-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-13-phillip@squashfs.org.uk
+      - d7df83f7fd99 "Squashfs: sanity check directory metadata block location (12/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-14-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-13-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-14-phillip@squashfs.org.uk
+      - 241a4db12322 "Squashfs: widen xattr count variables and add sanity check (13/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-15-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-14-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-15-phillip@squashfs.org.uk
+      - 3edec9322e17 "Squashfs: very large files can exceed an int or size_t (14/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-16-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-15-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-16-phillip@squashfs.org.uk
+      - d7adf4f9e240 "Squashfs: add more sanity checking to squashfs_block_size() (15/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-17-phillip@squashfs.org.uk"
+        - added "Cc: <uncompressed@name>"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-16-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-17-phillip@squashfs.org.uk
+      - e02938c5dbfb "Squashfs: sanity check fragment block location and range (16/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-18-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-17-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-18-phillip@squashfs.org.uk
+      - 8cda1e0e293f "Squashfs: sanity check block list sizes and range (17/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-19-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-18-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-19-phillip@squashfs.org.uk
+      - 11047b6d1735 "Squashfs: don't store large export table indexes in memory (18/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-20-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-19-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-20-phillip@squashfs.org.uk
+      - 239f6cd520f0 "Squashfs: don't store large fragment table indexes in memory (19/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-21-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-20-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-21-phillip@squashfs.org.uk
+      - 489393c61218 "Squashfs: don't store large xattr id table indexes in memory (20/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-22-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-21-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-22-phillip@squashfs.org.uk
+      - b3b84df151be "Squashfs: fix variables in directory code and add more sanity checks (21/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-23-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-22-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-23-phillip@squashfs.org.uk
+      - 12797ee4c0a0 "Squashfs: check index isn't greater than S64_MAX in squashfs_read_data() (22/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-stable -> mm-nonmm-unstable
+        - added "Link: https://patch.msgid.link/20261209235049.821595-24-phillip@squashfs.org.uk"
+        - dropped "Link: https://patch.msgid.link/20261125014737.347231-24-phillip@squashfs.org.uk"
+        - Link: https://patch.msgid.link/20261209235049.821595-24-phillip@squashfs.org.uk
+    - 1c09693779e2 "squashfs: identify device in mount errors"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-nonmm-stable -> mm-nonmm-unstable
+      - Link: https://patch.msgid.link/20260912145314.788588-1-christian.loehle@arm.com
+  - dropped commits
     - series "kernfs: stop taking kernfs_iattr_rwsem for writing in mkdir/rmdir". (6)
       - c8e4ce69fd0a "kernfs: report times and link count from the node in getattr (0/6)"
         - Authored by no role player, reviewed by a maintainer
@@ -615,7 +223,4 @@
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261118220154.2965621-7-shakeel.butt@linux.dev
     - 9189a51385fa "kernfs: fix a race on the count of mmapped files"
-      - Authored by no role player, reviewed by nobody
-  - dropped commits
-    - 5b719239ec3c "squashfs-fix-leaked-page-locks-when-page-actor-allocation-fails-fix"
       - Authored by no role player, reviewed by nobody

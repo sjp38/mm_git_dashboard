@@ -94,47 +94,47 @@
     - maintainer, nobody: 9 commits
     - maintainer, no role : 2 commits
   - full commits list
-    - 52560a83f615 "zram: avoid duplicate slots in batched writeback"
+    - 8f3ddc8018bb "zram: avoid duplicate slots in batched writeback"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/F24EF6333964B482%2B20261110061830.272091-1-raoxu@uniontech.com
-      - cb4b09f99c38 "zram: keep the hot statistics per CPU" (1/2)
+      - e4e24ced85c6 "zram: keep the hot statistics per CPU" (1/2)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261206052927.2499698-1-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/20261123054746.2579253-3-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/20261017031542.3504947-1-hongfengchen@xiaomi.com [1]
-    - c46f9d0a22ee "zram: do not modify cont sysfs store buffers"
+    - 233bff9c83d3 "zram: do not modify cont sysfs store buffers"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://patch.msgid.link/20261126014518.1318583-1-senozhatsky@chromium.org
       - Link: https://lore.kernel.org/all/awcpkJD6K1xtx_Pe@devuan/
     - series "zram: fix pCPU stream access vs CPU-hotplug races". (2 commits)
-      - 04f5fb3e02c6 "zram: avoid rollback UAF in zcomp_cpu_up_prepare()" (0/2)
+      - 3bfc89274cc5 "zram: avoid rollback UAF in zcomp_cpu_up_prepare()" (0/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261130045410.68479-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261130045410.68479-2-senozhatsky@chromium.org
-      - d705236856be "zram: publish streams under lock in zcomp_cpu_up_prepare()" (1/2)
+      - c4b4bad18607 "zram: publish streams under lock in zcomp_cpu_up_prepare()" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261130045410.68479-3-senozhatsky@chromium.org
     - series "zram: a set of trivial code cleanups and tweaks". (7 commits)
-      - c87de1e5413f "zram: allocate comp only if it is supported" (0/7)
+      - c84f28344313 "zram: allocate comp only if it is supported" (0/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261201090703.1040645-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261201090703.1040645-2-senozhatsky@chromium.org
-      - 95bb374f3e4a "zram: validate level before allocation in zstd_setup_params()" (1/7)
+      - 6aa30e671344 "zram: validate level before allocation in zstd_setup_params()" (1/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-3-senozhatsky@chromium.org
-      - 04a13aafbd40 "zram: defer wb_ctl allocation in writeback_store()" (2/7)
+      - 540efdb6085c "zram: defer wb_ctl allocation in writeback_store()" (2/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-4-senozhatsky@chromium.org
-      - c5eca91ce2da "zram: remove out label in recompress_store()" (3/7)
+      - 6bb6a6c992a0 "zram: remove out label in recompress_store()" (3/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-5-senozhatsky@chromium.org
-      - dea49cbfe927 "zram: create debugfs dir after register_blkdev() in zram_init()" (4/7)
+      - 6fee5ab9a686 "zram: create debugfs dir after register_blkdev() in zram_init()" (4/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-6-senozhatsky@chromium.org
-      - 914ae91fef16 "zram: respect 80-cols limit in zram_meta_alloc()" (5/7)
+      - 012a7febb1cb "zram: respect 80-cols limit in zram_meta_alloc()" (5/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-7-senozhatsky@chromium.org
-      - 9abb8bfe7978 "zram: rename mark_idle() to mark_slots_idle()" (6/7)
+      - cb0626cb63c8 "zram: rename mark_idle() to mark_slots_idle()" (6/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-8-senozhatsky@chromium.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
@@ -143,6 +143,6 @@
   - author/reviewer role stat
     - maintainer, nobody: 1 commits
   - full commits list
-    - 72bcc9e009c5 "zram: use SPDX license identifier"
+    - 2ae1379bd004 "zram: use SPDX license identifier"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://patch.msgid.link/80d88d3679dd0b67afe634562e1520aac6686a91.1795061575.git.senozhatsky@chromium.org

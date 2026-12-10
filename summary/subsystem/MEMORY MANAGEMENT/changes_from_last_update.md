@@ -17,57 +17,26 @@
     - maintainer, maintainer: 17 -> 17 commits (no change)
 - mm-unstable: 278 -> 278 commits (no change)
   - series: 36 (203) -> 36 (203) (no change)
-    - no role, nobody: 17 -> 16 commits
+    - no role, nobody: 16 -> 16 commits (no change)
     - no role, no role : 119 -> 119 commits (no change)
-    - no role, reviewer: 22 -> 23 commits
+    - no role, reviewer: 23 -> 23 commits (no change)
     - no role, maintainer: 59 -> 59 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 15 -> 15 commits (no change)
     - maintainer, no role : 42 -> 42 commits (no change)
     - maintainer, reviewer: 3 -> 3 commits (no change)
-  - changed commits
-    - e371f81f360c "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-    - series "mm/hugetlb: various fixes (2)", v3. (32)
-      - 9ded4b1dbcb8 "mm/hugetlb: don't unshare PMDs without PMD table sharing (25/32)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
-        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-        - dropped "Cc: "Jose A. Perez de Azpillaga" <azpijr@gmail.com>"
-        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-27-c58829b0625c@kernel.org
 - mm-new: 4 -> 4 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
-  - changed commits
-    - c8c5dd5ea550 "mm/mglru: prefetch the previous folio in scan_folios()"
-      - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - Link: https://patch.msgid.link/20261207071321.3788560-1-ridong.chen@linux.dev
-- mm-nonmm-stable: 0 -> 2 commits
-  - series: 0 (0) -> 0 (1)
-    - no role, no role : 0 -> 1 commits
-    - no role, reviewer: 0 -> 1 commits
-  - changed commits
-    - series "hibernation: make safe_copy_page more robust and remove debug_pagealloc support", v2. (5)
-      - 46860cfd6cbe "hibernation, KFENCE: explicitly map/unmap KFENCE pages (3/5)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-nonmm-unstable -> mm-nonmm-stable
-        - Link: https://patch.msgid.link/20260926-hibernation-v2-4-235f69f3ab2a@kernel.org
-    - 3d8631a71c8f "shmem: clamp negative used-block samples in statfs"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/20261028051826.23058-1-dennylin0707@gmail.com
-- mm-nonmm-unstable: 6 -> 4 commits
-  - series: 0 (4) -> 0 (3)
-    - no role, no role : 2 -> 1 commits
-    - no role, reviewer: 2 -> 1 commits
+- mm-nonmm-stable: 2 -> 2 commits (no change)
+  - series: 0 (1) -> 0 (1) (no change)
+    - no role, no role : 1 -> 1 commits (no change)
+    - no role, reviewer: 1 -> 1 commits (no change)
+- mm-nonmm-unstable: 4 -> 4 commits (no change)
+  - series: 0 (3) -> 0 (3) (no change)
+    - no role, no role : 1 -> 1 commits (no change)
+    - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)

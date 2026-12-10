@@ -48,10 +48,10 @@
   - author/reviewer role stat
     - no role, maintainer: 2 commits
   - full commits list
-    - 047382c99b4f "mm: zswap: remove dead length check in zswap_store_page()"
+    - d56bbcce1402 "mm: zswap: remove dead length check in zswap_store_page()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261123032512.6119-1-raizudeen.kerneldev@gmail.com
-      - e6b356e0711f "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB" (3/4)
+      - b89b0d199e97 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB" (3/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
         - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
@@ -59,10 +59,10 @@
   - author/reviewer role stat
     - maintainer, maintainer: 2 commits
   - full commits list
-    - bb1d5ca6c97c "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - 3b11d3b5d210 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 50fd0f215660 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 7a83dc5c77d2 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

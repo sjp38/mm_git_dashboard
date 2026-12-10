@@ -105,253 +105,253 @@
     - no role, maintainer: 9 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - 00a17ac89630 "hugetlbfs: report inode limits without a memory subpool"
+    - 6fc6c5c4e114 "hugetlbfs: report inode limits without a memory subpool"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261111130145.96534-1-dennylin0707@gmail.com
-    - dba7ccddfd0e "mm/hugetlb: charge hugetlb cgroup and memcg in alloc_hugetlb_folio_reserve()"
+    - 5c4c407b64cf "mm/hugetlb: charge hugetlb cgroup and memcg in alloc_hugetlb_folio_reserve()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261112-for-alloc_hugetlb-1109-v3-1-7a144510a373@kylinos.cn
-    - 6846cf89e6d7 "hugetlb: don't restore vmemmap of non-HVOed folios on bulk restore error"
+    - 1afb8c4041a9 "hugetlb: don't restore vmemmap of non-HVOed folios on bulk restore error"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261116221557.3128331-1-jthoughton@google.com
     - series "mm/hugetlb_vmemmap: Fix HVO races and deadlock", v3. (3 commits)
-      - 55ae82fd0016 "mm/hugetlb_vmemmap: fix HWPoison state races during optimization" (0/3)
+      - b4749c3a3a71 "mm/hugetlb_vmemmap: fix HWPoison state races during optimization" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261114112523.75208-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261114112523.75208-2-songmuchun@bytedance.com
         - Link: : https://lore.kernel.org/20261119090050.6858fd2871d2756c6d3c809a@linux-foundation.org
-      - 69af9c45b497 "mm/hugetlb_vmemmap: fix PMD split TLB flush race" (1/3)
+      - 6bc12379324f "mm/hugetlb_vmemmap: fix PMD split TLB flush race" (1/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114112523.75208-3-songmuchun@bytedance.com
         - Link: : https://lore.kernel.org/20261119090050.6858fd2871d2756c6d3c809a@linux-foundation.org
-      - 280e4bd99a92 "mm/hugetlb_vmemmap: fix deadlock during PMD split" (2/3)
+      - d8d8fbb4c356 "mm/hugetlb_vmemmap: fix deadlock during PMD split" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114112523.75208-4-songmuchun@bytedance.com
         - Link: : https://lore.kernel.org/20261119090050.6858fd2871d2756c6d3c809a@linux-foundation.org
-      - a527fb268fdc "mm: hugetlb: fix GFP mask propagation to CMA" (2/3)
+      - fbf436c1efbd "mm: hugetlb: fix GFP mask propagation to CMA" (2/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/990efc61c4c3b2a4186cd578a56c6a74348fcdb1.1794907279.git.zhengqi.arch@bytedance.com
         - Link: : https://lore.kernel.org/20261119004339.98c7e39ba863695691c7b921@linux-foundation.org
-      - e223b86784a6 "mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio" (1/2)
+      - ebc13e1c3136 "mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261103-hugetlb-hwpoison-leak-v2-2-98085750c145@columbia.edu
-    - 996805a3d69b "mm/hugetlb: compare against persistent count when freeing lowmem folios"
+    - abb50a76098b "mm/hugetlb: compare against persistent count when freeing lowmem folios"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-2-4dd9e94ea9ac@kernel.org
-    - 66812955e058 "mm/hugetlb: preserve reservations when shrinking on HIGHMEM"
+    - be1d253bdd76 "mm/hugetlb: preserve reservations when shrinking on HIGHMEM"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-3-4dd9e94ea9ac@kernel.org
-    - 8867fca3b197 "mm/hugetlb: account temporary folios separately"
+    - 43d6bf438bf8 "mm/hugetlb: account temporary folios separately"
       - Authored by no role player, reviewed by a maintainer
       - Link: : https://patch.msgid.link/45997a78-95bd-4e50-b433-f64237f9ec1a@kernel.org
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-4-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/179490324902.482102.8381563244741940633.b4-reply@b4
-    - eeb44821245f "mm/hugetlb: keep surplus folios when the pool shrinks"
+    - 05cd4acfc698 "mm/hugetlb: keep surplus folios when the pool shrinks"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-5-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/20261116-fixes_hugetlb-v2-5-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/179460643069.482102.17806419339613384754.b4-reply@b4
-    - a85025f00ed4 "mm/hugetlb: serialize page-cache allocations with truncation"
+    - d8dd04989a71 "mm/hugetlb: serialize page-cache allocations with truncation"
       - Authored by no role player, reviewed by no role player
       - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
-    - c26b29ce3eb8 "mm/hugetlb: count again if the reserve map shrank"
+    - 369ad239f2e6 "mm/hugetlb: count again if the reserve map shrank"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-10-4dd9e94ea9ac@kernel.org
-    - ae3f00284e16 "hugetlbfs: do not grow a sealed file in mmap()"
+    - 0dff2b787994 "hugetlbfs: do not grow a sealed file in mmap()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-11-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/20261116-fixes_hugetlb-v2-11-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/179460657279.482102.3328777708780344971.b4-reply@b4
-    - e35dade73f42 "mm/hugetlb: keep surplus folios that are reserved"
+    - c703dc26a7de "mm/hugetlb: keep surplus folios that are reserved"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-12-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/20261116-fixes_hugetlb-v2-12-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/179467830214.482102.2328406932805572650.b4-reply@b4
-    - 116e081736a3 "mm/hugetlb: fix reservation leak on min_size= mounts"
+    - d75e527288cf "mm/hugetlb: fix reservation leak on min_size= mounts"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-13-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/20261116-fixes_hugetlb-v2-13-4dd9e94ea9ac@kernel.org
       - Link: : https://lore.kernel.org/179467919954.482102.5381456550239958011.b4-reply@b4
-    - 2ad886369fc9 "mm/hugetlb: account restored reservations before freeing folios"
+    - c7d4cbd19f5d "mm/hugetlb: account restored reservations before freeing folios"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-14-4dd9e94ea9ac@kernel.org
-    - 3fa35dbbeb7d "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
+    - ce2b2691e202 "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
       - Authored by no role player, reviewed by nobody
       - Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
       - Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
       - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
-    - 731d90e4f90d "mm: hugetlb: allocate larger early CMA pages first"
+    - 1daa659d86c9 "mm: hugetlb: allocate larger early CMA pages first"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261122065527.33123-1-qi.zheng@linux.dev
-      - 9a45ab1badf3 "mm/hugetlb: drop boot-time HVO handling for gigantic folios" (4/11)
+      - 162a568be7b3 "mm/hugetlb: drop boot-time HVO handling for gigantic folios" (4/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-6-songmuchun@bytedance.com
-      - 855e455ed003 "mm/hugetlb: initialize all struct pages for bootmem hugepages" (5/11)
+      - 5f7b0863ec04 "mm/hugetlb: initialize all struct pages for bootmem hugepages" (5/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-7-songmuchun@bytedance.com
-      - 4feb7fa27c76 "mm/hugetlb: use common compound page initialization helper" (6/11)
+      - ebd208696fae "mm/hugetlb: use common compound page initialization helper" (6/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-8-songmuchun@bytedance.com
-      - 1fb28b0a5f9f "mm/cma: centralize CMA pageblock initialization" (8/11)
+      - 7cd57a3fb0b7 "mm/cma: centralize CMA pageblock initialization" (8/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-10-songmuchun@bytedance.com
-      - 26bc1a04463f "mm/mm_init: move pageblock migratetype init to memmap helpers" (10/11)
+      - 3641911f5502 "mm/mm_init: move pageblock migratetype init to memmap helpers" (10/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-12-songmuchun@bytedance.com
-    - 22c977a89515 "mm/hugetlb: fix NR_HUGETLB accounting for kept surplus folios"
+    - 9e7028a17103 "mm/hugetlb: fix NR_HUGETLB accounting for kept surplus folios"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261124-for-gather-surplus-v1-1-231e5660f3d8@kylinos.cn
-      - 42164397597b "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
+      - 11be06da1a2a "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
     - series "mm: Simplify HugeTLB vmemmap optimization code", v2. (6 commits)
-      - 9886ffe06022 "mm/hugetlb_vmemmap: remove the vmemmap savings boot message" (0/6)
+      - 67bdc086881e "mm/hugetlb_vmemmap: remove the vmemmap savings boot message" (0/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261201095840.3034368-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261201095840.3034368-2-songmuchun@bytedance.com
-      - 8c9008ae8897 "mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers" (1/6)
+      - c3e38c482adf "mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers" (1/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261201095840.3034368-3-songmuchun@bytedance.com
-      - 499473f3e8c0 "mm/hugetlb_vmemmap: drop the redundant hstate argument" (2/6)
+      - f30ff163f81f "mm/hugetlb_vmemmap: drop the redundant hstate argument" (2/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261201095840.3034368-4-songmuchun@bytedance.com
-      - a4a96370694d "mm/hugetlb_vmemmap: open-code free_vmemmap_page()" (3/6)
+      - ffffdaa657bd "mm/hugetlb_vmemmap: open-code free_vmemmap_page()" (3/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261201095840.3034368-5-songmuchun@bytedance.com
-      - 364de7e10ffa "mm/hugetlb_vmemmap: drop obsolete restore refcount warning" (4/6)
+      - d149cd73d9d5 "mm/hugetlb_vmemmap: drop obsolete restore refcount warning" (4/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261201095840.3034368-6-songmuchun@bytedance.com
-      - 68bbf771f28f "mm/vmemmap-optimization: centralize the vmemmap optimization support check" (5/6)
+      - 000245ba5a7c "mm/vmemmap-optimization: centralize the vmemmap optimization support check" (5/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261201095840.3034368-7-songmuchun@bytedance.com
-    - d9bd48876821 "mm: use softleaf_migration_mkreadable() in change_protection()"
+    - 6b5bbfe9d53c "mm: use softleaf_migration_mkreadable() in change_protection()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
-    - a514ed9a5945 "mm/hugetlb: stop hashing address_space pointers for fault mutexes"
+    - 2ec30adab987 "mm/hugetlb: stop hashing address_space pointers for fault mutexes"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261206004239.3250411-1-zcliangcn@gmail.com
-    - 895041a30e6f "hugetlbfs: don't update i_size and ctime when fallocate() is interrupted"
+    - 23b6f3f7b67c "hugetlbfs: don't update i_size and ctime when fallocate() is interrupted"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261208-for-fallocate-v1-1-171b44e94598@kylinos.cn
-    - 0c2fdd018900 "hugetlbfs: report MF_DELAYED from hugetlbfs_error_remove_folio()"
+    - c4f3f58b2a24 "hugetlbfs: report MF_DELAYED from hugetlbfs_error_remove_folio()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261208-for-truncate_error-v1-1-c9325c3cd376@kylinos.cn
     - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4 commits)
-      - acac99a4c42c "mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h" (0/4)
+      - 5d3de159a869 "mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261208034431.2106799-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261208034431.2106799-2-songmuchun@bytedance.com
         - Link: https://lore.kernel.org/20260903122128.12264-4-songmuchun@bytedance.com/ [1]
         - Link: https://lore.kernel.org/20261205121205.83068-1-songmuchun@bytedance.com/ [2]
-      - 27f059437707 "mm/vmemmap-optimization: track optimization state in shared vmemmap pages" (2/4)
+      - 54c42f9a3627 "mm/vmemmap-optimization: track optimization state in shared vmemmap pages" (2/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208034431.2106799-4-songmuchun@bytedance.com
-      - 4841bb742abe "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized" (3/4)
+      - 722980c6f63b "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized" (3/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
     - series "mm/hugetlb: various fixes (2)", v3. (32 commits)
-      - 01391c33240c "mm/hugetlb: restore the reservation if vma_needs_reservation() fails" (0/32)
+      - a5c44efa6369 "mm/hugetlb: restore the reservation if vma_needs_reservation() fails" (0/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-2-c58829b0625c@kernel.org
-      - 7582d3fc27d0 "mm/hugetlb: restore the reservation when racing with another reservation" (1/32)
+      - dd1d7c57aa70 "mm/hugetlb: restore the reservation when racing with another reservation" (1/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-3-c58829b0625c@kernel.org
-      - ac3cee084fd6 "mm/hugetlb: return the reservation to the subpool on error" (2/32)
+      - 8ed93e5bfc7d "mm/hugetlb: return the reservation to the subpool on error" (2/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org
-      - c73a83b9842c "mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages()" (3/32)
+      - f3e637ed0bc0 "mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages()" (3/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-5-c58829b0625c@kernel.org
-      - 6bfd77c3764e "mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking" (4/32)
+      - 2f60cfe8cc0d "mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking" (4/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-6-c58829b0625c@kernel.org
-      - c9184936855e "mm/hugetlb: always mark new page cache folios migratable" (5/32)
+      - c9505db11025 "mm/hugetlb: always mark new page cache folios migratable" (5/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-7-c58829b0625c@kernel.org
-      - 0ea133a57ec4 "mm/hugetlb: free surplus folios of other nodes on free" (7/32)
+      - 4a5414a8910c "mm/hugetlb: free surplus folios of other nodes on free" (7/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-9-c58829b0625c@kernel.org
-      - 5cc92b8b86b1 "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it" (8/32)
+      - a0118fb69193 "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it" (8/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-10-c58829b0625c@kernel.org
-      - c529f4892b4f "mm/hugetlb: fix truncated copy result in UFFDIO_COPY" (9/32)
+      - 97778a1fb550 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY" (9/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-11-c58829b0625c@kernel.org
-      - 06b7075a6ef3 "hugetlbfs: fix integer overflow when punching holes" (11/32)
+      - 9b2b135e8e8e "hugetlbfs: fix integer overflow when punching holes" (11/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-13-c58829b0625c@kernel.org
-      - 53297fe7cb2a "hugetlbfs: don't zero poisoned pages in a hole punch" (12/32)
+      - 3bbd5f246302 "hugetlbfs: don't zero poisoned pages in a hole punch" (12/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-14-c58829b0625c@kernel.org
-      - 954908e19142 "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
+      - 7b3a44fc4e9d "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
-      - 1b357f2346d2 "hugetlbfs: don't overflow the pseudo VMA address in fallocate()" (14/32)
+      - 39af5cc20b62 "hugetlbfs: don't overflow the pseudo VMA address in fallocate()" (14/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-16-c58829b0625c@kernel.org
-      - 8f0ef71d1627 "hugetlbfs: don't overflow the end of the unmap range on 32-bit" (15/32)
+      - 7e845e34ecbd "hugetlbfs: don't overflow the end of the unmap range on 32-bit" (15/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-17-c58829b0625c@kernel.org
-      - 71514b705552 "hugetlbfs: recheck the vma range after the lock wait" (16/32)
+      - e52f0530d0fb "hugetlbfs: recheck the vma range after the lock wait" (16/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-18-c58829b0625c@kernel.org
-      - 0c2d2b8b4363 "mm/hugetlb: don't zap non-present entries when unmapping a folio" (17/32)
+      - 573dbf702997 "mm/hugetlb: don't zap non-present entries when unmapping a folio" (17/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-19-c58829b0625c@kernel.org
-      - 85ae04711307 "mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON" (18/32)
+      - 6ff3eba42535 "mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON" (18/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-20-c58829b0625c@kernel.org
-      - 0095de0fe642 "hugetlbfs: seal SHM_HUGETLB files against growth" (19/32)
+      - 7215f373b7b4 "hugetlbfs: seal SHM_HUGETLB files against growth" (19/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-21-c58829b0625c@kernel.org
-      - f2eaa9ac36ab "hugetlbfs: zero all hugetlbfs-specific fields of new inodes" (20/32)
+      - 25ffe6fd1ea2 "hugetlbfs: zero all hugetlbfs-specific fields of new inodes" (20/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-22-c58829b0625c@kernel.org
-      - 01a48c9a8511 "mm/hugetlb: don't share page tables of a VMA during mprotect()" (24/32)
+      - 0d5ba5c961bf "mm/hugetlb: don't share page tables of a VMA during mprotect()" (24/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-26-c58829b0625c@kernel.org
-      - 9ded4b1dbcb8 "mm/hugetlb: don't unshare PMDs without PMD table sharing" (25/32)
+      - 9f3f1f771f27 "mm/hugetlb: don't unshare PMDs without PMD table sharing" (25/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-27-c58829b0625c@kernel.org
-      - 6b29f678dfb0 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails" (26/32)
+      - 09d73bde26b4 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails" (26/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-28-c58829b0625c@kernel.org
-      - a33be96b98d5 "mm/hugetlb: count migration entries at fork and unmap" (27/32)
+      - 1b28afc803c6 "mm/hugetlb: count migration entries at fork and unmap" (27/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-29-c58829b0625c@kernel.org
-      - 4f60bb4f43b6 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared" (28/32)
+      - 89b16efe8db5 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared" (28/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-30-c58829b0625c@kernel.org
-      - 9ef9031d7ffb "mm/hugetlb_cgroup: track in-use folios per cgroup" (29/32)
+      - 57d84364b79a "mm/hugetlb_cgroup: track in-use folios per cgroup" (29/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-31-c58829b0625c@kernel.org
-      - d3e17fc94cfa "mm/hugetlb_cgroup: charge faults to mm->owner" (30/32)
+      - 3aacb39f23d8 "mm/hugetlb_cgroup: charge faults to mm->owner" (30/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-32-c58829b0625c@kernel.org
-      - c8dcebd4475f "mm/hugetlb: resolve protnone faults without a uffd bit" (31/32)
+      - 81e08f8e9a9f "mm/hugetlb: resolve protnone faults without a uffd bit" (31/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-33-c58829b0625c@kernel.org
-    - 9e526a765fbc "mm/hugetlb: serialize subpool release with folio reserve restoration"
+    - f26d0acc66f6 "mm/hugetlb: serialize subpool release with folio reserve restoration"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261125-hugetlb-subpool-release-v1-1-7398c24d09b0@gmail.com
-    - af323829d736 "mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()"
+    - c94920210b4a "mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261208-for-hugetlb-patch2-v1-1-0ef4fe6c7bed@kylinos.cn
-    - 7209f7e727e5 "mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure"
+    - 9132ff1ac64b "mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261208113446.10842-1-simplemessager@163.com
-    - 0e215c0438fe "mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap"
+    - 732c3b799af1 "mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261209004300.110088-1-wujianyue000@gmail.com
-    - fa9ba4c93486 "mm/hugetlb: use vma_test() for reservation flag checks"
+    - 91e0801b5ae3 "mm/hugetlb: use vma_test() for reservation flag checks"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://lore.kernel.org/r/20261209004300.110088-1-wujianyue000@gmail.com
 - mm-new: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
     - no role, maintainer: 1 commits
   - full commits list
-    - f6a5c17d0693 "mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()"
+    - 74c1390e0574 "mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261128133954.87349-1-enze.li@linux.dev
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

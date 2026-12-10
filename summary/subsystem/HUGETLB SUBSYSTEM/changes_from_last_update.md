@@ -12,24 +12,10 @@
     - maintainer, maintainer: 13 -> 13 commits (no change)
 - mm-unstable: 72 -> 72 commits (no change)
   - series: 4 (47) -> 4 (47) (no change)
-    - no role, nobody: 5 -> 4 commits
-    - no role, no role : 57 -> 58 commits
+    - no role, nobody: 4 -> 4 commits (no change)
+    - no role, no role : 58 -> 58 commits (no change)
     - no role, maintainer: 9 -> 9 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-  - changed commits
-    - series "mm/hugetlb: various fixes (2)", v3. (32)
-      - 06b7075a6ef3 "hugetlbfs: fix integer overflow when punching holes (11/32)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
-        - dropped "Cc: "Jose A. Perez de Azpillaga" <azpijr@gmail.com>"
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-13-c58829b0625c@kernel.org
-      - 9ded4b1dbcb8 "mm/hugetlb: don't unshare PMDs without PMD table sharing (25/32)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Jose A. Perez de Azpillaga <azpijr@gmail.com>"
-        - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-        - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-        - dropped "Cc: "Jose A. Perez de Azpillaga" <azpijr@gmail.com>"
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-27-c58829b0625c@kernel.org
 - mm-new: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, maintainer: 1 -> 1 commits (no change)

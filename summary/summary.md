@@ -33,20 +33,20 @@
     - no role, reviewer: 1 commits
     - no role, maintainer: 1 commits
     - maintainer, maintainer: 2 commits
-- mm-nonmm-stable: 123 total, 11 (88) series, 35 non-series commits
+- mm-nonmm-stable: 99 total, 10 (65) series, 34 non-series commits
   - author/reviewer role stat
     - no role, nobody: 26 commits
     - no role, no role : 24 commits
     - no role, reviewer: 5 commits
-    - no role, maintainer: 9 commits
-    - maintainer, nobody: 59 commits
-- mm-nonmm-unstable: 118 total, 16 (54) series, 64 non-series commits
+    - no role, maintainer: 8 commits
+    - maintainer, nobody: 36 commits
+- mm-nonmm-unstable: 135 total, 16 (70) series, 65 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 50 commits
+    - no role, nobody: 47 commits
     - no role, no role : 29 commits
     - no role, reviewer: 4 commits
-    - no role, maintainer: 17 commits
+    - no role, maintainer: 14 commits
     - reviewer, nobody: 4 commits
     - reviewer, no role : 1 commits
     - reviewer, maintainer: 2 commits
-    - maintainer, nobody: 11 commits
+    - maintainer, nobody: 34 commits
