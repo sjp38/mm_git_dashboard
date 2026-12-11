@@ -40,24 +40,24 @@
     - no role, maintainer: 1 commits
     - maintainer, no role : 1 commits
   - full commits list
-    - e52648c489b6 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
+    - 3329352a6dff "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
-    - 89e09d334087 "mm: list_lru: charge per-memcg lists and XArray nodes"
+    - ff7c1b4debba "mm: list_lru: charge per-memcg lists and XArray nodes"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
       - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-      - 8b0be518102b "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - eb38ee09a282 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
 - mm-new: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
     - maintainer, maintainer: 2 commits
   - full commits list
-    - 604e1aaaad80 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - d469afbce457 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 2708707f28e8 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 6abb8a743450 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 2 total, 0 (2) series, 0 non-series commits

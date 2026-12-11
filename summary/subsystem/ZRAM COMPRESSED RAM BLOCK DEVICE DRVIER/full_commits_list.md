@@ -102,39 +102,39 @@
     - maintainer, nobody: 9 commits
     - maintainer, no role : 1 commits
   - full commits list
-    - 10246bdf4041 "zram: do not modify cont sysfs store buffers"
+    - 86a59dc52121 "zram: do not modify cont sysfs store buffers"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://patch.msgid.link/20261126014518.1318583-1-senozhatsky@chromium.org
       - Link: https://lore.kernel.org/all/awcpkJD6K1xtx_Pe@devuan/
     - series "zram: fix pCPU stream access vs CPU-hotplug races". (2 commits)
-      - 1ccb2ea076bb "zram: avoid rollback UAF in zcomp_cpu_up_prepare()" (0/2)
+      - 4f43a7bf64e8 "zram: avoid rollback UAF in zcomp_cpu_up_prepare()" (0/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261130045410.68479-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261130045410.68479-2-senozhatsky@chromium.org
-      - 85801e0ad993 "zram: publish streams under lock in zcomp_cpu_up_prepare()" (1/2)
+      - 7aef30ace7f5 "zram: publish streams under lock in zcomp_cpu_up_prepare()" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261130045410.68479-3-senozhatsky@chromium.org
     - series "zram: a set of trivial code cleanups and tweaks". (7 commits)
-      - 75eb23ae0563 "zram: allocate comp only if it is supported" (0/7)
+      - 574f4a83bde7 "zram: allocate comp only if it is supported" (0/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261201090703.1040645-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261201090703.1040645-2-senozhatsky@chromium.org
-      - dbc6df1f8c53 "zram: validate level before allocation in zstd_setup_params()" (1/7)
+      - 3c1578aa9f8c "zram: validate level before allocation in zstd_setup_params()" (1/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-3-senozhatsky@chromium.org
-      - 9caabb911253 "zram: defer wb_ctl allocation in writeback_store()" (2/7)
+      - 82d4b5cc8f5b "zram: defer wb_ctl allocation in writeback_store()" (2/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-4-senozhatsky@chromium.org
-      - 4dbeed623f3a "zram: remove out label in recompress_store()" (3/7)
+      - 8adecbcd72c2 "zram: remove out label in recompress_store()" (3/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-5-senozhatsky@chromium.org
-      - ca9e3f8e78d9 "zram: create debugfs dir after register_blkdev() in zram_init()" (4/7)
+      - d009965e9fcf "zram: create debugfs dir after register_blkdev() in zram_init()" (4/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-6-senozhatsky@chromium.org
-      - 0e3b825213ed "zram: respect 80-cols limit in zram_meta_alloc()" (5/7)
+      - ea1e7638a88e "zram: respect 80-cols limit in zram_meta_alloc()" (5/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-7-senozhatsky@chromium.org
-      - c4af092360c8 "zram: rename mark_idle() to mark_slots_idle()" (6/7)
+      - 50887b1f496b "zram: rename mark_idle() to mark_slots_idle()" (6/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-8-senozhatsky@chromium.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

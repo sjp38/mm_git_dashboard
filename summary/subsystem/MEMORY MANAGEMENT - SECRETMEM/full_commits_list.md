@@ -6,10 +6,10 @@
   - author/reviewer role stat
     - no role, no role : 2 commits
   - full commits list
-    - e984b41e1caa "mm/secretmem: keep locked memory accounting until inode eviction"
+    - 77e5c20430a7 "mm/secretmem: keep locked memory accounting until inode eviction"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/179600882107.30666.13893484586058179051.c113-v4-resend@gmail.com
-    - 645754cc6efa "mm/secretmem: disable memfd_secret() if secretmem_init() fails"
+    - 26cbfebe5594 "mm/secretmem: disable memfd_secret() if secretmem_init() fails"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261202113847.1412019-1-rppt@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

@@ -1,29 +1,18 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
+- baseline: v7.4-rc6-3-g36727e33dc6a7 -> v7.4-rc6-3-g36727e33dc6a7 (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 11 -> 12 commits
+- mm-stable: 12 -> 12 commits (no change)
   - series: 2 (7) -> 2 (7) (no change)
-    - no role, maintainer: 8 -> 9 commits
+    - no role, maintainer: 9 -> 9 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-  - changed commits
-    - 6830d7cb1765 "mm: zswap: remove dead length check in zswap_store_page()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261123032512.6119-1-raizudeen.kerneldev@gmail.com
-- mm-unstable: 2 -> 1 commits
+- mm-unstable: 1 -> 1 commits (no change)
   - series: 0 (1) -> 0 (1) (no change)
-    - no role, maintainer: 2 -> 1 commits
+    - no role, maintainer: 1 -> 1 commits (no change)
 - mm-new: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
-  - changed commits
-    - 2708707f28e8 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - added "Reviewed-by: Nhat Pham <nphamcs@gmail.com>"
-      - dropped "Cc: Nhat Pham <nphamcs@gmail.com>"
-      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

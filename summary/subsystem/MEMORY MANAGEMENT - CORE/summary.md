@@ -8,12 +8,12 @@
     - no role, reviewer: 1 commits
     - no role, maintainer: 6 commits
     - maintainer, no role : 1 commits
-- mm-unstable: 17 total, 2 (14) series, 3 non-series commits
+- mm-unstable: 18 total, 2 (14) series, 4 non-series commits
   - author/reviewer role stat
     - no role, no role : 7 commits
     - no role, reviewer: 3 commits
     - no role, maintainer: 2 commits
-    - maintainer, nobody: 1 commits
+    - maintainer, nobody: 2 commits
     - maintainer, no role : 2 commits
     - maintainer, reviewer: 2 commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

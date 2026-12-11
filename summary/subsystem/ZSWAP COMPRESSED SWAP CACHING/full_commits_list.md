@@ -51,7 +51,7 @@
   - author/reviewer role stat
     - no role, maintainer: 1 commits
   - full commits list
-      - 8e210da02313 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB" (3/4)
+      - 607febaf6cc2 "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB" (3/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
         - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
@@ -59,10 +59,10 @@
   - author/reviewer role stat
     - maintainer, maintainer: 2 commits
   - full commits list
-    - 604e1aaaad80 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - d469afbce457 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 2708707f28e8 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 6abb8a743450 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

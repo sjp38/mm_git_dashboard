@@ -1,25 +1,15 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
+- baseline: v7.4-rc6-3-g36727e33dc6a7 -> v7.4-rc6-3-g36727e33dc6a7 (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 0 -> 2 commits
+- mm-stable: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 0 -> 2 commits
-  - changed commits
-    - 2912c540bde1 "mm/list_lru: fix potential infinite loop on xa node allocation failure"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261122031143.3639941-1-songmuchun@bytedance.com
-      - Link: : https://lore.kernel.org/awPVQ3aJxojMSEhb@chrisdown.name
-    - a2fce1b9b88f "mm: shrinker: stop counting when the seq buffer overflows"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261123055020.287151-1-wangxuewen_ky@163.com
-- mm-unstable: 7 -> 5 commits
+    - no role, reviewer: 2 -> 2 commits (no change)
+- mm-unstable: 5 -> 5 commits (no change)
   - series: 1 (3) -> 1 (3) (no change)
     - no role, no role : 3 -> 3 commits (no change)
-    - no role, reviewer: 4 -> 2 commits
+    - no role, reviewer: 2 -> 2 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

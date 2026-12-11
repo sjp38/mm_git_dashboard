@@ -1,19 +1,13 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
+- baseline: v7.4-rc6-3-g36727e33dc6a7 -> v7.4-rc6-3-g36727e33dc6a7 (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 1 -> 2 commits
+- mm-stable: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 1 -> 2 commits
-  - changed commits
-    - 92420fef260d "mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261112-kmemleak-scan-lock-break-v1-1-95808108d03c@debian.org
-- mm-unstable: 4 -> 3 commits
+    - no role, maintainer: 2 -> 2 commits (no change)
+- mm-unstable: 3 -> 3 commits (no change)
   - series: 1 (3) -> 1 (3) (no change)
-    - no role, maintainer: 1 -> 0 commits
     - maintainer, nobody: 3 -> 3 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)

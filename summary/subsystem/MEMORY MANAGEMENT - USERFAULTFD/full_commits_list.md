@@ -55,24 +55,24 @@
     - no role, no role : 5 commits
   - full commits list
     - series "mm/userfaultfd: fixes for unmap and fork events". (2 commits)
-      - 136d439a2e1e "mm/userfaultfd: account memory allocated for unmap events" (0/2)
+      - c0f8bbad59e1 "mm/userfaultfd: account memory allocated for unmap events" (0/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261129-fixes-uffd-fork-acct-v1-0-f39cc449d92c@kernel.org
         - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-1-f39cc449d92c@kernel.org
         - Link: : https://lore.kernel.org/axCm0wXyMbYOTHys@chrisdown.name
-      - 7dceed371010 "mm/userfaultfd: drop fork context reference outside event_wqh.lock" (1/2)
+      - 3436b7dabc2c "mm/userfaultfd: drop fork context reference outside event_wqh.lock" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-2-f39cc449d92c@kernel.org
         - Link: : https://lore.kernel.org/axCm1YqglJLIJp2r@chrisdown.name
     - series "userfaultfd: fixes for sashiko reports", v2. (4 commits)
-      - cbdf681e9505 "userfaultfd: write-lock the VMA before clearing its uffd state" (0/4)
+      - c3c55efecc05 "userfaultfd: write-lock the VMA before clearing its uffd state" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261203-fixes-uffd-sashiko-v2-0-308ce557a7b6@kernel.org
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-1-308ce557a7b6@kernel.org
-      - c51f396f037b "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty" (1/4)
+      - 0c7873783d71 "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
-      - 9d8477aac090 "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+      - 41acd9af1a94 "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

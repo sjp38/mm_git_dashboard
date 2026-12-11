@@ -311,58 +311,58 @@
     - maintainer, nobody: 1 commits
     - maintainer, no role : 1 commits
   - full commits list
-    - 0d2290f53661 "tools/mm/page_owner_sort: fix slab allocator labelling"
+    - 06546c50b592 "tools/mm/page_owner_sort: fix slab allocator labelling"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
-      - 1d47ab40ee38 "selftests/mm: cover PAGEMAP_SCAN refill and HugeTLB retry" (1/2)
+      - 00b5bac1d508 "selftests/mm: cover PAGEMAP_SCAN refill and HugeTLB retry" (1/2)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261118-pagemap-walk-end-v2-2-94cd92d838b3@gmail.com
-      - c07fe816af12 "selftests/mm: test mlock() and munlock() range normalisation" (2/3)
+      - 906d47149a1c "selftests/mm: test mlock() and munlock() range normalisation" (2/3)
         - Authored by no role player, reviewed by nobody
-    - 15b6071d2ded "selftests/mm/mlock2-tests: skip overflow tests in 32-on-64 compat mode"
+    - bb4ca904969b "selftests/mm/mlock2-tests: skip overflow tests in 32-on-64 compat mode"
       - Authored by a maintainer, reviewed by nobody
-    - 38c06614202d "tools/mm: page-types: flush pending idle bitmap bits after walking"
+    - 31af694e742f "tools/mm: page-types: flush pending idle bitmap bits after walking"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261125091408.1584017-1-wangxuewen_ky@163.com
-    - b10bc550473f "mm/page_owner: document shell usage of page_owner filters"
+    - 9f0d837650c1 "mm/page_owner: document shell usage of page_owner filters"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261126-page_owner_filter_shell-v1-1-cbbcff2fcb08@igalia.com
-      - 48ede1daa17f "fs/proc/task_mmu: write-protect only with ptrace attach" (3/4)
+      - 0dd7156d5d77 "fs/proc/task_mmu: write-protect only with ptrace attach" (3/4)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-4-e46b2b1eb435@kernel.org
-    - 779ca92282a1 "mm/cma: fix handling of free ranges that cross 4G for multi-range areas"
+    - 6f9fd28a2c78 "mm/cma: fix handling of free ranges that cross 4G for multi-range areas"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261202113910.1412130-1-rppt@kernel.org
-      - 442d233a6e9e "selftests/mm: free the test context when uffd_test_ctx_init() fails" (3/4)
+      - 5d39c95dd0a6 "selftests/mm: free the test context when uffd_test_ctx_init() fails" (3/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-4-308ce557a7b6@kernel.org
-    - f5d94f49d70f "selftests-mm-free-the-test-context-when-uffd_test_ctx_init-fails-fix-2"
+    - 7f75661a4012 "selftests-mm-free-the-test-context-when-uffd_test_ctx_init-fails-fix-2"
       - Authored by a reviewer, reviewed by nobody
       - Link: https://patch.msgid.link/w70kCZ1GO7HQGFn@kernel.org
-    - 0530e5e0fa1b "selftests/mm: check mprotect return values in soft-dirty test"
+    - 4a9aaadaa808 "selftests/mm: check mprotect return values in soft-dirty test"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/28A603EA0DDD56D6%2B20261208061340.3146-1-warren.xiong@ugreen.com
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - e3a2a5134090 "alloc_tag: add trace events for tracing allocations" (0/5)
+      - c4fb3611335b "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
-      - 16df2a3e1fcf "alloc_tag: introduce IOCTLs to toggle allocation tracepoints" (1/5)
+      - 03fe6a5262a6 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints" (1/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
-      - 33a115589983 "mm/hugetlb: return the reservation to the subpool on error" (2/32)
+      - aa16301e31d6 "mm/hugetlb: return the reservation to the subpool on error" (2/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org
-      - b8cb1ef9ec26 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
+      - c8522d5d6e58 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
-    - 16f8e8dc4e3e "mm/mglru: fix the outdated can_swap field of the aging command"
+    - c2bb0f0c09b3 "mm/mglru: fix the outdated can_swap field of the aging command"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261203040003.16978-1-hanchuanhua802@gmail.com
-    - 5f0cb3b97129 "fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch"
+    - c91bf6b36691 "fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch"
       - Authored by a reviewer, reviewed by nobody
       - Link: https://patch.msgid.link/20261203084013.13396-1-baohua@kernel.org
-    - a5a6afdd048a "selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions"
+    - 2a0595fd72d3 "selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/AD4070258BC5165A%2B20261130053820.66354-1-warren.xiong@ugreen.com
 - mm-new: 4 total, 1 (4) series, 0 non-series commits
@@ -370,18 +370,18 @@
     - no role, nobody: 4 commits
   - full commits list
     - series "selftests/mm: run all hugetlb cgroup reservation tests". (4 commits)
-      - 1296b8194b52 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
+      - 4de47d1e21a3 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
         - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
-      - e70fa0ecca15 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
+      - e92984febd47 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-2-e88105afc12a@gmail.com
-      - 3d2c433eeeca "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
+      - ce65c7e79dc7 "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-3-e88105afc12a@gmail.com
-      - 07fa88d6b6c5 "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
+      - e463875bc32f "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-4-e88105afc12a@gmail.com
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

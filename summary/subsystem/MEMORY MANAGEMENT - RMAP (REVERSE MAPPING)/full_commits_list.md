@@ -18,10 +18,10 @@
   - author/reviewer role stat
     - no role, no role : 2 commits
   - full commits list
-      - 183520a2d748 "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
+      - 573f7bd57d73 "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
-      - 7dfb6d558cbd "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
+      - 63ea4556111b "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

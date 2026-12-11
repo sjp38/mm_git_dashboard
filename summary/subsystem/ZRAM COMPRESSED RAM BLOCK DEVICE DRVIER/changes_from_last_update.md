@@ -1,42 +1,23 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
+- baseline: v7.4-rc6-3-g36727e33dc6a7 -> v7.4-rc6-3-g36727e33dc6a7 (no change)
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 24 -> 26 commits
-  - series: 2 (22) -> 2 (23)
+- mm-stable: 26 -> 26 commits (no change)
+  - series: 2 (23) -> 2 (23) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, maintainer: 0 -> 1 commits
+    - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, nobody: 14 -> 14 commits (no change)
-    - maintainer, no role : 6 -> 7 commits
+    - maintainer, no role : 7 -> 7 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-  - changed commits
-    - a8869aa1c361 "zram: avoid duplicate slots in batched writeback"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/F24EF6333964B482%2B20261110061830.272091-1-raoxu@uniontech.com
-    - series "zram: zsmalloc: speed up zspage free path", v3. (2)
-      - 16f768dea59e "zram: keep the hot statistics per CPU (1/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261206052927.2499698-1-senozhatsky@chromium.org
-        - Link: https://lore.kernel.org/20261123054746.2579253-3-senozhatsky@chromium.org
-        - Link: https://lore.kernel.org/20261017031542.3504947-1-hongfengchen@xiaomi.com [1]
-- mm-unstable: 12 -> 10 commits
-  - series: 2 (10) -> 2 (9)
-    - no role, maintainer: 1 -> 0 commits
+- mm-unstable: 10 -> 10 commits (no change)
+  - series: 2 (9) -> 2 (9) (no change)
     - maintainer, nobody: 9 -> 9 commits (no change)
-    - maintainer, no role : 2 -> 1 commits
+    - maintainer, no role : 1 -> 1 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-nonmm-stable: 0 -> 1 commits
+- mm-nonmm-stable: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, nobody: 0 -> 1 commits
-  - changed commits
-    - b1e96cf14f6c "zram: use SPDX license identifier"
-      - Authored by a maintainer, reviewed by nobody
-      - branch: mm-nonmm-unstable -> mm-nonmm-stable
-      - Link: https://patch.msgid.link/80d88d3679dd0b67afe634562e1520aac6686a91.1795061575.git.senozhatsky@chromium.org
-- mm-nonmm-unstable: 1 -> 0 commits
+    - maintainer, nobody: 1 -> 1 commits (no change)
+- mm-nonmm-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, nobody: 1 -> 0 commits

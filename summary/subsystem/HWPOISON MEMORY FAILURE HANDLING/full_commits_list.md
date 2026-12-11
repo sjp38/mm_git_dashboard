@@ -49,13 +49,13 @@
     - no role, maintainer: 1 commits
     - maintainer, no role : 1 commits
   - full commits list
-    - 4bca12a011ed "mm/memory-failure: fix races when handling free HugeTLB folios"
+    - 7aa7ba11a851 "mm/memory-failure: fix races when handling free HugeTLB folios"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
       - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
-    - d0aef4390c8b "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
+    - 87b76e412bdd "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
       - Authored by a maintainer, reviewed by no role player
-      - 06d91890c903 "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized" (3/4)
+      - 60ad32b003d9 "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized" (3/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
