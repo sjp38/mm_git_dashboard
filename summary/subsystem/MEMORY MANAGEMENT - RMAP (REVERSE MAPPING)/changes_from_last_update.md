@@ -1,14 +1,21 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 1 -> 1 commits (no change)
+- mm-stable: 1 -> 2 commits
   - series: 0 (0) -> 0 (0) (no change)
+    - no role, no role : 0 -> 1 commits
     - no role, maintainer: 1 -> 1 commits (no change)
-- mm-unstable: 3 -> 3 commits (no change)
+  - changed commits
+    - 3cb690b394aa "mm/hugetlb: serialize page-cache allocations with truncation"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-stable
+      - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
+- mm-unstable: 3 -> 2 commits
   - series: 0 (2) -> 0 (2) (no change)
-    - no role, no role : 3 -> 3 commits (no change)
+    - no role, no role : 3 -> 2 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

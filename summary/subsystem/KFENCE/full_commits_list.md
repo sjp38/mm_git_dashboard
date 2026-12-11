@@ -1,4 +1,4 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-stable: 2 total, 1 (2) series, 0 non-series commits
@@ -17,7 +17,7 @@
   - author/reviewer role stat
     - no role, maintainer: 1 commits
   - full commits list
-    - 61aa9ae09634 "kfence: use a nofault store to zero the guard page"
+    - 8ce981e77683 "kfence: use a nofault store to zero the guard page"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261129-kfence_guard_zero-v2-1-d99b004b1671@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

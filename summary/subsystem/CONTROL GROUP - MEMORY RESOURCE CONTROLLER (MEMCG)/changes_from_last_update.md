@@ -1,24 +1,46 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 15 -> 15 commits (no change)
+- mm-stable: 15 -> 16 commits
   - series: 4 (15) -> 4 (15) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, maintainer: 9 -> 9 commits (no change)
-    - maintainer, no role : 1 -> 1 commits (no change)
+    - maintainer, no role : 1 -> 2 commits
     - maintainer, reviewer: 4 -> 4 commits (no change)
+  - changed commits
+    - 874127366b13 "memcg: warn when memory cgroup IDs run out"
+      - Authored by a maintainer, reviewed by no role player
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261124020800.2313930-1-shakeel.butt@linux.dev
 - mm-unstable: 15 -> 15 commits (no change)
   - series: 5 (9) -> 5 (9) (no change)
     - no role, no role : 3 -> 3 commits (no change)
     - no role, reviewer: 2 -> 2 commits (no change)
-    - no role, maintainer: 5 -> 5 commits (no change)
+    - no role, maintainer: 5 -> 6 commits
     - maintainer, nobody: 3 -> 3 commits (no change)
-    - maintainer, no role : 2 -> 2 commits (no change)
+    - maintainer, no role : 2 -> 1 commits
+  - new commits
+    - b2bd07f7898c "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261210083855.482119-1-hui.zhu@linux.dev
+  - changed commits
+    - f896dc375e4c "mm: memcg: always move nr_pages on reparenting for all zones"
+      - Authored by no role player, reviewed by a reviewer
+      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
+      - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
 - mm-new: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
+  - changed commits
+    - 2708707f28e8 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Reviewed-by: Nhat Pham <nphamcs@gmail.com>"
+      - dropped "Cc: Nhat Pham <nphamcs@gmail.com>"
+      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

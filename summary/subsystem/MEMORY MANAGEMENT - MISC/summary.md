@@ -1,24 +1,24 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 49 total, 7 (39) series, 10 non-series commits
+- mm-stable: 88 total, 8 (58) series, 30 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 3 commits
-    - no role, no role : 21 commits
+    - no role, nobody: 6 commits
+    - no role, no role : 33 commits
     - no role, reviewer: 1 commits
-    - no role, maintainer: 19 commits
-    - maintainer, no role : 3 commits
-    - maintainer, maintainer: 2 commits
-- mm-unstable: 57 total, 2 (27) series, 30 non-series commits
+    - no role, maintainer: 24 commits
+    - maintainer, nobody: 3 commits
+    - maintainer, no role : 10 commits
+    - maintainer, maintainer: 11 commits
+- mm-unstable: 18 total, 1 (8) series, 10 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 9 commits
-    - no role, no role : 16 commits
+    - no role, nobody: 6 commits
+    - no role, no role : 4 commits
     - no role, reviewer: 2 commits
-    - no role, maintainer: 7 commits
+    - no role, maintainer: 2 commits
     - reviewer, nobody: 2 commits
-    - maintainer, nobody: 4 commits
-    - maintainer, no role : 8 commits
-    - maintainer, maintainer: 9 commits
+    - maintainer, nobody: 1 commits
+    - maintainer, no role : 1 commits
 - mm-new: 4 total, 1 (4) series, 0 non-series commits
   - author/reviewer role stat
     - no role, nobody: 4 commits

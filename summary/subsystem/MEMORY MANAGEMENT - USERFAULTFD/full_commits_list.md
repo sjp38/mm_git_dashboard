@@ -1,9 +1,9 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 3 total, 1 (1) series, 2 non-series commits
+- mm-stable: 11 total, 2 (5) series, 6 non-series commits
   - author/reviewer role stat
-    - no role, no role : 2 commits
+    - no role, no role : 10 commits
     - no role, maintainer: 1 commits
   - full commits list
     - 112cad7ee919 "userfaultfd: docs: fix an error code, two names and the POLLERR cause"
@@ -21,58 +21,58 @@
         - Link: https://lore.kernel.org/20261015-urgent_fixes-v1-6-42796911043b@kernel.org [2]
         - Link: https://lore.kernel.org/20261031-fixes_core-v3-23-d6437171ecc3@kernel.org [3] (in linux-next)
         - Link: https://lore.kernel.org/sashiko-outbox-194303@kernel.org [4]
-- mm-unstable: 13 total, 3 (9) series, 4 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 13 commits
-  - full commits list
-    - 6ed36bbe6665 "mm/userfaultfd: prevent poison marker loss"
+    - 42bef6c1e12a "mm/userfaultfd: prevent poison marker loss"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261116-b4-uffd_marker_loss-v2-1-0fe9c5d1b43a@kernel.org
-    - afda43e552fc "mm/userfaultfd: check exclusivity of the page being moved"
+    - e8bfb2f31564 "mm/userfaultfd: check exclusivity of the page being moved"
       - Authored by no role player, reviewed by no role player
       - Link: https://lore.kernel.org/20261117212400.1890820-1-nakixii@gmail.com
       - Link: https://lore.kernel.org/all/20261116110122.309748-1-nakixii@gmail.com/
-    - c883d0620b64 "mm/userfaultfd: reject DAX mappings"
+    - acdcccb63c3c "mm/userfaultfd: reject DAX mappings"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261118-dax_uffd-v1-1-d776cca1ae17@kernel.org
     - series "userfaultfd: assorted fixes (part 1)", v3. (7 commits)
-      - a4b441134184 "userfaultfd: use anonymous memory for UFFDIO_ZEROPAGE on private file mappings" (0/7)
+      - 6a55175732f8 "userfaultfd: use anonymous memory for UFFDIO_ZEROPAGE on private file mappings" (0/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261117-uffd-state-fixes-v3-0-b617009d1a4a@columbia.edu
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-1-b617009d1a4a@columbia.edu
-      - e7d5777762b9 "userfaultfd: refuse UFFDIO_MOVE into a non-present huge destination PMD" (1/7)
+      - 5e3f25f2065e "userfaultfd: refuse UFFDIO_MOVE into a non-present huge destination PMD" (1/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-2-b617009d1a4a@columbia.edu
-      - ebbde4a5af78 "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
+      - 2a1c6abe45b5 "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
-      - 90555d22a436 "mm/userfaultfd: check the hugetlb alignment of every VMA in the pre-scan" (6/7)
+      - 032068fc3427 "mm/userfaultfd: check the hugetlb alignment of every VMA in the pre-scan" (6/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-9-b617009d1a4a@columbia.edu
-    - 5a6d2c5cbe20 "Documentation/userfaultfd: document RWP behavior when the PTE is dropped"
+    - 45de66d0cbf9 "Documentation/userfaultfd: document RWP behavior when the PTE is dropped"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261117210423.11598-1-azpijr@gmail.com
       - Link: https://lore.kernel.org/linux-mm/856cdf21-7982-475a-b244-a7ceff4eb6aa@kernel.org/
       - Link: https://lore.kernel.org/linux-mm/avWnaR7VVEGa7yNp@thinkstation/
+- mm-unstable: 5 total, 2 (5) series, 0 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 5 commits
+  - full commits list
     - series "mm/userfaultfd: fixes for unmap and fork events". (2 commits)
-      - 1502bae1134d "mm/userfaultfd: account memory allocated for unmap events" (0/2)
+      - 136d439a2e1e "mm/userfaultfd: account memory allocated for unmap events" (0/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261129-fixes-uffd-fork-acct-v1-0-f39cc449d92c@kernel.org
         - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-1-f39cc449d92c@kernel.org
         - Link: : https://lore.kernel.org/axCm0wXyMbYOTHys@chrisdown.name
-      - 5ff4950f038c "mm/userfaultfd: drop fork context reference outside event_wqh.lock" (1/2)
+      - 7dceed371010 "mm/userfaultfd: drop fork context reference outside event_wqh.lock" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-2-f39cc449d92c@kernel.org
         - Link: : https://lore.kernel.org/axCm1YqglJLIJp2r@chrisdown.name
     - series "userfaultfd: fixes for sashiko reports", v2. (4 commits)
-      - 28d7e604b7ea "userfaultfd: write-lock the VMA before clearing its uffd state" (0/4)
+      - cbdf681e9505 "userfaultfd: write-lock the VMA before clearing its uffd state" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261203-fixes-uffd-sashiko-v2-0-308ce557a7b6@kernel.org
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-1-308ce557a7b6@kernel.org
-      - 0ad8063650aa "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty" (1/4)
+      - c51f396f037b "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
-      - 0ecd3fbf8223 "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+      - 9d8477aac090 "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

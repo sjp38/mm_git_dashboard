@@ -1,9 +1,9 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 4 total, 0 (0) series, 4 non-series commits
+- mm-stable: 5 total, 0 (0) series, 5 non-series commits
   - author/reviewer role stat
-    - no role, maintainer: 4 commits
+    - no role, maintainer: 5 commits
   - full commits list
     - 22e5858710d8 "mm/filemap: clear page cache marks once when removing a folio"
       - Authored by no role player, reviewed by a maintainer
@@ -18,61 +18,61 @@
       - Authored by no role player, reviewed by a maintainer
       - Link: https://lore.kernel.org/20261104182700.88789-1-dennylin0707@gmail.com
       - Link: https://lore.kernel.org/r/20261027211505.22044-1-dennylin0707@gmail.com
-- mm-unstable: 10 total, 2 (7) series, 3 non-series commits
-  - author/reviewer role stat
-    - no role, nobody: 1 commits
-    - no role, no role : 2 commits
-    - no role, maintainer: 6 commits
-    - maintainer, no role : 1 commits
-  - full commits list
-    - 8e6748973578 "mm/readahead: don't skip the fallback after aligning index down"
+    - 31a232c2aa01 "mm/readahead: don't skip the fallback after aligning index down"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261113072711.235264-1-gopalmalaviya53@gmail.com
       - Link: https://sashiko.dev/#/bug/linux-da6e8836-f808-4b39-9f04-de52995a0162 [1]
-    - 86e1c5e150be "mm/readahead: read folio order limits under the invalidate lock"
+- mm-unstable: 9 total, 2 (7) series, 2 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 1 commits
+    - no role, no role : 2 commits
+    - no role, maintainer: 5 commits
+    - maintainer, no role : 1 commits
+  - full commits list
+    - c9c0e9c078cd "mm/readahead: read folio order limits under the invalidate lock"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261127072340.73758-1-zhaogongyi@bytedance.com
     - series "mm/filemap: two smaller fixes". (2 commits)
-      - 243440ae2bfe "mm/filemap: avoid retrying faults on uffd-wp markers" (0/2)
+      - 0aa6b702ccc7 "mm/filemap: avoid retrying faults on uffd-wp markers" (0/2)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261129-filemap_fixes-v1-0-1546675e3c97@kernel.org
         - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-1-1546675e3c97@kernel.org
-      - 21e4c81ea24d "mm/filemap: update the folio order range atomically" (1/2)
+      - 7036c612ced7 "mm/filemap: update the folio order range atomically" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-2-1546675e3c97@kernel.org
-    - be22089ce267 "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
+    - e2378afc3099 "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/tencent_8B77365D820A03A16DF87AB48716BB531C07@qq.com
-      - b9e3d0541249 "mm: cachestat: count each page only once" (1/6)
+      - b6177ff517ff "mm: cachestat: count each page only once" (1/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-2-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115635.8346206195d50372@chrisdown.name
-      - f1330aeef075 "mm: cachestat: restart the walk after each entry" (2/6)
+      - 2705462100c6 "mm: cachestat: restart the walk after each entry" (2/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-3-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115640.c707f5c9496fcea4@chrisdown.name
     - series "mm: continue vma_flags_t conversion", v2. (11 commits)
-      - 300ed3c5da21 "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
+      - 6c6e814e3070 "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261124-late-2026-vma-flags-v2-0-bf3fade93064@kernel.org
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-1-bf3fade93064@kernel.org
-      - a38150f4f5a8 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
+      - 4259336fa15e "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
         - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-      - 99bab4c00a0d "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - 8b0be518102b "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-unstable: 1 total, 1 (1) series, 0 non-series commits
+- mm-nonmm-stable: 1 total, 1 (1) series, 0 non-series commits
   - author/reviewer role stat
     - no role, no role : 1 commits
   - full commits list
     - series "mm: remove unused functions", v2. (5 commits)
-      - ca763188c1c9 "mm: remove unused helpers from pagemap.h" (0/5)
+      - b38430869416 "mm: remove unused helpers from pagemap.h" (0/5)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261117-unused-sym-mm-v2-0-2f845e94dd50@amd.com
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-1-2f845e94dd50@amd.com
         - Link: https://github.com/AMDESE/linux-mm/tree/shivank/kunused [1]
         - Link: https://lore.kernel.org/r/20261026-unused-sym-v1-0-82ca2dceabe1@amd.com [2]
+- mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

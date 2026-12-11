@@ -1,17 +1,67 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 2 -> 2 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 2 -> 2 commits (no change)
-- mm-unstable: 14 -> 14 commits (no change)
-  - series: 2 (3) -> 2 (3) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
-    - no role, maintainer: 2 -> 2 commits (no change)
+- mm-stable: 2 -> 13 commits
+  - series: 0 (0) -> 2 (2)
+    - no role, maintainer: 2 -> 4 commits
+    - maintainer, maintainer: 0 -> 9 commits
+  - changed commits
+    - series "mm/hugetlb_vmemmap: Fix HVO races and deadlock", v3. (3)
+      - 5cdeab33489b "mm/hugetlb_vmemmap: fix HWPoison state races during optimization (0/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261114112523.75208-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261114112523.75208-2-songmuchun@bytedance.com
+        - Link: : https://lore.kernel.org/20261119090050.6858fd2871d2756c6d3c809a@linux-foundation.org
+    - series "mm/hugetlb: clear the hugetlb flag before leaking a hwpoisoned folio", v2. (2)
+      - 85d6d8044a17 "mm/memory-failure: don't unpoison a leaked raw_hwp_unreliable folio (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261103-hugetlb-hwpoison-leak-v2-0-98085750c145@columbia.edu
+        - Link: https://patch.msgid.link/20261103-hugetlb-hwpoison-leak-v2-1-98085750c145@columbia.edu
+        - Link: https://lore.kernel.org/all/20261102024910.31486-3-kaitao.cheng@linux.dev/ [1]
+    - b29891d5c24d "selftests/mm/memory-failure: check that fsync() reports hard-poisoned dirty page-cache"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+    - 28f74686ecb6 "selftests/mm/memory-failure: truncate poisoned FUSE page-cache before teardown"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+    - 023cf90fe78f "selftests/mm/memory-failure: skip poisoned dirty page-cache on NILFS2"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+    - 6cc3fefdbae7 "selftest/mm/memory-failure: keep page-cache files linked until cleanup"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+    - 29d3bf6a2f1a "selftests/mm/memory-failure: skip hard dirty page-cache test on CephFS"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+    - 7b2bd16ed0a1 "selftests/mm/memory-failure: close dirty page-cache files before unlinking them"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+    - 0c986b76e5f5 "selftests/mm/memory-failure: extend page-cache test files with pwrite()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+    - 4cb2a94f23a7 "selftests/mm/memory-failure: write the whole page-cache test file for OMFS"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+    - d0949f09ba92 "selftests/mm/memory-failure: accept EIO from close after poisoning dirty data"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+- mm-unstable: 14 -> 3 commits
+  - series: 2 (3) -> 0 (1)
+    - no role, no role : 2 -> 1 commits
+    - no role, maintainer: 2 -> 1 commits
     - maintainer, no role : 1 -> 1 commits (no change)
-    - maintainer, maintainer: 9 -> 9 commits (no change)
+    - maintainer, maintainer: 9 -> 0 commits
+  - changed commits
+    - 4bca12a011ed "mm/memory-failure: fix races when handling free HugeTLB folios"
+      - Authored by no role player, reviewed by a maintainer
+      - added "Acked-by: Miaohe Lin <linmiaohe@huawei.com>"
+      - dropped "Cc: Miaohe Lin <linmiaohe@huawei.com>"
+      - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
+      - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

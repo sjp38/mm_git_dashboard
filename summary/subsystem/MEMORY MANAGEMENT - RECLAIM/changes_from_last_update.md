@@ -1,22 +1,43 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 5 -> 5 commits (no change)
+- mm-stable: 5 -> 8 commits
   - series: 2 (4) -> 2 (4) (no change)
-    - no role, reviewer: 2 -> 2 commits (no change)
-    - no role, maintainer: 3 -> 3 commits (no change)
-- mm-unstable: 45 -> 45 commits (no change)
+    - no role, reviewer: 2 -> 3 commits
+    - no role, maintainer: 3 -> 4 commits
+    - reviewer, nobody: 0 -> 1 commits
+  - changed commits
+    - 2fd109548e76 "mm/mglru: use a smaller batch in fill/drain_evictable()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261116061158.333826-1-hui.zhu@linux.dev
+    - a3a2f00cc4b3 "mm: mglru: use pte_table_clamped_end() helper to calculate the end"
+      - Authored by a reviewer, reviewed by nobody
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/b2386c5da61f9a15e60daa421b033bc1e0bcdd41.1794481498.git.baolin.wang@linux.alibaba.com
+    - 7f93ac88ee3b "mm: workingset: compare shadow nodes node-wide without kmem accounting"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261106235904.1092712-1-tjmercier@google.com
+- mm-unstable: 45 -> 42 commits
   - series: 3 (36) -> 3 (36) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 5 -> 5 commits (no change)
-    - no role, reviewer: 16 -> 16 commits (no change)
-    - no role, maintainer: 9 -> 9 commits (no change)
-    - reviewer, nobody: 1 -> 1 commits (no change)
+    - no role, reviewer: 16 -> 15 commits
+    - no role, maintainer: 9 -> 8 commits
+    - reviewer, nobody: 1 -> 0 commits
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 9 -> 9 commits (no change)
     - maintainer, reviewer: 3 -> 3 commits (no change)
+  - changed commits
+    - f896dc375e4c "mm: memcg: always move nr_pages on reparenting for all zones"
+      - Authored by no role player, reviewed by a reviewer
+      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
+      - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
+      - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
 - mm-new: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, reviewer: 1 -> 1 commits (no change)

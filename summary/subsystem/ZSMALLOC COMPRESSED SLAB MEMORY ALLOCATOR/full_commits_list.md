@@ -1,9 +1,10 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 6 total, 0 (6) series, 0 non-series commits
+- mm-stable: 8 total, 1 (7) series, 1 non-series commits
   - author/reviewer role stat
-    - maintainer, no role : 3 commits
+    - no role, maintainer: 1 commits
+    - maintainer, no role : 4 commits
     - maintainer, maintainer: 3 commits
   - full commits list
       - 180fb00fe8e0 "zsmalloc: return handle from obj_allocated()" (2/11)
@@ -24,31 +25,27 @@
       - 72bfdbd47795 "zsmalloc: populate new zspage outside class->lock in zs_store()" (10/11)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261111064707.2568433-12-senozhatsky@chromium.org
-- mm-unstable: 2 total, 1 (1) series, 1 non-series commits
-  - author/reviewer role stat
-    - no role, maintainer: 1 commits
-    - maintainer, no role : 1 commits
-  - full commits list
-    - 09f654d37cbd "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
+    - 8e4090f74ec1 "mm/zsmalloc: remove CONFIG_ZSMALLOC_STAT"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261116-zsmalloc_stat-v4-1-fa9197a2e580@gmail.com
     - series "zram: zsmalloc: speed up zspage free path", v3. (2 commits)
-      - a1c855be2aad "zsmalloc: free a zspage's pages in one batch" (0/2)
+      - 8934f89c72b6 "zsmalloc: free a zspage's pages in one batch" (0/2)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://lore.kernel.org/20261123054746.2579253-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261123054746.2579253-2-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/all/20261016120927.3191690-1-hongfengchen@xiaomi.com/ [1]
         - Link: https://lore.kernel.org/20261109105957.2577351-1-chenhongfeng0212@gmail.com [2]
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-unstable: 2 total, 0 (1) series, 1 non-series commits
+- mm-nonmm-stable: 2 total, 0 (1) series, 1 non-series commits
   - author/reviewer role stat
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - ceb5c983f280 "zsmalloc: fix SPDX license identifier"
+    - 37e256296fc6 "zsmalloc: fix SPDX license identifier"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://patch.msgid.link/39f6056e0c8834fc3eca2001fcb44f3b6048f74d.1795061575.git.senozhatsky@chromium.org
-      - 4914ce4cdeae "mm/zsmalloc: remove unused zpdesc_lock()" (3/5)
+      - 88e26b3365b0 "mm/zsmalloc: remove unused zpdesc_lock()" (3/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-4-2f845e94dd50@amd.com
+- mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

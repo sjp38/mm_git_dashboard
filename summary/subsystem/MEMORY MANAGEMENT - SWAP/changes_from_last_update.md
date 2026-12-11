@@ -1,4 +1,4 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a (no change)
+- baseline: v7.4-rc6-3-g36727e33dc6a -> v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
@@ -16,8 +16,25 @@
 - mm-new: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
-- mm-nonmm-stable: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
-- mm-nonmm-unstable: 2 -> 2 commits (no change)
-  - series: 0 (2) -> 0 (2) (no change)
-    - no role, reviewer: 2 -> 2 commits (no change)
+  - changed commits
+    - 2708707f28e8 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - added "Reviewed-by: Nhat Pham <nphamcs@gmail.com>"
+      - dropped "Cc: Nhat Pham <nphamcs@gmail.com>"
+      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+- mm-nonmm-stable: 0 -> 2 commits
+  - series: 0 (0) -> 0 (2)
+    - no role, reviewer: 0 -> 2 commits
+  - changed commits
+    - series "mm: remove unused functions", v2. (5)
+      - 283e93aa7979 "mm/swapops: remove unused make_guard_swp_entry() (1/5)"
+        - Authored by no role player, reviewed by a reviewer
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-2-2f845e94dd50@amd.com
+      - c30f4689a585 "mm/swap: remove unused folio_to_swp_tb() (2/5)"
+        - Authored by no role player, reviewed by a reviewer
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261117-unused-sym-mm-v2-3-2f845e94dd50@amd.com
+- mm-nonmm-unstable: 2 -> 0 commits
+  - series: 0 (2) -> 0 (0)
+    - no role, reviewer: 2 -> 0 commits

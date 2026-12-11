@@ -1,11 +1,12 @@
-- baseline: v7.4-rc6-3-g36727e33dc6a
+- baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 24 total, 2 (22) series, 2 non-series commits
+- mm-stable: 26 total, 2 (23) series, 3 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
+    - no role, maintainer: 1 commits
     - maintainer, nobody: 14 commits
-    - maintainer, no role : 6 commits
+    - maintainer, no role : 7 commits
     - maintainer, maintainer: 3 commits
   - full commits list
     - series "zram: redesign zcomp and rework backends", v7. (15 commits)
@@ -88,61 +89,60 @@
     - 6d6d592a2147 "zram: lz4/lz4hc: accept dictionaries of more than 64 KiB"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/f2ac22a731e507e90217a5e9cf29c987ec24e2b0.1793333729.git.senozhatsky@chromium.org
-- mm-unstable: 12 total, 2 (10) series, 2 non-series commits
-  - author/reviewer role stat
-    - no role, maintainer: 1 commits
-    - maintainer, nobody: 9 commits
-    - maintainer, no role : 2 commits
-  - full commits list
-    - 9cce06d5ff35 "zram: avoid duplicate slots in batched writeback"
+    - a8869aa1c361 "zram: avoid duplicate slots in batched writeback"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/F24EF6333964B482%2B20261110061830.272091-1-raoxu@uniontech.com
-      - b5dad4fb8292 "zram: keep the hot statistics per CPU" (1/2)
+      - 16f768dea59e "zram: keep the hot statistics per CPU" (1/2)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261206052927.2499698-1-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/20261123054746.2579253-3-senozhatsky@chromium.org
         - Link: https://lore.kernel.org/20261017031542.3504947-1-hongfengchen@xiaomi.com [1]
-    - c953929fc33c "zram: do not modify cont sysfs store buffers"
+- mm-unstable: 10 total, 2 (9) series, 1 non-series commits
+  - author/reviewer role stat
+    - maintainer, nobody: 9 commits
+    - maintainer, no role : 1 commits
+  - full commits list
+    - 10246bdf4041 "zram: do not modify cont sysfs store buffers"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://patch.msgid.link/20261126014518.1318583-1-senozhatsky@chromium.org
       - Link: https://lore.kernel.org/all/awcpkJD6K1xtx_Pe@devuan/
     - series "zram: fix pCPU stream access vs CPU-hotplug races". (2 commits)
-      - 4fb92e655202 "zram: avoid rollback UAF in zcomp_cpu_up_prepare()" (0/2)
+      - 1ccb2ea076bb "zram: avoid rollback UAF in zcomp_cpu_up_prepare()" (0/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261130045410.68479-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261130045410.68479-2-senozhatsky@chromium.org
-      - 85f468bf509b "zram: publish streams under lock in zcomp_cpu_up_prepare()" (1/2)
+      - 85801e0ad993 "zram: publish streams under lock in zcomp_cpu_up_prepare()" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261130045410.68479-3-senozhatsky@chromium.org
     - series "zram: a set of trivial code cleanups and tweaks". (7 commits)
-      - 83e6c9229610 "zram: allocate comp only if it is supported" (0/7)
+      - 75eb23ae0563 "zram: allocate comp only if it is supported" (0/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261201090703.1040645-1-senozhatsky@chromium.org
         - Link: https://patch.msgid.link/20261201090703.1040645-2-senozhatsky@chromium.org
-      - 1462194e4914 "zram: validate level before allocation in zstd_setup_params()" (1/7)
+      - dbc6df1f8c53 "zram: validate level before allocation in zstd_setup_params()" (1/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-3-senozhatsky@chromium.org
-      - 2d47eac35502 "zram: defer wb_ctl allocation in writeback_store()" (2/7)
+      - 9caabb911253 "zram: defer wb_ctl allocation in writeback_store()" (2/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-4-senozhatsky@chromium.org
-      - c5d1072447fc "zram: remove out label in recompress_store()" (3/7)
+      - 4dbeed623f3a "zram: remove out label in recompress_store()" (3/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-5-senozhatsky@chromium.org
-      - 3573c6b5f295 "zram: create debugfs dir after register_blkdev() in zram_init()" (4/7)
+      - ca9e3f8e78d9 "zram: create debugfs dir after register_blkdev() in zram_init()" (4/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-6-senozhatsky@chromium.org
-      - 8b292abb4781 "zram: respect 80-cols limit in zram_meta_alloc()" (5/7)
+      - 0e3b825213ed "zram: respect 80-cols limit in zram_meta_alloc()" (5/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-7-senozhatsky@chromium.org
-      - 43a563e0cf6d "zram: rename mark_idle() to mark_slots_idle()" (6/7)
+      - c4af092360c8 "zram: rename mark_idle() to mark_slots_idle()" (6/7)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261201090703.1040645-8-senozhatsky@chromium.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
-- mm-nonmm-unstable: 1 total, 0 (0) series, 1 non-series commits
+- mm-nonmm-stable: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
     - maintainer, nobody: 1 commits
   - full commits list
-    - 032a33c54dec "zram: use SPDX license identifier"
+    - b1e96cf14f6c "zram: use SPDX license identifier"
       - Authored by a maintainer, reviewed by nobody
       - Link: https://patch.msgid.link/80d88d3679dd0b67afe634562e1520aac6686a91.1795061575.git.senozhatsky@chromium.org
+- mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits
