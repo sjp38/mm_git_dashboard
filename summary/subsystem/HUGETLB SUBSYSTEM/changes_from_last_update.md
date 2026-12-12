@@ -3,20 +3,92 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 54 -> 54 commits (no change)
-  - series: 4 (34) -> 4 (34) (no change)
+- mm-stable: 54 -> 63 commits
+  - series: 4 (34) -> 4 (38)
     - no role, nobody: 4 -> 4 commits (no change)
-    - no role, no role : 21 -> 21 commits (no change)
-    - no role, maintainer: 13 -> 13 commits (no change)
-    - maintainer, no role : 3 -> 3 commits (no change)
+    - no role, no role : 21 -> 30 commits
+    - no role, maintainer: 13 -> 14 commits
+    - maintainer, no role : 3 -> 2 commits
     - maintainer, maintainer: 13 -> 13 commits (no change)
-- mm-unstable: 45 -> 45 commits (no change)
-  - series: 3 (36) -> 3 (36) (no change)
-    - no role, no role : 44 -> 44 commits (no change)
+  - changed commits
+    - series "mm: Simplify HugeTLB vmemmap optimization code", v2. (6)
+      - c576456752d6 "mm/hugetlb_vmemmap: remove the vmemmap savings boot message (0/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261201095840.3034368-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261201095840.3034368-2-songmuchun@bytedance.com
+      - a80f5e5c8ae3 "mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers (1/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261201095840.3034368-3-songmuchun@bytedance.com
+      - 2c0ce43447bf "mm/hugetlb_vmemmap: drop the redundant hstate argument (2/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261201095840.3034368-4-songmuchun@bytedance.com
+      - 6442c577bf41 "mm/hugetlb_vmemmap: open-code free_vmemmap_page() (3/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261201095840.3034368-5-songmuchun@bytedance.com
+      - a9ea683068cb "mm/hugetlb_vmemmap: drop obsolete restore refcount warning (4/6)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261201095840.3034368-6-songmuchun@bytedance.com
+    - f4faaf5be084 "mm: use softleaf_migration_mkreadable() in change_protection()"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
+    - 169cef1ebe86 "mm/hugetlb: stop hashing address_space pointers for fault mutexes"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261206004239.3250411-1-zcliangcn@gmail.com
+    - a65c9cc06ac8 "hugetlbfs: don't update i_size and ctime when fallocate() is interrupted"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261208-for-fallocate-v1-1-171b44e94598@kylinos.cn
+    - 81ede7241820 "hugetlbfs: report MF_DELAYED from hugetlbfs_error_remove_folio()"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261208-for-truncate_error-v1-1-c9325c3cd376@kylinos.cn
+    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4)
+      - a7d05b8c22df "mm/vmemmap-optimization: track optimization state in shared vmemmap pages (2/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261208034431.2106799-4-songmuchun@bytedance.com
+      - 66f20158827b "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized (3/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
+    - e4f0d879afbe "hugetlbfs: fix stale i_mode in hugetlbfs_destroy_inode tracepoint"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261210111950.852198-1-studyjinhuang@gmail.com
+- mm-unstable: 45 -> 36 commits
+  - series: 3 (36) -> 2 (31)
+    - no role, no role : 44 -> 35 commits
     - no role, maintainer: 1 -> 1 commits (no change)
-- mm-new: 1 -> 1 commits (no change)
+  - new commits
+    - series "mm: Centralize vmemmap optimization code", v2. (7)
+      - 28ce7eb44a0b "mm/hugetlb_vmemmap: generalize the self-hosted vmemmap comment (0/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261211094320.1731184-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261211094320.1731184-2-songmuchun@bytedance.com
+      - a2934140c986 "mm/hugetlb_vmemmap: rename vmemmap page list helpers (1/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261211094320.1731184-3-songmuchun@bytedance.com
+      - a3a03dc60185 "mm/hugetlb_vmemmap: rename vmemmap remap lock helpers (2/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261211094320.1731184-4-songmuchun@bytedance.com
+      - bba03da538fb "mm/vmemmap-optimization: move folio vmemmap remapping helpers (3/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261211094320.1731184-5-songmuchun@bytedance.com
+  - changed commits
+    - eda7f66e3130 "mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261128133954.87349-1-enze.li@linux.dev
+- mm-new: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
+    - no role, maintainer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

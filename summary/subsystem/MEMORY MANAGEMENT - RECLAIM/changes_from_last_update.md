@@ -3,23 +3,46 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 8 -> 8 commits (no change)
+- mm-stable: 8 -> 11 commits
   - series: 2 (4) -> 2 (4) (no change)
-    - no role, reviewer: 3 -> 3 commits (no change)
+    - no role, reviewer: 3 -> 6 commits
     - no role, maintainer: 4 -> 4 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
-- mm-unstable: 42 -> 42 commits (no change)
+  - changed commits
+    - 7af14a751f52 "mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261125113518.1207280-1-hui.zhu@linux.dev
+    - 493a7e51beaf "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261130064652.184634-1-zelin.deng@linux.alibaba.com
+    - 2b7141178f79 "mm/mglru: remove the unused scan_control argument of isolate_folio()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261202135055.5703-1-hanchuanhua@xiaomi.com
+      - Link: https://lore.kernel.org/20261203022545.505520-1-hanchuanhua802@gmail.com
+- mm-unstable: 42 -> 39 commits
   - series: 3 (36) -> 3 (36) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 5 -> 5 commits (no change)
-    - no role, reviewer: 15 -> 15 commits (no change)
+    - no role, reviewer: 15 -> 13 commits
     - no role, maintainer: 8 -> 8 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 9 -> 9 commits (no change)
+    - maintainer, no role : 9 -> 8 commits
     - maintainer, reviewer: 3 -> 3 commits (no change)
-- mm-new: 1 -> 1 commits (no change)
+  - changed commits
+    - 8ce290895cde "mm/mglru: prefetch the previous folio in scan_folios()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261207071321.3788560-1-ridong.chen@linux.dev
+  - dropped commits
+    - 633137ed13a1 "mm/vmscan: scope freeze writeback skip to the reclaim target"
+      - Authored by a maintainer, reviewed by no role player
+      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
+- mm-new: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 1 -> 1 commits (no change)
+    - no role, reviewer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

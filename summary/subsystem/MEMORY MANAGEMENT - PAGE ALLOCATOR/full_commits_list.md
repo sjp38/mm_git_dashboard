@@ -1,9 +1,11 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 9 total, 0 (6) series, 3 non-series commits
+- mm-stable: 11 total, 0 (7) series, 4 non-series commits
   - author/reviewer role stat
+    - no role, nobody: 1 commits
     - no role, no role : 6 commits
+    - no role, reviewer: 1 commits
     - no role, maintainer: 3 commits
   - full commits list
     - dfa47ad45449 "mm/page_alloc: remove unneeded forward declaration of __free_pages_ok()"
@@ -34,23 +36,25 @@
       - 4fae1d21a54a "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261119065812.89959-8-songmuchun@bytedance.com
-- mm-unstable: 3 total, 1 (2) series, 1 non-series commits
-  - author/reviewer role stat
-    - no role, nobody: 1 commits
-    - no role, reviewer: 1 commits
-    - no role, maintainer: 1 commits
-  - full commits list
-    - 06546c50b592 "tools/mm/page_owner_sort: fix slab allocator labelling"
+    - 650e35b3d356 "tools/mm/page_owner_sort: fix slab allocator labelling"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
-      - f4186dd75993 "mm/page_owner: also check PageTail before reading memcg_data" (1/2)
+      - d53b5164649e "mm/page_owner: also check PageTail before reading memcg_data" (1/2)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
+- mm-unstable: 2 total, 1 (2) series, 0 non-series commits
+  - author/reviewer role stat
+    - no role, maintainer: 1 commits
+    - maintainer, nobody: 1 commits
+  - full commits list
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - c4fb3611335b "alloc_tag: add trace events for tracing allocations" (0/5)
+      - ef2a31b61a5b "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
+      - de3f2b1a7d13 "mm/show_mem: avoid unsafe locking when reporting allocation profiling" (2/3)
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

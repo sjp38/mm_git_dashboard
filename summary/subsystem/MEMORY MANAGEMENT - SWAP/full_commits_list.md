@@ -1,10 +1,10 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 7 total, 2 (6) series, 1 non-series commits
+- mm-stable: 9 total, 2 (6) series, 3 non-series commits
   - author/reviewer role stat
-    - no role, reviewer: 3 commits
-    - no role, maintainer: 1 commits
+    - no role, reviewer: 4 commits
+    - no role, maintainer: 2 commits
     - reviewer, maintainer: 3 commits
   - full commits list
     - 69c4051921be "mm: bypass swap readahead for zswap"
@@ -34,32 +34,28 @@
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104-swap-fixes-v2-4-204be064be5b@tencent.com
         - Link: https://lore.kernel.org/linux-mm/auOz00OGB_8dgniC@cmpxchg.org/
-- mm-unstable: 3 total, 0 (1) series, 2 non-series commits
-  - author/reviewer role stat
-    - no role, reviewer: 1 commits
-    - no role, maintainer: 1 commits
-    - maintainer, no role : 1 commits
-  - full commits list
-    - 3329352a6dff "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
+    - 06e802241a42 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
-    - ff7c1b4debba "mm: list_lru: charge per-memcg lists and XArray nodes"
+    - 01faaa80535c "mm: list_lru: charge per-memcg lists and XArray nodes"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
       - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-      - eb38ee09a282 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
-        - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-- mm-new: 2 total, 0 (0) series, 2 non-series commits
+- mm-unstable: 3 total, 0 (1) series, 2 non-series commits
   - author/reviewer role stat
+    - maintainer, no role : 1 commits
     - maintainer, maintainer: 2 commits
   - full commits list
-    - d469afbce457 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+      - b0b6cee5c20f "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
+    - 93f5ddcc9c14 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 6abb8a743450 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - cd45aa5c3b6d "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 2 total, 0 (2) series, 0 non-series commits
   - author/reviewer role stat
     - no role, reviewer: 2 commits

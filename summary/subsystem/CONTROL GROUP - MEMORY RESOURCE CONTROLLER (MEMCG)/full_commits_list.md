@@ -1,10 +1,12 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 16 total, 4 (15) series, 1 non-series commits
+- mm-stable: 28 total, 9 (25) series, 3 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
-    - no role, maintainer: 9 commits
+    - no role, no role : 5 commits
+    - no role, maintainer: 14 commits
+    - maintainer, nobody: 2 commits
     - maintainer, no role : 2 commits
     - maintainer, reviewer: 4 commits
   - full commits list
@@ -66,49 +68,41 @@
     - 874127366b13 "memcg: warn when memory cgroup IDs run out"
       - Authored by a maintainer, reviewed by no role player
       - Link: https://patch.msgid.link/20261124020800.2313930-1-shakeel.butt@linux.dev
-- mm-unstable: 19 total, 6 (13) series, 6 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 7 commits
-    - no role, reviewer: 2 commits
-    - no role, maintainer: 6 commits
-    - maintainer, nobody: 3 commits
-    - maintainer, no role : 1 commits
-  - full commits list
-    - c84886a2539a "mm/memcontrol: expose anon and file reclaim statistics in memory.stat"
+    - e1495e43c234 "mm/memcontrol: expose anon and file reclaim statistics in memory.stat"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261124-memcg-reclain-stat-v1-1-c6cb14b0d917@gmail.com
     - series "mm: fix memcg_data reads during a THP split". (2 commits)
-      - bf7c4da55e89 "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
+      - 930a7b45d091 "mm/huge_memory: set memcg_data before a split page leaves the folio" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
         - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
         - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
         - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-    - e5771f471da7 "mm/bpf: always flush memcg stats when explicitly requested"
+    - 65fa4708e065 "mm/bpf: always flush memcg stats when explicitly requested"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
       - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
     - series "memcg: fix memcg stat updates made in NMI". (2 commits)
-      - 942e125bb004 "memcg: add NMI stat deltas before marking the css updated" (0/2)
+      - 5f644b194065 "memcg: add NMI stat deltas before marking the css updated" (0/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261204215709.4129739-1-shakeel.butt@linux.dev
         - Link: https://patch.msgid.link/20261204215709.4129739-2-shakeel.butt@linux.dev
-      - 12d26dddb19b "memcg: make memcg_uncharge_kmem() NMI safe" (1/2)
+      - 0550657737d7 "memcg: make memcg_uncharge_kmem() NMI safe" (1/2)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261204215709.4129739-3-shakeel.butt@linux.dev
     - series "mm: memcg: fix memory.high allocator throttling", v2. (2 commits)
-      - ff20a952604c "mm: memcg: fix zero throttle delay on 32-bit kernels" (0/2)
+      - db82ffffc5f8 "mm: memcg: fix zero throttle delay on 32-bit kernels" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1796367145.git.zhuhui@kylinos.cn
         - Link: https://patch.msgid.link/1ef1fa130f9bd4a94bf92335486729f05034c30d.1796367145.git.zhuhui@kylinos.cn
-      - 0b7d23b4b9b2 "mm: memcg: fix memory.high throttle lost to u64 overflow" (1/2)
+      - 8c39188733b1 "mm: memcg: fix memory.high throttle lost to u64 overflow" (1/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/32198723709067dfefc0d7048e03586a25714453.1796367145.git.zhuhui@kylinos.cn
         - Link: https://lore.kernel.org/all/20260818012115.65838-1-husong@kylinos.cn/
         - Link: https://lore.kernel.org/all/20261029073857.974-1-zhangjiao2@cmss.chinamobile.com/
     - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4 commits)
-      - c6a4307375b9 "mm: list_lru: index per-memcg lists by memory CSS ID" (0/4)
+      - df69ca908f11 "mm: list_lru: index per-memcg lists by memory CSS ID" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
         - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com
@@ -119,53 +113,52 @@
         - Link: https://lore.kernel.org/lkml/20260907110111.2286932-1-qinyuntan@linux.alibaba.com/ [5]
         - Link: https://lore.kernel.org/lkml/20261013031221.1997194-1-qinyuntan@linux.alibaba.com/ [6]
         - Link: https://lore.kernel.org/lkml/20261120191122.f31167fc1c987196e5a0b86b@linux-foundation.org/ [7]
-    - a5e500d2333e "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261210083855.482119-1-hui.zhu@linux.dev
     - series "selftests: cgroup: fix error handling in test_memcontrol", v2. (4 commits)
-      - 1952f1251237 "selftests: cgroup: fix unsigned comparison in the 50M charge checks" (0/4)
+      - 0e9c67f65e61 "selftests: cgroup: fix unsigned comparison in the 50M charge checks" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261211-for-selftests-cgroup-v2-0-2b322c75c4d8@kylinos.cn
         - Link: https://patch.msgid.link/20261211-for-selftests-cgroup-v2-1-2b322c75c4d8@kylinos.cn
-      - 9fcf4e36c320 "selftests: cgroup: stop sending uninitialized stack memory in tcp_server()" (1/4)
+      - 3a928f4c5b05 "selftests: cgroup: stop sending uninitialized stack memory in tcp_server()" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211-for-selftests-cgroup-v2-2-2b322c75c4d8@kylinos.cn
-      - 398b56419b74 "selftests: cgroup: check the initial memory.current read in tcp_client()" (2/4)
+      - e7d46072537e "selftests: cgroup: check the initial memory.current read in tcp_client()" (2/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211-for-selftests-cgroup-v2-3-2b322c75c4d8@kylinos.cn
-      - 01e6e09750a9 "selftests: cgroup: don't report success when socket() fails in tcp_client()" (3/4)
+      - 7e88edffe8d5 "selftests: cgroup: don't report success when socket() fails in tcp_client()" (3/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211-for-selftests-cgroup-v2-4-2b322c75c4d8@kylinos.cn
+- mm-unstable: 7 total, 1 (3) series, 4 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 2 commits
+    - no role, reviewer: 2 commits
+    - no role, maintainer: 1 commits
+    - maintainer, maintainer: 2 commits
+  - full commits list
+    - 7e83c840dcf5 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261210083855.482119-1-hui.zhu@linux.dev
     - series "mm/vmscan: move tracepoints to mm/ and add MGLRU tracepoints", v7. (7 commits)
-      - bc933d630d95 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
+      - 9e8ae5f9d5e2 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104130817.849089-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261104130817.849089-2-ridong.chen@linux.dev
         - Link: https://lore.kernel.org/linux-mm/20260916095122.50cbb620@robin/ [1]
-    - 633137ed13a1 "mm/vmscan: scope freeze writeback skip to the reclaim target"
-      - Authored by a maintainer, reviewed by no role player
-      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
-    - 89074ee740d2 "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
-      - Authored by a maintainer, reviewed by nobody
-    - d05e1dd3c621 "mm: memcg: always move nr_pages on reparenting for all zones"
+    - d18f2057588a "mm: memcg: always move nr_pages on reparenting for all zones"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
       - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-      - a067581e678d "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
+      - d022bee31478 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com
-      - 89b4c8160035 "mm/memcg: add folio-based lruvec live helper" (2/19)
+      - aaba0d728d63 "mm/memcg: add folio-based lruvec live helper" (2/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-3-9a20fce0c70d@tencent.com
-- mm-new: 2 total, 0 (0) series, 2 non-series commits
-  - author/reviewer role stat
-    - maintainer, maintainer: 2 commits
-  - full commits list
-    - d469afbce457 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - 93f5ddcc9c14 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 6abb8a743450 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - cd45aa5c3b6d "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

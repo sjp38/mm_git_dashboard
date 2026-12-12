@@ -1,9 +1,11 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 13 total, 2 (2) series, 11 non-series commits
+- mm-stable: 16 total, 2 (3) series, 13 non-series commits
   - author/reviewer role stat
-    - no role, maintainer: 4 commits
+    - no role, no role : 1 commits
+    - no role, maintainer: 5 commits
+    - maintainer, no role : 1 commits
     - maintainer, maintainer: 9 commits
   - full commits list
     - c825e67825d8 "tools/mm: add hwpoison-panic tool"
@@ -43,21 +45,16 @@
       - Authored by a maintainer, reviewed by a maintainer
     - d0949f09ba92 "selftests/mm/memory-failure: accept EIO from close after poisoning dirty data"
       - Authored by a maintainer, reviewed by a maintainer
-- mm-unstable: 3 total, 0 (1) series, 2 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 1 commits
-    - no role, maintainer: 1 commits
-    - maintainer, no role : 1 commits
-  - full commits list
-    - 7aa7ba11a851 "mm/memory-failure: fix races when handling free HugeTLB folios"
+    - 5e3d2217cd77 "mm/memory-failure: fix races when handling free HugeTLB folios"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
       - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
-    - 87b76e412bdd "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
+    - 520a14448722 "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
       - Authored by a maintainer, reviewed by no role player
-      - 60ad32b003d9 "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized" (3/4)
+      - 66f20158827b "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized" (3/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

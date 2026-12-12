@@ -3,15 +3,31 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 13 -> 13 commits (no change)
-  - series: 2 (2) -> 2 (2) (no change)
-    - no role, maintainer: 4 -> 4 commits (no change)
+- mm-stable: 13 -> 16 commits
+  - series: 2 (2) -> 2 (3)
+    - no role, no role : 0 -> 1 commits
+    - no role, maintainer: 4 -> 5 commits
+    - maintainer, no role : 0 -> 1 commits
     - maintainer, maintainer: 9 -> 9 commits (no change)
-- mm-unstable: 3 -> 3 commits (no change)
-  - series: 0 (1) -> 0 (1) (no change)
-    - no role, no role : 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, no role : 1 -> 1 commits (no change)
+  - changed commits
+    - 5e3d2217cd77 "mm/memory-failure: fix races when handling free HugeTLB folios"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
+      - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
+    - 520a14448722 "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
+      - Authored by a maintainer, reviewed by no role player
+      - branch: mm-unstable -> mm-stable
+    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4)
+      - 66f20158827b "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized (3/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
+- mm-unstable: 3 -> 0 commits
+  - series: 0 (1) -> 0 (0)
+    - no role, no role : 1 -> 0 commits
+    - no role, maintainer: 1 -> 0 commits
+    - maintainer, no role : 1 -> 0 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

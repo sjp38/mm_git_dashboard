@@ -3,24 +3,56 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 8 -> 8 commits (no change)
-  - series: 2 (4) -> 2 (4) (no change)
-    - no role, reviewer: 3 -> 3 commits (no change)
+- mm-stable: 8 -> 12 commits
+  - series: 2 (4) -> 3 (5)
+    - no role, no role : 0 -> 1 commits
+    - no role, reviewer: 3 -> 6 commits
     - no role, maintainer: 4 -> 4 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
-- mm-unstable: 54 -> 54 commits (no change)
-  - series: 5 (46) -> 5 (46) (no change)
+  - changed commits
+    - 7af14a751f52 "mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261125113518.1207280-1-hui.zhu@linux.dev
+    - 493a7e51beaf "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261130064652.184634-1-zelin.deng@linux.alibaba.com
+    - 2b7141178f79 "mm/mglru: remove the unused scan_control argument of isolate_folio()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261202135055.5703-1-hanchuanhua@xiaomi.com
+      - Link: https://lore.kernel.org/20261203022545.505520-1-hanchuanhua802@gmail.com
+    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4)
+      - e3d4f0dc6784 "mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h (0/4)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261208034431.2106799-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261208034431.2106799-2-songmuchun@bytedance.com
+        - Link: https://lore.kernel.org/20260903122128.12264-4-songmuchun@bytedance.com/ [1]
+        - Link: https://lore.kernel.org/20261205121205.83068-1-songmuchun@bytedance.com/ [2]
+- mm-unstable: 54 -> 50 commits
+  - series: 5 (46) -> 4 (45)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 7 -> 7 commits (no change)
-    - no role, reviewer: 17 -> 17 commits (no change)
+    - no role, no role : 7 -> 6 commits
+    - no role, reviewer: 17 -> 15 commits
     - no role, maintainer: 8 -> 8 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 2 -> 2 commits (no change)
-    - maintainer, no role : 14 -> 14 commits (no change)
+    - maintainer, no role : 14 -> 13 commits
     - maintainer, reviewer: 4 -> 4 commits (no change)
-- mm-new: 1 -> 1 commits (no change)
+  - changed commits
+    - 8ce290895cde "mm/mglru: prefetch the previous folio in scan_folios()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-new -> mm-unstable
+      - Link: https://patch.msgid.link/20261207071321.3788560-1-ridong.chen@linux.dev
+  - dropped commits
+    - 633137ed13a1 "mm/vmscan: scope freeze writeback skip to the reclaim target"
+      - Authored by a maintainer, reviewed by no role player
+      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
+- mm-new: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 1 -> 1 commits (no change)
+    - no role, reviewer: 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

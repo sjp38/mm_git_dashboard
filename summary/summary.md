@@ -7,34 +7,32 @@
 - mm-hotfixes-unstable: 2 total, 1 (2) series, 0 non-series commits
   - author/reviewer role stat
     - maintainer, no role : 2 commits
-- mm-stable: 364 total, 52 (258) series, 106 non-series commits
+- mm-stable: 468 total, 74 (331) series, 137 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 22 commits
-    - no role, no role : 126 commits
-    - no role, reviewer: 14 commits
-    - no role, maintainer: 99 commits
+    - no role, nobody: 32 commits
+    - no role, no role : 163 commits
+    - no role, reviewer: 21 commits
+    - no role, maintainer: 116 commits
     - reviewer, nobody: 1 commits
     - reviewer, maintainer: 3 commits
-    - maintainer, nobody: 20 commits
-    - maintainer, no role : 49 commits
+    - maintainer, nobody: 37 commits
+    - maintainer, no role : 65 commits
     - maintainer, reviewer: 4 commits
     - maintainer, maintainer: 26 commits
-- mm-unstable: 250 total, 36 (195) series, 55 non-series commits
+- mm-unstable: 155 total, 16 (132) series, 23 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 20 commits
-    - no role, no role : 102 commits
-    - no role, reviewer: 25 commits
-    - no role, maintainer: 42 commits
-    - reviewer, nobody: 2 commits
-    - maintainer, nobody: 25 commits
-    - maintainer, no role : 30 commits
-    - maintainer, reviewer: 4 commits
-- mm-new: 8 total, 1 (4) series, 4 non-series commits
+    - no role, nobody: 10 commits
+    - no role, no role : 72 commits
+    - no role, reviewer: 19 commits
+    - no role, maintainer: 26 commits
+    - reviewer, nobody: 1 commits
+    - maintainer, nobody: 6 commits
+    - maintainer, no role : 13 commits
+    - maintainer, reviewer: 6 commits
+    - maintainer, maintainer: 2 commits
+- mm-new: 4 total, 1 (4) series, 0 non-series commits
   - author/reviewer role stat
     - no role, nobody: 4 commits
-    - no role, reviewer: 1 commits
-    - no role, maintainer: 1 commits
-    - maintainer, maintainer: 2 commits
 - mm-nonmm-stable: 201 total, 24 (110) series, 91 non-series commits
   - author/reviewer role stat
     - no role, nobody: 66 commits
@@ -45,9 +43,10 @@
     - reviewer, no role : 1 commits
     - reviewer, maintainer: 2 commits
     - maintainer, nobody: 46 commits
-- mm-nonmm-unstable: 39 total, 2 (25) series, 14 non-series commits
+- mm-nonmm-unstable: 43 total, 2 (25) series, 18 non-series commits
   - author/reviewer role stat
     - no role, nobody: 7 commits
-    - no role, no role : 3 commits
+    - no role, no role : 6 commits
     - no role, maintainer: 6 commits
     - maintainer, nobody: 23 commits
+    - maintainer, maintainer: 1 commits

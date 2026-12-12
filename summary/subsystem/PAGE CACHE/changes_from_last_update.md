@@ -3,14 +3,34 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 5 -> 5 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 5 -> 5 commits (no change)
-- mm-unstable: 9 -> 9 commits (no change)
-  - series: 2 (7) -> 2 (7) (no change)
-    - no role, nobody: 1 -> 1 commits (no change)
+- mm-stable: 5 -> 9 commits
+  - series: 0 (0) -> 1 (2)
+    - no role, nobody: 0 -> 1 commits
+    - no role, maintainer: 5 -> 8 commits
+  - changed commits
+    - ab3bdc1281e6 "mm/readahead: read folio order limits under the invalidate lock"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261127072340.73758-1-zhaogongyi@bytedance.com
+    - series "mm/filemap: two smaller fixes". (2)
+      - a3188217bbee "mm/filemap: avoid retrying faults on uffd-wp markers (0/2)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/20261129-filemap_fixes-v1-0-1546675e3c97@kernel.org
+        - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-1-1546675e3c97@kernel.org
+      - f19a4ff82718 "mm/filemap: update the folio order range atomically (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-2-1546675e3c97@kernel.org
+    - 0a8cee31b50e "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/tencent_8B77365D820A03A16DF87AB48716BB531C07@qq.com
+- mm-unstable: 9 -> 5 commits
+  - series: 2 (7) -> 1 (5)
+    - no role, nobody: 1 -> 0 commits
     - no role, no role : 2 -> 2 commits (no change)
-    - no role, maintainer: 5 -> 5 commits (no change)
+    - no role, maintainer: 5 -> 2 commits
     - maintainer, no role : 1 -> 1 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
