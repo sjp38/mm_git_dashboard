@@ -8,8 +8,15 @@
     - no role, maintainer: 1 -> 1 commits (no change)
 - mm-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-new: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
+- mm-new: 0 -> 1 commits
+  - series: 0 (0) -> 0 (1)
+    - no role, no role : 0 -> 1 commits
+  - new commits
+    - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7)
+      - c88f01d8338c "mm/kasan: honor page-table allocation orders (2/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261210115613.2684136-4-hca@linux.ibm.com
+        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

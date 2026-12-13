@@ -3,33 +3,16 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 9 -> 11 commits
-  - series: 0 (6) -> 0 (7)
-    - no role, nobody: 0 -> 1 commits
+- mm-stable: 11 -> 11 commits (no change)
+  - series: 0 (7) -> 0 (7) (no change)
+    - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 6 -> 6 commits (no change)
-    - no role, reviewer: 0 -> 1 commits
+    - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 3 -> 3 commits (no change)
-  - changed commits
-    - 650e35b3d356 "tools/mm/page_owner_sort: fix slab allocator labelling"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
-    - series "mm: fix memcg_data reads during a THP split". (2)
-      - d53b5164649e "mm/page_owner: also check PageTail before reading memcg_data (1/2)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
-- mm-unstable: 3 -> 2 commits
+- mm-unstable: 2 -> 2 commits (no change)
   - series: 1 (2) -> 1 (2) (no change)
-    - no role, nobody: 1 -> 0 commits
-    - no role, reviewer: 1 -> 0 commits
     - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, nobody: 0 -> 1 commits
-  - new commits
-    - series "alloc_tag: fixes for module tag area handling and the show_mem() report", v3. (3)
-      - de3f2b1a7d13 "mm/show_mem: avoid unsafe locking when reporting allocation profiling (2/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
+    - maintainer, nobody: 1 -> 1 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

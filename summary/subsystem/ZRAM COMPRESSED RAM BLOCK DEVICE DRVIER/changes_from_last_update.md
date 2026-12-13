@@ -3,63 +3,15 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 26 -> 36 commits
-  - series: 2 (23) -> 4 (32)
+- mm-stable: 36 -> 36 commits (no change)
+  - series: 4 (32) -> 4 (32) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, nobody: 14 -> 23 commits
-    - maintainer, no role : 7 -> 8 commits
+    - maintainer, nobody: 23 -> 23 commits (no change)
+    - maintainer, no role : 8 -> 8 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-  - changed commits
-    - bbaf89558b21 "zram: do not modify cont sysfs store buffers"
-      - Authored by a maintainer, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261126014518.1318583-1-senozhatsky@chromium.org
-      - Link: https://lore.kernel.org/all/awcpkJD6K1xtx_Pe@devuan/
-    - series "zram: fix pCPU stream access vs CPU-hotplug races". (2)
-      - 7132ac6e462a "zram: avoid rollback UAF in zcomp_cpu_up_prepare() (0/2)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261130045410.68479-1-senozhatsky@chromium.org
-        - Link: https://patch.msgid.link/20261130045410.68479-2-senozhatsky@chromium.org
-      - 494334f65a10 "zram: publish streams under lock in zcomp_cpu_up_prepare() (1/2)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261130045410.68479-3-senozhatsky@chromium.org
-    - series "zram: a set of trivial code cleanups and tweaks". (7)
-      - 98beba8884d9 "zram: allocate comp only if it is supported (0/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261201090703.1040645-1-senozhatsky@chromium.org
-        - Link: https://patch.msgid.link/20261201090703.1040645-2-senozhatsky@chromium.org
-      - d6caf80ab23b "zram: validate level before allocation in zstd_setup_params() (1/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201090703.1040645-3-senozhatsky@chromium.org
-      - 7cf2b28e62e5 "zram: defer wb_ctl allocation in writeback_store() (2/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201090703.1040645-4-senozhatsky@chromium.org
-      - 429a6fe74af5 "zram: remove out label in recompress_store() (3/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201090703.1040645-5-senozhatsky@chromium.org
-      - 5eae48f99bec "zram: create debugfs dir after register_blkdev() in zram_init() (4/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201090703.1040645-6-senozhatsky@chromium.org
-      - d7f42c03158e "zram: respect 80-cols limit in zram_meta_alloc() (5/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201090703.1040645-7-senozhatsky@chromium.org
-      - 2aecf1f54969 "zram: rename mark_idle() to mark_slots_idle() (6/7)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201090703.1040645-8-senozhatsky@chromium.org
-- mm-unstable: 10 -> 0 commits
-  - series: 2 (9) -> 0 (0)
-    - maintainer, nobody: 9 -> 0 commits
-    - maintainer, no role : 1 -> 0 commits
+- mm-unstable: 0 -> 0 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 1 -> 1 commits (no change)

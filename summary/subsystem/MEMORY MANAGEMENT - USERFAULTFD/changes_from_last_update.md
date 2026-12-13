@@ -3,38 +3,26 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 11 -> 15 commits
-  - series: 2 (5) -> 4 (9)
-    - no role, no role : 10 -> 14 commits
+- mm-stable: 15 -> 15 commits (no change)
+  - series: 4 (9) -> 4 (9) (no change)
+    - no role, no role : 14 -> 14 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-  - changed commits
-    - series "mm/userfaultfd: fixes for unmap and fork events". (2)
-      - 0ff486b5264f "mm/userfaultfd: account memory allocated for unmap events (0/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261129-fixes-uffd-fork-acct-v1-0-f39cc449d92c@kernel.org
-        - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-1-f39cc449d92c@kernel.org
-        - Link: : https://lore.kernel.org/axCm0wXyMbYOTHys@chrisdown.name
-      - 3fb381341cd2 "mm/userfaultfd: drop fork context reference outside event_wqh.lock (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-2-f39cc449d92c@kernel.org
-        - Link: : https://lore.kernel.org/axCm1YqglJLIJp2r@chrisdown.name
-    - series "userfaultfd: fixes for sashiko reports", v2. (4)
-      - a46f01c1fe11 "userfaultfd: write-lock the VMA before clearing its uffd state (0/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261203-fixes-uffd-sashiko-v2-0-308ce557a7b6@kernel.org
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-1-308ce557a7b6@kernel.org
-      - 0d6153c3e4af "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty (1/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
-- mm-unstable: 5 -> 1 commits
-  - series: 2 (5) -> 0 (1)
-    - no role, no role : 5 -> 1 commits
-- mm-new: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
+- mm-unstable: 1 -> 1 commits (no change)
+  - series: 0 (1) -> 0 (1) (no change)
+    - no role, no role : 1 -> 1 commits (no change)
+- mm-new: 0 -> 4 commits
+  - series: 0 (0) -> 1 (4)
+    - maintainer, nobody: 0 -> 4 commits
+  - new commits
+    - series "mm/userfaultfd: various fixes". (5)
+      - e089c416d252 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
+        - Authored by a maintainer, reviewed by nobody
+      - 0d7944fbd669 "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
+        - Authored by a maintainer, reviewed by nobody
+      - 5aba97c26272 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
+        - Authored by a maintainer, reviewed by nobody
+      - 5f5e18b41a3b "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
+        - Authored by a maintainer, reviewed by nobody
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

@@ -6,416 +6,118 @@
 - mm-hotfixes-unstable: 2 -> 2 commits (no change)
   - series: 1 (2) -> 1 (2) (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
-- mm-stable: 208 -> 273 commits
-  - series: 29 (145) -> 43 (188)
-    - no role, nobody: 7 -> 12 commits
-    - no role, no role : 72 -> 94 commits
-    - no role, reviewer: 11 -> 17 commits
-    - no role, maintainer: 65 -> 79 commits
+  - changed commits
+    - series "mm/damon: fix infinite folio walk loops from PHYS_PFN() info loss". (2)
+      - f1d14e5be4d5 "mm/damon/core: use pfns covered physical addresses for eligible_mem_bp (0/2)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
+        - Link: https://lore.kernel.org/20261209142639.87202-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261209142639.87202-2-sj@kernel.org
+      - ca06d1acbdbf "mm/damon/paddr: return pfns covered address from damon_pa_phys_addr() (1/2)"
+        - Authored by a maintainer, reviewed by no role player
+        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
+        - Link: https://patch.msgid.link/20261209142639.87202-3-sj@kernel.org
+- mm-stable: 273 -> 273 commits (no change)
+  - series: 43 (188) -> 43 (188) (no change)
+    - no role, nobody: 12 -> 12 commits (no change)
+    - no role, no role : 94 -> 94 commits (no change)
+    - no role, reviewer: 17 -> 17 commits (no change)
+    - no role, maintainer: 79 -> 79 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
-    - maintainer, nobody: 2 -> 7 commits
-    - maintainer, no role : 26 -> 39 commits
+    - maintainer, nobody: 7 -> 7 commits (no change)
+    - maintainer, no role : 39 -> 39 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
     - maintainer, maintainer: 17 -> 17 commits (no change)
+- mm-unstable: 121 -> 121 commits (no change)
+  - series: 13 (104) -> 13 (105)
+    - no role, nobody: 6 -> 5 commits
+    - no role, no role : 55 -> 55 commits (no change)
+    - no role, reviewer: 16 -> 17 commits
+    - no role, maintainer: 20 -> 20 commits (no change)
+    - maintainer, nobody: 6 -> 6 commits (no change)
+    - maintainer, no role : 11 -> 11 commits (no change)
+    - maintainer, reviewer: 5 -> 5 commits (no change)
+    - maintainer, maintainer: 2 -> 2 commits (no change)
   - changed commits
-    - 650e35b3d356 "tools/mm/page_owner_sort: fix slab allocator labelling"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
-    - series "mm/damon/sysfs: refactor state input matching". (4)
-      - e3023c06870f "mm/damon/sysfs: define damon_sysfs_cmd_name type and array (0/4)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261129190152.89889-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261129190152.89889-2-sj@kernel.org
-      - 3139dedee7ef "mm/damon/sysfs: use damon_sysfs_cmd_names in state_store() (1/4)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129190152.89889-3-sj@kernel.org
-      - 44696e92a401 "mm/damon/sysfs: use damon_sysfs_cmd_names in state_show() (2/4)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129190152.89889-4-sj@kernel.org
-      - 61b525970295 "mm/damon/sysfs: remove damon_sysfs_cmd_strs and NR_DAMON_SYSFS_CMDS (3/4)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129190152.89889-5-sj@kernel.org
-    - series "mm/damon/Kconfig: update documentation for features and kunit scopes". (2)
-      - 1ea01971ec5a "mm/damon/Kconfig: update for features other than access monitoring (0/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261129190821.91390-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261129190821.91390-2-sj@kernel.org
-      - 7dd66c9495dd "mm/damon/Kconfig: clarify kunit scope of kunit configs (1/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129190821.91390-3-sj@kernel.org
-    - series "mm/damon: various improvements/cleanups for code, tests and comments". (7)
-      - ae9c04e18f4c "mm/damon/vaddr: advance migration attempt in folio level for filter out (0/7)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261129191416.92575-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261129191416.92575-2-sj@kernel.org
-      - 151a8d570939 "mm/damon/vaddr: use damos->last_applied for migrate action (1/7)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129191416.92575-3-sj@kernel.org
-      - 64498f44389b "mm/damon/vaddr: implement sz_filter_passed for migrate_{hot,cold} action (2/7)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129191416.92575-4-sj@kernel.org
-        - Link: : https://lore.kernel.org/b3c2c706-03fc-4f10-9a71-4afb213d0901@kylinos.cn
-      - 5b30ba3473ee "mm/damon/sysfs-schemes: drop redundant and racy zero target_value check (3/7)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129191416.92575-5-sj@kernel.org
-        - Link: https://lore.kernel.org/20261021005234.94107-1-sj@kernel.org [1]
-      - 4244fc8a775b "mm/damon: update file intro comments to call DAMON just DAMON (6/7)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129191416.92575-8-sj@kernel.org
-    - series "mm/mlock: make zero length requests a no-op and reject wrapping ranges". (3)
-      - efbe8e5f9a78 "mm/mlock: make a zero length request a no-op whatever the alignment (0/3)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261102074412.189554-1-azpijr@gmail.com
-        - Link: https://patch.msgid.link/20261102074412.189554-2-azpijr@gmail.com
-        - Link: https://lore.kernel.org/all/179066531783.50175.13377521828379196177@dgu.ac.kr/ [1]
-      - 0127d1a590b3 "mm/mlock: reject ranges that cannot be represented (1/3)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261102074412.189554-3-azpijr@gmail.com
-    - 7af14a751f52 "mm: mglru: reset the mm iteration cursor in try_to_inc_max_seq_nowalk()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261125113518.1207280-1-hui.zhu@linux.dev
-    - 93a14667da7a "tools/mm: page-types: flush pending idle bitmap bits after walking"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261125091408.1584017-1-wangxuewen_ky@163.com
-    - e1495e43c234 "mm/memcontrol: expose anon and file reclaim statistics in memory.stat"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261124-memcg-reclain-stat-v1-1-c6cb14b0d917@gmail.com
-    - ab3bdc1281e6 "mm/readahead: read folio order limits under the invalidate lock"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261127072340.73758-1-zhaogongyi@bytedance.com
-    - 20cd4fff81b4 "kfence: use a nofault store to zero the guard page"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261129-kfence_guard_zero-v2-1-d99b004b1671@kernel.org
-    - series "mm/filemap: two smaller fixes". (2)
-      - a3188217bbee "mm/filemap: avoid retrying faults on uffd-wp markers (0/2)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261129-filemap_fixes-v1-0-1546675e3c97@kernel.org
-        - Link: https://patch.msgid.link/20261129-filemap_fixes-v1-1-1546675e3c97@kernel.org
-    - series "mm/userfaultfd: fixes for unmap and fork events". (2)
-      - 0ff486b5264f "mm/userfaultfd: account memory allocated for unmap events (0/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261129-fixes-uffd-fork-acct-v1-0-f39cc449d92c@kernel.org
-        - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-1-f39cc449d92c@kernel.org
-        - Link: : https://lore.kernel.org/axCm0wXyMbYOTHys@chrisdown.name
-      - 3fb381341cd2 "mm/userfaultfd: drop fork context reference outside event_wqh.lock (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261129-fixes-uffd-fork-acct-v1-2-f39cc449d92c@kernel.org
-        - Link: : https://lore.kernel.org/axCm1YqglJLIJp2r@chrisdown.name
-    - series "mm: fix memcg_data reads during a THP split". (2)
-      - 930a7b45d091 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
+    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5)
+      - 02b683caebd4 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints (1/5)"
         - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
-        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
-        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
-        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-      - d53b5164649e "mm/page_owner: also check PageTail before reading memcg_data (1/2)"
+        - added "[akpm@linux-foundation.org: mark alloc_tag_is_traced __always_inline also, per Hao Ge]"
+        - added "[akpm@linux-foundation.org: force inline the allocation tracing check]"
+        - added "Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/"
+        - Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/
+        - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
+    - series "mm: Generalize HVO vmemmap population", v2. (7)
+      - 60e1aab1b284 "mm/sparse-vmemmap: use page-table constructors for runtime tables (0/7)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - Link: https://lore.kernel.org/20261205032627.4745-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261205032627.4745-2-songmuchun@bytedance.com
+      - 8e1b3c0f10e1 "mm/sparse-vmemmap: align page-table helpers with core MM (1/7)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - Link: https://patch.msgid.link/20261205032627.4745-3-songmuchun@bytedance.com
+      - 80220aa4aa94 "mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate (2/7)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - Link: https://patch.msgid.link/20261205032627.4745-4-songmuchun@bytedance.com
+      - 9a6ddea9aee3 "mm/sparse-vmemmap: support PMD mappings spanning sections (3/7)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - Link: https://patch.msgid.link/20261205032627.4745-5-songmuchun@bytedance.com
+      - 7c7206cd064a "powerpc/mm: remove radix-specific vmemmap PMD overrides (4/7)"
         - Authored by no role player, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
-    - 65fa4708e065 "mm/bpf: always flush memcg stats when explicitly requested"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261112041348.66915-1-mingyu.he@shopee.com
-      - Link: https://lore.kernel.org/all/avKy9oMwDRjKjfzm@linux.dev/
-    - 493a7e51beaf "mm: vmscan: fix inverted free page check in allow_direct_reclaim()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261130064652.184634-1-zelin.deng@linux.alibaba.com
-    - series "mm: AI-generated fixes for coda, madvise, mprotect and PAGEMAP_SCAN". (4)
-      - b23cef3c6fcf "mm/madvise: don't declare OOM for MADV_WILLNEED swapin (1/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-2-e46b2b1eb435@kernel.org
-      - 96f4f2fc81cb "mm/mprotect: fix unpaired notifier start at address 0 (2/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-3-e46b2b1eb435@kernel.org
-    - a929921d18a3 "mm/secretmem: keep locked memory accounting until inode eviction"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/179600882107.30666.13893484586058179051.c113-v4-resend@gmail.com
-    - 3bc39416d29b "mm/hmm: fix premature -EBUSY in hmm_range_fault_unlocked_timeout()"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261201130627.3544416-2-nitin.r.gote@intel.com
-    - series "mm: Simplify HugeTLB vmemmap optimization code", v2. (6)
-      - c576456752d6 "mm/hugetlb_vmemmap: remove the vmemmap savings boot message (0/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261201095840.3034368-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261201095840.3034368-2-songmuchun@bytedance.com
-      - a80f5e5c8ae3 "mm/hugetlb_vmemmap: fold vmemmap_should_optimize() into its callers (1/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201095840.3034368-3-songmuchun@bytedance.com
-      - 2c0ce43447bf "mm/hugetlb_vmemmap: drop the redundant hstate argument (2/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201095840.3034368-4-songmuchun@bytedance.com
-      - 6442c577bf41 "mm/hugetlb_vmemmap: open-code free_vmemmap_page() (3/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201095840.3034368-5-songmuchun@bytedance.com
-      - a9ea683068cb "mm/hugetlb_vmemmap: drop obsolete restore refcount warning (4/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261201095840.3034368-6-songmuchun@bytedance.com
-    - 2f7d07869f60 "mm/secretmem: disable memfd_secret() if secretmem_init() fails"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261202113847.1412019-1-rppt@kernel.org
-    - 2b7141178f79 "mm/mglru: remove the unused scan_control argument of isolate_folio()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261202135055.5703-1-hanchuanhua@xiaomi.com
-      - Link: https://lore.kernel.org/20261203022545.505520-1-hanchuanhua802@gmail.com
-    - 8d4eb7c1da6a "mm/maccess: check nmi_uaccess_okay() in user nofault helpers"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261201211926.3463573-1-jthoughton@google.com
-    - 1557f27bffaf "mm/cma: fix handling of free ranges that cross 4G for multi-range areas"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261202113910.1412130-1-rppt@kernel.org
-    - series "mm/damon: cleanup memcg_path_leak selftest and fix DAMON_RECLAIM age_ms". (2)
-      - 64c8239e8717 "mm/damon/reclaim: use age_ms filter for min_age (1/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261203153215.733163-3-sj@kernel.org
-        - Link: https://lore.kernel.org/20261121015324.83753-1-sj@kernel.org [1]
-    - series "mm/damon: aware attr-only mode in DAMOS quota region selection". (2)
-      - 70e85e9e900b "mm/damon/core: expose damon_has_probe_weights() (0/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261203151352.731319-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261203151352.731319-2-sj@kernel.org
-      - 24b47acc6320 "mm/damon/ops-common: use probe hits weighted sum in damon_hot_score() (1/2)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261203151352.731319-3-sj@kernel.org
-    - f4faaf5be084 "mm: use softleaf_migration_mkreadable() in change_protection()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
-    - series "userfaultfd: fixes for sashiko reports", v2. (4)
-      - a46f01c1fe11 "userfaultfd: write-lock the VMA before clearing its uffd state (0/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261203-fixes-uffd-sashiko-v2-0-308ce557a7b6@kernel.org
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-1-308ce557a7b6@kernel.org
-      - 0d6153c3e4af "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty (1/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
-      - c1bbd603c642 "userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty (2/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-3-308ce557a7b6@kernel.org
-    - 169cef1ebe86 "mm/hugetlb: stop hashing address_space pointers for fault mutexes"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261206004239.3250411-1-zcliangcn@gmail.com
-    - series "mm/damon: treat DAMOS core filters as a primary target selection method", v3. (3)
-      - 3df2f909fbbc "mm/damon/tests/core-kunit: drop apply_scheme()-internal filter tests (0/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261204234637.93274-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261204234637.93274-2-sj@kernel.org
-      - 361fae877a12 "mm/damon/core: apply damos core filter in __damos_valid_target() (1/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261204234637.93274-3-sj@kernel.org
-    - 06e802241a42 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
-    - series "memcg: fix memcg stat updates made in NMI". (2)
-      - 5f644b194065 "memcg: add NMI stat deltas before marking the css updated (0/2)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261204215709.4129739-1-shakeel.butt@linux.dev
-        - Link: https://patch.msgid.link/20261204215709.4129739-2-shakeel.butt@linux.dev
-      - 0550657737d7 "memcg: make memcg_uncharge_kmem() NMI safe (1/2)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261204215709.4129739-3-shakeel.butt@linux.dev
-    - series "mm: memcg: fix memory.high allocator throttling", v2. (2)
-      - db82ffffc5f8 "mm: memcg: fix zero throttle delay on 32-bit kernels (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/cover.1796367145.git.zhuhui@kylinos.cn
-        - Link: https://patch.msgid.link/1ef1fa130f9bd4a94bf92335486729f05034c30d.1796367145.git.zhuhui@kylinos.cn
-      - 8c39188733b1 "mm: memcg: fix memory.high throttle lost to u64 overflow (1/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/32198723709067dfefc0d7048e03586a25714453.1796367145.git.zhuhui@kylinos.cn
-        - Link: https://lore.kernel.org/all/20260818012115.65838-1-husong@kylinos.cn/
-        - Link: https://lore.kernel.org/all/20261029073857.974-1-zhangjiao2@cmss.chinamobile.com/
-    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
-      - df69ca908f11 "mm: list_lru: index per-memcg lists by memory CSS ID (0/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261123105334.2524066-1-qinyuntan@linux.alibaba.com
-        - Link: https://patch.msgid.link/20261123105334.2524066-2-qinyuntan@linux.alibaba.com
-        - Link: https://lore.kernel.org/lkml/20260904033503.4067283-1-qinyuntan@linux.alibaba.com/ [1]
-        - Link: https://sashiko.dev/#/patchset/20260904033503.4067283-1-qinyuntan@linux.alibaba.com [2]
-        - Link: https://lore.kernel.org/lkml/20260910080722.3961351-1-qinyuntan@linux.alibaba.com/ [3]
-        - Link: https://lore.kernel.org/lkml/arNK64PxTXbVEhis@gourry-fedora-PF4VCD3F/ [4]
-        - Link: https://lore.kernel.org/lkml/20260907110111.2286932-1-qinyuntan@linux.alibaba.com/ [5]
-        - Link: https://lore.kernel.org/lkml/20261013031221.1997194-1-qinyuntan@linux.alibaba.com/ [6]
-        - Link: https://lore.kernel.org/lkml/20261120191122.f31167fc1c987196e5a0b86b@linux-foundation.org/ [7]
-      - c30716eabdbd "mm: list_lru: keep per-memcg lists with nokmem for NONSLAB-backed lrus (1/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261123105334.2524066-3-qinyuntan@linux.alibaba.com
-      - 5dad98f0c5b9 "mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker (2/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261123105334.2524066-4-qinyuntan@linux.alibaba.com
-        - Link: https://lore.kernel.org/all/ah9PGv12mqai84ES@cmpxchg.org/
-        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
-      - 1012639c559c "mm: zswap: mark the zswap shrinker SHRINKER_NONSLAB (3/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
-        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
-    - 0a8cee31b50e "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/tencent_8B77365D820A03A16DF87AB48716BB531C07@qq.com
-    - 5e3d2217cd77 "mm/memory-failure: fix races when handling free HugeTLB folios"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261205121205.83068-1-songmuchun@bytedance.com
-      - Link: : https://lore.kernel.org/20261205173355.b23201f43437ce8a182a7d27@linux-foundation.org
-    - 520a14448722 "mm/memory-failure: don't leave a filtered HugeTLB page poisoned"
-      - Authored by a maintainer, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-    - 336dd90654e3 "mm: list_lru: fix XArray node leak at destroy"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261204173929.2355221-1-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXizDYakr9fde5J@chrisdown.name
-    - 01faaa80535c "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4)
-      - a7d05b8c22df "mm/vmemmap-optimization: track optimization state in shared vmemmap pages (2/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261208034431.2106799-4-songmuchun@bytedance.com
-      - 66f20158827b "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized (3/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
-- mm-unstable: 177 -> 121 commits
-  - series: 25 (138) -> 13 (104)
-    - no role, nobody: 11 -> 6 commits
-    - no role, no role : 71 -> 55 commits
-    - no role, reviewer: 21 -> 16 commits
-    - no role, maintainer: 33 -> 20 commits
-    - maintainer, nobody: 13 -> 6 commits
-    - maintainer, no role : 25 -> 11 commits
-    - maintainer, reviewer: 3 -> 5 commits
-    - maintainer, maintainer: 0 -> 2 commits
-  - new commits
-    - series "alloc_tag: fixes for module tag area handling and the show_mem() report", v3. (3)
-      - b21459911d23 "alloc_tag: preserve the error when reserving a module tag area fails (0/3)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - Link: https://lore.kernel.org/20261211030041.2301648-1-surenb@google.com
-        - Link: https://patch.msgid.link/20261211030041.2301648-2-surenb@google.com
-        - Link: https://lore.kernel.org/all/20261209020219.509452-1-surenb@google.com/ [1]
-      - 6dcd92cecf8e "alloc_tag: do not leak module tag areas when removing them fails (1/3)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - Link: https://patch.msgid.link/20261211030041.2301648-3-surenb@google.com
-      - de3f2b1a7d13 "mm/show_mem: avoid unsafe locking when reporting allocation profiling (2/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
-    - series "mm: Centralize vmemmap optimization code", v2. (7)
-      - 28ce7eb44a0b "mm/hugetlb_vmemmap: generalize the self-hosted vmemmap comment (0/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261211094320.1731184-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261211094320.1731184-2-songmuchun@bytedance.com
-      - a2934140c986 "mm/hugetlb_vmemmap: rename vmemmap page list helpers (1/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261211094320.1731184-3-songmuchun@bytedance.com
-      - a3a03dc60185 "mm/hugetlb_vmemmap: rename vmemmap remap lock helpers (2/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261211094320.1731184-4-songmuchun@bytedance.com
-      - bba03da538fb "mm/vmemmap-optimization: move folio vmemmap remapping helpers (3/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261211094320.1731184-5-songmuchun@bytedance.com
-      - 0d14c3d907fa "mm/vmemmap-optimization: move common helpers out of sparse-vmemmap (4/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261211094320.1731184-6-songmuchun@bytedance.com
-      - 86b1de1278c9 "mm/vmemmap-optimization: make vmemmap_shared_tail_page() static (5/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261211094320.1731184-7-songmuchun@bytedance.com
-  - changed commits
-    - d595ed1f7e01 "mm/hmm: refuse secretmem VMAs in hmm_range_fault()"
-      - Authored by no role player, reviewed by no role player
-      - added "[akpm@linux-foundation.org: s/directmap/direct map/, per Mike]"
-      - Link: https://patch.msgid.link/20261129-hmm_secretmem-v1-1-113c4f5e18a1@kernel.org
-    - 8ce290895cde "mm/mglru: prefetch the previous folio in scan_folios()"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261207071321.3788560-1-ridong.chen@linux.dev
-    - 93f5ddcc9c14 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - cd45aa5c3b6d "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - eda7f66e3130 "mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261128133954.87349-1-enze.li@linux.dev
+        - added "[songmuchun@bytedance.com: fix powerpc by using __pa()]"
+        - added "Link: : https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com"
+        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
+        - Link: : https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261205032627.4745-6-songmuchun@bytedance.com
   - dropped commits
-    - 633137ed13a1 "mm/vmscan: scope freeze writeback skip to the reclaim target"
-      - Authored by a maintainer, reviewed by no role player
-      - Link: https://lore.kernel.org/20261126180228.9b672a945d480e3d3f301985@linux-foundation.org
-    - 89074ee740d2 "mm-vmscan-scope-freeze-writeback-skip-to-the-reclaim-target-fix"
+    - series "mm: Generalize HVO vmemmap population", v2. (7)
+      - 085dcd6646f4 "powerpc-mm-remove-radix-specific-vmemmap-pmd-overrides-fix (5/7)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com
+- mm-new: 0 -> 11 commits
+  - series: 0 (0) -> 1 (7)
+    - no role, no role : 0 -> 3 commits
+    - maintainer, nobody: 0 -> 8 commits
+  - new commits
+    - series "mm/userfaultfd: various fixes". (5)
+      - e089c416d252 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
+        - Authored by a maintainer, reviewed by nobody
+      - 0d7944fbd669 "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
+        - Authored by a maintainer, reviewed by nobody
+      - 5aba97c26272 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
+        - Authored by a maintainer, reviewed by nobody
+      - 5f5e18b41a3b "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
+        - Authored by a maintainer, reviewed by nobody
+    - c5ab32fa9c0c "mm/zsmalloc: pin the module once its movable_ops are registered"
       - Authored by a maintainer, reviewed by nobody
-    - e2d1e562e890 "mm/mglru: use the oldest generation in lru_deactivate_file()"
+    - 5ce1a4b4e94b "mm/mempolicy: fix MPOL_INTERLEAVE placement of vmalloc() pages"
       - Authored by a maintainer, reviewed by nobody
-      - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
-      - Link: : https://lore.kernel.org/179695513296.1693072.7105032761120722304@honor.com
-    - c63b4ceffc33 "mm-hmm-refuse-secretmem-vmas-in-hmm_range_fault-fix"
+    - d487a430e828 "mm/mempolicy: mbind: don't test pages against a relative nodemask"
       - Authored by a maintainer, reviewed by nobody
-- mm-new: 4 -> 0 commits
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, reviewer: 1 -> 0 commits
-    - no role, maintainer: 1 -> 0 commits
-    - maintainer, maintainer: 2 -> 0 commits
+    - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7)
+      - 7f35e5e45ab5 "mm/sparse-vmemmap: honor page-table allocation orders (1/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261210115613.2684136-3-hca@linux.ibm.com
+        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
+      - c88f01d8338c "mm/kasan: honor page-table allocation orders (2/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261210115613.2684136-4-hca@linux.ibm.com
+        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
+      - 3ddff56791fb "mm/hugetlb_vmemmap: add hooks for live kernel page table replacements (4/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261210115613.2684136-6-hca@linux.ibm.com
+        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
+    - 91c799b464ea "alloc_tag: do not remove /proc/allocinfo with the codetag lock held"
+      - Authored by a maintainer, reviewed by nobody
 - mm-nonmm-stable: 6 -> 6 commits (no change)
   - series: 0 (4) -> 0 (4) (no change)
     - no role, no role : 2 -> 2 commits (no change)

@@ -19,34 +19,38 @@
     - maintainer, no role : 65 commits
     - maintainer, reviewer: 4 commits
     - maintainer, maintainer: 26 commits
-- mm-unstable: 155 total, 16 (132) series, 23 non-series commits
+- mm-unstable: 153 total, 16 (132) series, 21 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 10 commits
-    - no role, no role : 72 commits
-    - no role, reviewer: 19 commits
+    - no role, nobody: 7 commits
+    - no role, no role : 70 commits
+    - no role, reviewer: 22 commits
     - no role, maintainer: 26 commits
     - reviewer, nobody: 1 commits
     - maintainer, nobody: 6 commits
     - maintainer, no role : 13 commits
     - maintainer, reviewer: 6 commits
     - maintainer, maintainer: 2 commits
-- mm-new: 4 total, 1 (4) series, 0 non-series commits
+- mm-new: 20 total, 3 (16) series, 4 non-series commits
   - author/reviewer role stat
     - no role, nobody: 4 commits
-- mm-nonmm-stable: 201 total, 24 (110) series, 91 non-series commits
+    - no role, no role : 4 commits
+    - no role, maintainer: 1 commits
+    - maintainer, nobody: 10 commits
+    - maintainer, no role : 1 commits
+- mm-nonmm-stable: 198 total, 23 (108) series, 90 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 66 commits
+    - no role, nobody: 64 commits
     - no role, no role : 52 commits
     - no role, reviewer: 9 commits
-    - no role, maintainer: 21 commits
+    - no role, maintainer: 20 commits
     - reviewer, nobody: 4 commits
     - reviewer, no role : 1 commits
     - reviewer, maintainer: 2 commits
     - maintainer, nobody: 46 commits
-- mm-nonmm-unstable: 43 total, 2 (25) series, 18 non-series commits
+- mm-nonmm-unstable: 47 total, 2 (25) series, 22 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 7 commits
+    - no role, nobody: 10 commits
     - no role, no role : 6 commits
-    - no role, maintainer: 6 commits
+    - no role, maintainer: 7 commits
     - maintainer, nobody: 23 commits
     - maintainer, maintainer: 1 commits

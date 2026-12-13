@@ -3,77 +3,40 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 88 -> 98 commits
-  - series: 8 (58) -> 8 (62)
-    - no role, nobody: 6 -> 11 commits
-    - no role, no role : 33 -> 36 commits
-    - no role, reviewer: 1 -> 2 commits
+- mm-stable: 98 -> 98 commits (no change)
+  - series: 8 (62) -> 8 (62) (no change)
+    - no role, nobody: 11 -> 11 commits (no change)
+    - no role, no role : 36 -> 36 commits (no change)
+    - no role, reviewer: 2 -> 2 commits (no change)
     - no role, maintainer: 24 -> 24 commits (no change)
-    - maintainer, nobody: 3 -> 4 commits
+    - maintainer, nobody: 4 -> 4 commits (no change)
     - maintainer, no role : 10 -> 10 commits (no change)
     - maintainer, maintainer: 11 -> 11 commits (no change)
-  - changed commits
-    - 650e35b3d356 "tools/mm/page_owner_sort: fix slab allocator labelling"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261117214947.13471-1-evanfengff@gmail.com
-    - series "fs/proc: fix PAGEMAP_SCAN walk_end after a buffer refill", v2. (2)
-      - 19a1a57436ab "selftests/mm: cover PAGEMAP_SCAN refill and HugeTLB retry (1/2)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261118-pagemap-walk-end-v2-2-94cd92d838b3@gmail.com
-    - series "mm/mlock: make zero length requests a no-op and reject wrapping ranges". (3)
-      - affb79db8f23 "selftests/mm: test mlock() and munlock() range normalisation (2/3)"
-        - Authored by no role player, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-    - 36933c4fbe31 "selftests/mm/mlock2-tests: skip overflow tests in 32-on-64 compat mode"
-      - Authored by a maintainer, reviewed by nobody
-      - branch: mm-unstable -> mm-stable
-    - 93a14667da7a "tools/mm: page-types: flush pending idle bitmap bits after walking"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261125091408.1584017-1-wangxuewen_ky@163.com
-    - 4fdfa19ad132 "mm/page_owner: document shell usage of page_owner filters"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261126-page_owner_filter_shell-v1-1-cbbcff2fcb08@igalia.com
-    - series "mm: AI-generated fixes for coda, madvise, mprotect and PAGEMAP_SCAN". (4)
-      - 3b3393618bd2 "fs/proc/task_mmu: write-protect only with ptrace attach (3/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-4-e46b2b1eb435@kernel.org
-    - 1557f27bffaf "mm/cma: fix handling of free ranges that cross 4G for multi-range areas"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261202113910.1412130-1-rppt@kernel.org
-    - series "userfaultfd: fixes for sashiko reports", v2. (4)
-      - 78419eebd05d "selftests/mm: free the test context when uffd_test_ctx_init() fails (3/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - added "[rppt@kernel.org: fix leak after mmap failure]"
-        - added "Link: : https://patch.msgid.link/w70kCZ1GO7HQGFn@kernel.org"
-        - Link: : https://patch.msgid.link/w70kCZ1GO7HQGFn@kernel.org
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-4-308ce557a7b6@kernel.org
-    - c5c6fb85a876 "selftests/mm: check mprotect return values in soft-dirty test"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/28A603EA0DDD56D6%2B20261208061340.3146-1-warren.xiong@ugreen.com
-- mm-unstable: 18 -> 7 commits
-  - series: 1 (8) -> 1 (4)
-    - no role, nobody: 6 -> 1 commits
-    - no role, no role : 4 -> 1 commits
-    - no role, reviewer: 2 -> 1 commits
-    - no role, maintainer: 2 -> 2 commits (no change)
-    - reviewer, nobody: 2 -> 1 commits
-    - maintainer, nobody: 1 -> 0 commits
-    - maintainer, no role : 1 -> 1 commits (no change)
-  - dropped commits
-    - 7f75661a4012 "selftests-mm-free-the-test-context-when-uffd_test_ctx_init-fails-fix-2"
-      - Authored by a reviewer, reviewed by nobody
-      - Link: https://patch.msgid.link/w70kCZ1GO7HQGFn@kernel.org
-- mm-new: 4 -> 4 commits (no change)
+- mm-unstable: 7 -> 7 commits (no change)
   - series: 1 (4) -> 1 (4) (no change)
+    - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 1 -> 1 commits (no change)
+    - no role, reviewer: 1 -> 1 commits (no change)
+    - no role, maintainer: 2 -> 2 commits (no change)
+    - reviewer, nobody: 1 -> 1 commits (no change)
+    - maintainer, no role : 1 -> 1 commits (no change)
+  - changed commits
+    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5)
+      - 02b683caebd4 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints (1/5)"
+        - Authored by no role player, reviewed by a maintainer
+        - added "[akpm@linux-foundation.org: mark alloc_tag_is_traced __always_inline also, per Hao Ge]"
+        - added "[akpm@linux-foundation.org: force inline the allocation tracing check]"
+        - added "Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/"
+        - Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/
+        - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
+- mm-new: 4 -> 5 commits
+  - series: 1 (4) -> 1 (5)
     - no role, nobody: 4 -> 4 commits (no change)
+    - maintainer, nobody: 0 -> 1 commits
+  - new commits
+    - series "mm/userfaultfd: various fixes". (5)
+      - 4f979109d7dc "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (3/5)"
+        - Authored by a maintainer, reviewed by nobody
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

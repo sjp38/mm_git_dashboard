@@ -3,46 +3,34 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 21 -> 24 commits
-  - series: 2 (13) -> 3 (14)
+- mm-stable: 24 -> 24 commits (no change)
+  - series: 3 (14) -> 3 (14) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 12 -> 14 commits
-    - no role, reviewer: 1 -> 2 commits
+    - no role, no role : 14 -> 14 commits (no change)
+    - no role, reviewer: 2 -> 2 commits (no change)
     - no role, maintainer: 6 -> 6 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-  - changed commits
-    - 8d4eb7c1da6a "mm/maccess: check nmi_uaccess_okay() in user nofault helpers"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261201211926.3463573-1-jthoughton@google.com
-    - 01faaa80535c "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4)
-      - e3d4f0dc6784 "mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h (0/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261208034431.2106799-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261208034431.2106799-2-songmuchun@bytedance.com
-        - Link: https://lore.kernel.org/20260903122128.12264-4-songmuchun@bytedance.com/ [1]
-        - Link: https://lore.kernel.org/20261205121205.83068-1-songmuchun@bytedance.com/ [2]
-- mm-unstable: 18 -> 14 commits
-  - series: 2 (14) -> 1 (13)
-    - no role, no role : 7 -> 5 commits
-    - no role, reviewer: 3 -> 2 commits
+- mm-unstable: 14 -> 14 commits (no change)
+  - series: 1 (13) -> 1 (13) (no change)
+    - no role, no role : 5 -> 5 commits (no change)
+    - no role, reviewer: 2 -> 2 commits (no change)
     - no role, maintainer: 2 -> 2 commits (no change)
-    - maintainer, nobody: 2 -> 1 commits
+    - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, reviewer: 2 -> 2 commits (no change)
-  - dropped commits
-    - e2d1e562e890 "mm/mglru: use the oldest generation in lru_deactivate_file()"
-      - Authored by a maintainer, reviewed by nobody
-      - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
-      - Link: : https://lore.kernel.org/179695513296.1693072.7105032761120722304@honor.com
-- mm-new: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
+- mm-new: 0 -> 1 commits
+  - series: 0 (0) -> 1 (1)
+    - no role, no role : 0 -> 1 commits
+  - new commits
+    - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7)
+      - 4ff8df27a846 "mm: make page-table allocation orders generally available (0/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261210115613.2684136-1-hca@linux.ibm.com
+        - Link: https://patch.msgid.link/20261210115613.2684136-2-hca@linux.ibm.com
+        - Link: https://lore.kernel.org/all/20261207150127.1701117-11-hca@linux.ibm.com/ [1]
+        - Link: https://lore.kernel.org/all/20261210055409.21985-1-songmuchun@bytedance.com [2]
+        - Link: https://lore.kernel.org/all/20261208133219.1559914-1-hca@linux.ibm.com/ [3]
+        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

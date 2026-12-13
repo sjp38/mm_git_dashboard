@@ -3,48 +3,17 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 12 -> 17 commits
-  - series: 2 (7) -> 3 (10)
+- mm-stable: 17 -> 17 commits (no change)
+  - series: 3 (10) -> 3 (10) (no change)
     - no role, nobody: 3 -> 3 commits (no change)
-    - no role, no role : 7 -> 8 commits
-    - no role, reviewer: 1 -> 2 commits
-    - no role, maintainer: 1 -> 4 commits
-  - changed commits
-    - series "mm: fix memcg_data reads during a THP split". (2)
-      - 930a7b45d091 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
-        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
-        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
-        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
-        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
-    - f4faaf5be084 "mm: use softleaf_migration_mkreadable() in change_protection()"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
-    - series "userfaultfd: fixes for sashiko reports", v2. (4)
-      - c1bbd603c642 "userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty (2/4)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-3-308ce557a7b6@kernel.org
-    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
-      - 5dad98f0c5b9 "mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker (2/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261123105334.2524066-4-qinyuntan@linux.alibaba.com
-        - Link: https://lore.kernel.org/all/ah9PGv12mqai84ES@cmpxchg.org/
-        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
-    - 01faaa80535c "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-- mm-unstable: 9 -> 4 commits
-  - series: 1 (7) -> 0 (4)
-    - no role, no role : 2 -> 1 commits
-    - no role, reviewer: 2 -> 1 commits
-    - no role, maintainer: 4 -> 1 commits
+    - no role, no role : 8 -> 8 commits (no change)
+    - no role, reviewer: 2 -> 2 commits (no change)
+    - no role, maintainer: 4 -> 4 commits (no change)
+- mm-unstable: 4 -> 4 commits (no change)
+  - series: 0 (4) -> 0 (4) (no change)
+    - no role, no role : 1 -> 1 commits (no change)
+    - no role, reviewer: 1 -> 1 commits (no change)
+    - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)

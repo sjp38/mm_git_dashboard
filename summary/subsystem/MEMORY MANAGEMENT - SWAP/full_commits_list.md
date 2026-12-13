@@ -46,13 +46,13 @@
     - maintainer, no role : 1 commits
     - maintainer, maintainer: 2 commits
   - full commits list
-      - b0b6cee5c20f "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - 9af26dcc1750 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-    - 93f5ddcc9c14 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - 6d3a5df501fa "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - cd45aa5c3b6d "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - fc3735494663 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

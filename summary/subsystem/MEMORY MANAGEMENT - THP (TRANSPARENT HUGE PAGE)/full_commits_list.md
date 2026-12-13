@@ -82,17 +82,17 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-      - 3840e40711d2 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - 458983250503 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
-      - ad9b1df67cf6 "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
+      - b179c9fa6517 "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-13-9a20fce0c70d@tencent.com
-      - 86c2e1f2c1fb "mm: factor out folio_mark_accessed_vma()" (14/19)
+      - 623d247d2cef "mm: factor out folio_mark_accessed_vma()" (14/19)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
         - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - 959d5e6e6d49 "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
+      - 4fc65100dbc9 "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-16-9a20fce0c70d@tencent.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

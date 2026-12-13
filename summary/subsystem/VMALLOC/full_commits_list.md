@@ -58,7 +58,7 @@
   - author/reviewer role stat
     - no role, nobody: 1 commits
   - full commits list
-    - 6e65aa26cd2c "lib/test_vmalloc: check vrealloc page counts and data ranges"
+    - ae642f942f74 "lib/test_vmalloc: check vrealloc page counts and data ranges"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261128063608.3434982-1-wangxuewen_ky@163.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
