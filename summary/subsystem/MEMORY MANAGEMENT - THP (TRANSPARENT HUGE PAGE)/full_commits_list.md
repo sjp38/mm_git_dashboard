@@ -82,19 +82,27 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-      - 458983250503 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - 8c571c5900cc "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
-      - b179c9fa6517 "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
+      - c9dfbff7502f "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-13-9a20fce0c70d@tencent.com
-      - 623d247d2cef "mm: factor out folio_mark_accessed_vma()" (14/19)
+      - c6e9dbfe229a "mm: factor out folio_mark_accessed_vma()" (14/19)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
         - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - 4fc65100dbc9 "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
+      - 9467cf14f46c "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-16-9a20fce0c70d@tencent.com
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 1 total, 1 (1) series, 0 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 1 commits
+  - full commits list
+    - series "userfaultfd: UFFDIO_MOVE fixes". (2 commits)
+      - bc2fe56fa65b "userfaultfd: keep clean THPs clean in UFFDIO_MOVE" (0/2)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

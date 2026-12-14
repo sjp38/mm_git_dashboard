@@ -340,49 +340,46 @@
     - maintainer, no role : 1 commits
   - full commits list
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - c11b63e7dfb9 "alloc_tag: add trace events for tracing allocations" (0/5)
+      - c5e62b02fbdf "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
-      - 02b683caebd4 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints" (1/5)
+      - 31878b3a1e39 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints" (1/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/
         - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
-      - dc2b66fbbd47 "mm/hugetlb: return the reservation to the subpool on error" (2/32)
+      - 10b4c9e4d291 "mm/hugetlb: return the reservation to the subpool on error" (2/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org
-      - d5068a7c94b5 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
+      - 4c3089110d20 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
-    - b551baf9bd66 "mm/mglru: fix the outdated can_swap field of the aging command"
+    - 46d580297681 "mm/mglru: fix the outdated can_swap field of the aging command"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261203040003.16978-1-hanchuanhua802@gmail.com
-    - 13b305635ba0 "fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch"
+    - 963dda58c809 "fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch"
       - Authored by a reviewer, reviewed by nobody
       - Link: https://patch.msgid.link/20261203084013.13396-1-baohua@kernel.org
-    - f38b1d7da349 "selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions"
+    - 962adafa0031 "selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/AD4070258BC5165A%2B20261130053820.66354-1-warren.xiong@ugreen.com
-- mm-new: 5 total, 1 (5) series, 0 non-series commits
+- mm-new: 4 total, 1 (4) series, 0 non-series commits
   - author/reviewer role stat
     - no role, nobody: 4 commits
-    - maintainer, nobody: 1 commits
   - full commits list
-      - 4f979109d7dc "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker" (3/5)
-        - Authored by a maintainer, reviewed by nobody
     - series "selftests/mm: run all hugetlb cgroup reservation tests". (4 commits)
-      - d34d03ab54bf "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
+      - ae238deedd03 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
         - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
-      - b5ce349fe8b1 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
+      - 6f75b2130731 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-2-e88105afc12a@gmail.com
-      - 85dcd91332aa "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
+      - 467262b11371 "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-3-e88105afc12a@gmail.com
-      - a89667c3ff04 "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
+      - 2c20b2d6fd1e "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-4-e88105afc12a@gmail.com
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

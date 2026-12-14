@@ -43,24 +43,24 @@
     - no role, maintainer: 2 commits
     - maintainer, no role : 1 commits
   - full commits list
-      - 8c94448dca05 "mm: cachestat: count each page only once" (1/6)
+      - 1a092f77cb80 "mm: cachestat: count each page only once" (1/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-2-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115635.8346206195d50372@chrisdown.name
-      - b80a6a68c9a4 "mm: cachestat: restart the walk after each entry" (2/6)
+      - 428e9c01d868 "mm: cachestat: restart the walk after each entry" (2/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-3-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115640.c707f5c9496fcea4@chrisdown.name
     - series "mm: continue vma_flags_t conversion", v2. (11 commits)
-      - 81ee835faaa6 "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
+      - e02f17042d6f "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261124-late-2026-vma-flags-v2-0-bf3fade93064@kernel.org
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-1-bf3fade93064@kernel.org
-      - 381a55c4e024 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
+      - fd2145736189 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
         - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-      - 9af26dcc1750 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - f750c30124b0 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

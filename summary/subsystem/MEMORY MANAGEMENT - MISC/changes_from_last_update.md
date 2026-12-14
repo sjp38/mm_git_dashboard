@@ -20,20 +20,11 @@
     - no role, maintainer: 2 -> 2 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-  - changed commits
-    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5)
-      - 02b683caebd4 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints (1/5)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "[akpm@linux-foundation.org: mark alloc_tag_is_traced __always_inline also, per Hao Ge]"
-        - added "[akpm@linux-foundation.org: force inline the allocation tracing check]"
-        - added "Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/"
-        - Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/
-        - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
-- mm-new: 4 -> 5 commits
-  - series: 1 (4) -> 1 (5)
+- mm-new: 5 -> 4 commits
+  - series: 1 (5) -> 1 (4)
     - no role, nobody: 4 -> 4 commits (no change)
-    - maintainer, nobody: 0 -> 1 commits
-  - new commits
+    - maintainer, nobody: 1 -> 0 commits
+  - dropped commits
     - series "mm/userfaultfd: various fixes". (5)
       - 4f979109d7dc "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (3/5)"
         - Authored by a maintainer, reviewed by nobody

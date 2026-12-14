@@ -54,13 +54,23 @@
       - 4e3b834ceaef "mm/vmalloc: avoid false sharing with drain_vmap_work" (12/13)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20260825104659.100134-1-jonaszhou-oc@zhaoxin.com
-- mm-unstable: 1 total, 0 (0) series, 1 non-series commits
+- mm-unstable: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 1 commits
+    - no role, nobody: 2 commits
   - full commits list
-    - ae642f942f74 "lib/test_vmalloc: check vrealloc page counts and data ranges"
+    - d962c0c404c7 "lib/test_vmalloc: check vrealloc page counts and data ranges"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261128063608.3434982-1-wangxuewen_ky@163.com
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
+    - 1afb49b34042 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
+- mm-new: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 1 commits
+  - full commits list
+    - 0cb0cc796ba7 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

@@ -10,12 +10,9 @@
     - maintainer, maintainer: 3 -> 3 commits (no change)
 - mm-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-new: 0 -> 1 commits
+- mm-new: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, nobody: 0 -> 1 commits
-  - new commits
-    - c5ab32fa9c0c "mm/zsmalloc: pin the module once its movable_ops are registered"
-      - Authored by a maintainer, reviewed by nobody
+    - maintainer, nobody: 1 -> 1 commits (no change)
 - mm-nonmm-stable: 2 -> 2 commits (no change)
   - series: 0 (1) -> 0 (1) (no change)
     - no role, maintainer: 1 -> 1 commits (no change)

@@ -107,64 +107,52 @@
     - maintainer, reviewer: 2 commits
   - full commits list
     - series "mm/vma: ensure VMA flag operations are constant-folded". (2 commits)
-      - 58d631a8f4bd "mm/vma: fix mk_vma_flags() failing to constant-fold" (0/2)
+      - 7262be88d7f0 "mm/vma: fix mk_vma_flags() failing to constant-fold" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261207-fix-gcc-vma-flags-folding-v1-0-fe21254695c2@kernel.org
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-1-fe21254695c2@kernel.org
         - Link: https://lore.kernel.org/all/CAEf4BzaZCcCUi4Gb7euH=cB1Oqy06hiw7nF5L72VA0fh_HUjHQ@mail.gmail.com/ [0]
-      - f82b4696943f "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+      - 460b29e9963b "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
-      - c599011c2e07 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
+      - 859bdae6af32 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
-      - 381a55c4e024 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
+      - fd2145736189 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
         - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-      - 720de86ca65d "mm/mglru: deactivate anon folios into the oldest generation" (1/2)
+      - a24edaf24257 "mm/mglru: deactivate anon folios into the oldest generation" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
-      - f31522c0bbae "mm/hugetlb: only check PMD table sharing for PMD-sized folios" (22/32)
+      - 4a74a1c4b935 "mm/hugetlb: only check PMD table sharing for PMD-sized folios" (22/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-24-c58829b0625c@kernel.org
-      - aaa9d60c7f42 "mm/hugetlb: count migration entries at fork and unmap" (27/32)
+      - e5ca518af9da "mm/hugetlb: count migration entries at fork and unmap" (27/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-29-c58829b0625c@kernel.org
-      - 604a952ec366 "mm/mglru: make generation page counters atomic" (4/19)
+      - 7253a2fb2904 "mm/mglru: make generation page counters atomic" (4/19)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-5-9a20fce0c70d@tencent.com
-      - d1638973fccf "mm/mglru: frequency guided workingset promotion (MGLRU-FG)" (6/19)
+      - a82ce0aeb9c0 "mm/mglru: frequency guided workingset promotion (MGLRU-FG)" (6/19)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-7-9a20fce0c70d@tencent.com
-      - 623d247d2cef "mm: factor out folio_mark_accessed_vma()" (14/19)
+      - c6e9dbfe229a "mm: factor out folio_mark_accessed_vma()" (14/19)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
         - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - d5068a7c94b5 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
+      - 4c3089110d20 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
-      - f4e134ed6699 "mm/mglru: make folio_inc_lru_refs lruvec lockless" (18/19)
+      - dc60e1cc44bf "mm/mglru: make folio_inc_lru_refs lruvec lockless" (18/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-19-9a20fce0c70d@tencent.com
-      - 125e9a94a5ba "mm/mglru: cache the last memcg node, make tail insertion constant time" (2/5)
+      - 733361d1de75 "mm/mglru: cache the last memcg node, make tail insertion constant time" (2/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
-    - aadc316e4d94 "mm: make mm_count an atomic_long_t"
+    - ce89962fa3a0 "mm: make mm_count an atomic_long_t"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261209214808.21440-1-mason@kernel.org
-- mm-new: 1 total, 1 (1) series, 0 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 1 commits
-  - full commits list
-    - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7 commits)
-      - 4ff8df27a846 "mm: make page-table allocation orders generally available" (0/7)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261210115613.2684136-1-hca@linux.ibm.com
-        - Link: https://patch.msgid.link/20261210115613.2684136-2-hca@linux.ibm.com
-        - Link: https://lore.kernel.org/all/20261207150127.1701117-11-hca@linux.ibm.com/ [1]
-        - Link: https://lore.kernel.org/all/20261210055409.21985-1-songmuchun@bytedance.com [2]
-        - Link: https://lore.kernel.org/all/20261208133219.1559914-1-hca@linux.ibm.com/ [3]
-        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
+- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

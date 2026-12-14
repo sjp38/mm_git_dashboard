@@ -9,13 +9,6 @@
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261023-bug-word-at-a-time-zeropad-kasan-v2-2-be0ecfbae847@gmail.com
 - mm-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-new: 1 total, 0 (1) series, 0 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 1 commits
-  - full commits list
-      - c88f01d8338c "mm/kasan: honor page-table allocation orders" (2/7)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261210115613.2684136-4-hca@linux.ibm.com
-        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
+- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

@@ -40,7 +40,7 @@
   - author/reviewer role stat
     - maintainer, nobody: 1 commits
   - full commits list
-    - c5ab32fa9c0c "mm/zsmalloc: pin the module once its movable_ops are registered"
+    - 3f39e64d9f3b "mm/zsmalloc: pin the module once its movable_ops are registered"
       - Authored by a maintainer, reviewed by nobody
 - mm-nonmm-stable: 2 total, 0 (1) series, 1 non-series commits
   - author/reviewer role stat

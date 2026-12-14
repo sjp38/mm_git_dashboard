@@ -134,29 +134,29 @@
     - no role, maintainer: 1 commits
     - maintainer, maintainer: 2 commits
   - full commits list
-    - 267a28060774 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
+    - 2fe44fd88e84 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261210083855.482119-1-hui.zhu@linux.dev
     - series "mm/vmscan: move tracepoints to mm/ and add MGLRU tracepoints", v7. (7 commits)
-      - 9c0f520b79ff "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
+      - 15395cc5133e "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104130817.849089-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261104130817.849089-2-ridong.chen@linux.dev
         - Link: https://lore.kernel.org/linux-mm/20260916095122.50cbb620@robin/ [1]
-    - c00a486001dd "mm: memcg: always move nr_pages on reparenting for all zones"
+    - 41446e11ec94 "mm: memcg: always move nr_pages on reparenting for all zones"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
       - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-      - e42b93454617 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
+      - f3d2bb239310 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com
-      - a0715a08cd5c "mm/memcg: add folio-based lruvec live helper" (2/19)
+      - 21d45e8ac0d6 "mm/memcg: add folio-based lruvec live helper" (2/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-3-9a20fce0c70d@tencent.com
-    - 6d3a5df501fa "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - f6191df56679 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - fc3735494663 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - b45b4e506cea "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

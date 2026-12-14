@@ -41,20 +41,24 @@
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
       - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-- mm-unstable: 3 total, 0 (1) series, 2 non-series commits
+- mm-unstable: 4 total, 0 (1) series, 3 non-series commits
   - author/reviewer role stat
+    - no role, nobody: 1 commits
     - maintainer, no role : 1 commits
     - maintainer, maintainer: 2 commits
   - full commits list
-      - 9af26dcc1750 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - f750c30124b0 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-    - 6d3a5df501fa "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - f6191df56679 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - fc3735494663 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - b45b4e506cea "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+    - 3da51fcfa771 "mm/swap: remove unused swap_entry_order()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 2 total, 0 (2) series, 0 non-series commits
   - author/reviewer role stat

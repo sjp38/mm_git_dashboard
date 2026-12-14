@@ -6,17 +6,6 @@
 - mm-hotfixes-unstable: 2 -> 2 commits (no change)
   - series: 1 (2) -> 1 (2) (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
-  - changed commits
-    - series "mm/damon: fix infinite folio walk loops from PHYS_PFN() info loss". (2)
-      - f1d14e5be4d5 "mm/damon/core: use pfns covered physical addresses for eligible_mem_bp (0/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - Link: https://lore.kernel.org/20261209142639.87202-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261209142639.87202-2-sj@kernel.org
-      - ca06d1acbdbf "mm/damon/paddr: return pfns covered address from damon_pa_phys_addr() (1/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - Link: https://patch.msgid.link/20261209142639.87202-3-sj@kernel.org
 - mm-stable: 273 -> 273 commits (no change)
   - series: 43 (188) -> 43 (188) (no change)
     - no role, nobody: 12 -> 12 commits (no change)
@@ -29,65 +18,41 @@
     - maintainer, no role : 39 -> 39 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
     - maintainer, maintainer: 17 -> 17 commits (no change)
-- mm-unstable: 121 -> 121 commits (no change)
-  - series: 13 (104) -> 13 (105)
-    - no role, nobody: 6 -> 5 commits
+- mm-unstable: 121 -> 123 commits
+  - series: 13 (105) -> 13 (105) (no change)
+    - no role, nobody: 5 -> 7 commits
     - no role, no role : 55 -> 55 commits (no change)
-    - no role, reviewer: 16 -> 17 commits
+    - no role, reviewer: 17 -> 17 commits (no change)
     - no role, maintainer: 20 -> 20 commits (no change)
     - maintainer, nobody: 6 -> 6 commits (no change)
     - maintainer, no role : 11 -> 11 commits (no change)
     - maintainer, reviewer: 5 -> 5 commits (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
-  - changed commits
-    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5)
-      - 02b683caebd4 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints (1/5)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "[akpm@linux-foundation.org: mark alloc_tag_is_traced __always_inline also, per Hao Ge]"
-        - added "[akpm@linux-foundation.org: force inline the allocation tracing check]"
-        - added "Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/"
-        - Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/
-        - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
-    - series "mm: Generalize HVO vmemmap population", v2. (7)
-      - 60e1aab1b284 "mm/sparse-vmemmap: use page-table constructors for runtime tables (0/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://lore.kernel.org/20261205032627.4745-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261205032627.4745-2-songmuchun@bytedance.com
-      - 8e1b3c0f10e1 "mm/sparse-vmemmap: align page-table helpers with core MM (1/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://patch.msgid.link/20261205032627.4745-3-songmuchun@bytedance.com
-      - 80220aa4aa94 "mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate (2/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://patch.msgid.link/20261205032627.4745-4-songmuchun@bytedance.com
-      - 9a6ddea9aee3 "mm/sparse-vmemmap: support PMD mappings spanning sections (3/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://patch.msgid.link/20261205032627.4745-5-songmuchun@bytedance.com
-      - 7c7206cd064a "powerpc/mm: remove radix-specific vmemmap PMD overrides (4/7)"
-        - Authored by no role player, reviewed by a reviewer
-        - added "[songmuchun@bytedance.com: fix powerpc by using __pa()]"
-        - added "Link: : https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com"
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: : https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261205032627.4745-6-songmuchun@bytedance.com
-  - dropped commits
-    - series "mm: Generalize HVO vmemmap population", v2. (7)
-      - 085dcd6646f4 "powerpc-mm-remove-radix-specific-vmemmap-pmd-overrides-fix (5/7)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com
-- mm-new: 0 -> 11 commits
-  - series: 0 (0) -> 1 (7)
-    - no role, no role : 0 -> 3 commits
-    - maintainer, nobody: 0 -> 8 commits
   - new commits
+    - 1afb49b34042 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
+    - 3da51fcfa771 "mm/swap: remove unused swap_entry_order()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
+- mm-new: 11 -> 7 commits
+  - series: 1 (7) -> 1 (2)
+    - no role, no role : 3 -> 3 commits (no change)
+    - maintainer, nobody: 8 -> 4 commits
+  - new commits
+    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
+      - bc2fe56fa65b "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
+      - 83e9a5cd7708 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
+    - 0cb0cc796ba7 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+  - dropped commits
     - series "mm/userfaultfd: various fixes". (5)
       - e089c416d252 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
         - Authored by a maintainer, reviewed by nobody
@@ -97,12 +62,6 @@
         - Authored by a maintainer, reviewed by nobody
       - 5f5e18b41a3b "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
         - Authored by a maintainer, reviewed by nobody
-    - c5ab32fa9c0c "mm/zsmalloc: pin the module once its movable_ops are registered"
-      - Authored by a maintainer, reviewed by nobody
-    - 5ce1a4b4e94b "mm/mempolicy: fix MPOL_INTERLEAVE placement of vmalloc() pages"
-      - Authored by a maintainer, reviewed by nobody
-    - d487a430e828 "mm/mempolicy: mbind: don't test pages against a relative nodemask"
-      - Authored by a maintainer, reviewed by nobody
     - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7)
       - 7f35e5e45ab5 "mm/sparse-vmemmap: honor page-table allocation orders (1/7)"
         - Authored by no role player, reviewed by no role player
@@ -116,8 +75,6 @@
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261210115613.2684136-6-hca@linux.ibm.com
         - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
-    - 91c799b464ea "alloc_tag: do not remove /proc/allocinfo with the codetag lock held"
-      - Authored by a maintainer, reviewed by nobody
 - mm-nonmm-stable: 6 -> 6 commits (no change)
   - series: 0 (4) -> 0 (4) (no change)
     - no role, no role : 2 -> 2 commits (no change)

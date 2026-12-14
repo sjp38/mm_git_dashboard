@@ -10,10 +10,16 @@
 - mm-unstable: 1 -> 1 commits (no change)
   - series: 0 (1) -> 0 (1) (no change)
     - no role, no role : 1 -> 1 commits (no change)
-- mm-new: 0 -> 4 commits
-  - series: 0 (0) -> 1 (4)
-    - maintainer, nobody: 0 -> 4 commits
+- mm-new: 4 -> 1 commits
+  - series: 1 (4) -> 0 (1)
+    - no role, no role : 0 -> 1 commits
+    - maintainer, nobody: 4 -> 0 commits
   - new commits
+    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
+      - 83e9a5cd7708 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
+  - dropped commits
     - series "mm/userfaultfd: various fixes". (5)
       - e089c416d252 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
         - Authored by a maintainer, reviewed by nobody

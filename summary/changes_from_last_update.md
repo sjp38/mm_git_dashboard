@@ -7,17 +7,6 @@
 - mm-hotfixes-unstable: 2 -> 2 commits (no change)
   - series: 1 (2) -> 1 (2) (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
-  - changed commits
-    - series "mm/damon: fix infinite folio walk loops from PHYS_PFN() info loss". (2)
-      - f1d14e5be4d5 "mm/damon/core: use pfns covered physical addresses for eligible_mem_bp (0/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - Link: https://lore.kernel.org/20261209142639.87202-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261209142639.87202-2-sj@kernel.org
-      - ca06d1acbdbf "mm/damon/paddr: return pfns covered address from damon_pa_phys_addr() (1/2)"
-        - Authored by a maintainer, reviewed by no role player
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - Link: https://patch.msgid.link/20261209142639.87202-3-sj@kernel.org
 - mm-stable: 468 -> 468 commits (no change)
   - series: 74 (331) -> 74 (331) (no change)
     - no role, nobody: 32 -> 32 commits (no change)
@@ -30,11 +19,11 @@
     - maintainer, no role : 65 -> 65 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
     - maintainer, maintainer: 26 -> 26 commits (no change)
-- mm-unstable: 155 -> 153 commits
+- mm-unstable: 153 -> 155 commits
   - series: 16 (132) -> 16 (132) (no change)
-    - no role, nobody: 10 -> 7 commits
-    - no role, no role : 72 -> 70 commits
-    - no role, reviewer: 19 -> 22 commits
+    - no role, nobody: 7 -> 9 commits
+    - no role, no role : 70 -> 70 commits (no change)
+    - no role, reviewer: 22 -> 22 commits (no change)
     - no role, maintainer: 26 -> 26 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 6 -> 6 commits (no change)
@@ -42,77 +31,33 @@
     - maintainer, reviewer: 6 -> 6 commits (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
   - new commits
-    - 0a053fbd9806 "mips: rename unroll() to avoid a Clang loop pragma collision"
+    - 1afb49b34042 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
       - Authored by no role player, reviewed by nobody
-  - changed commits
-    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5)
-      - 02b683caebd4 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints (1/5)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "[akpm@linux-foundation.org: force inline the allocation tracing check]"
-        - added "[akpm@linux-foundation.org: mark alloc_tag_is_traced __always_inline also, per Hao Ge]"
-        - added "Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/"
-        - Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/
-        - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
-    - series "mm: Generalize HVO vmemmap population", v2. (7)
-      - 60e1aab1b284 "mm/sparse-vmemmap: use page-table constructors for runtime tables (0/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://lore.kernel.org/20261205032627.4745-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261205032627.4745-2-songmuchun@bytedance.com
-      - 8e1b3c0f10e1 "mm/sparse-vmemmap: align page-table helpers with core MM (1/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://patch.msgid.link/20261205032627.4745-3-songmuchun@bytedance.com
-      - 80220aa4aa94 "mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate (2/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://patch.msgid.link/20261205032627.4745-4-songmuchun@bytedance.com
-      - 9a6ddea9aee3 "mm/sparse-vmemmap: support PMD mappings spanning sections (3/7)"
-        - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://patch.msgid.link/20261205032627.4745-5-songmuchun@bytedance.com
-      - 7c7206cd064a "powerpc/mm: remove radix-specific vmemmap PMD overrides (4/7)"
-        - Authored by no role player, reviewed by a reviewer
-        - added "[songmuchun@bytedance.com: fix powerpc by using __pa()]"
-        - added "Link: : https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com"
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: : https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261205032627.4745-6-songmuchun@bytedance.com
-      - 6e56010fd202 "powerpc/mm: reuse generic HVO vmemmap population (6/7)"
-        - Authored by no role player, reviewed by a reviewer
-        - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - dropped "Cc: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-        - Link: https://patch.msgid.link/20261205032627.4745-8-songmuchun@bytedance.com
-    - c19c7d7f4800 "powerpc/mm/radix: map only the requested vmemmap range with base pages"
-      - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Ritesh Harjani (IBM) <ritesh.list@gmail.com>"
-      - added "Acked-by: Muchun Song (ByteDance) <muchun.song@linux.dev>"
-      - added "Cc: <stable@vger.kernel.org>"
-      - dropped "Cc: "Ritesh Harjani (IBM)" <ritesh.list@gmail.com>"
-      - dropped "Cc: Muchun Song <muchun.song@linux.dev>"
-  - dropped commits
-    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5)
-      - 3bafdf2ad6cd "alloc_tag-introduce-ioctls-to-toggle-allocation-tracepoints-fix-fix (2/5)"
-        - Authored by no role player, reviewed by nobody
-      - 03908a9f6747 "alloc_tag: force inline the allocation tracing check (3/5)"
-        - Authored by no role player, reviewed by nobody
-    - series "mm: Generalize HVO vmemmap population", v2. (7)
-      - 085dcd6646f4 "powerpc-mm-remove-radix-specific-vmemmap-pmd-overrides-fix (5/7)"
-        - Authored by no role player, reviewed by nobody
-        - Link: https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com
-- mm-new: 4 -> 20 commits
-  - series: 1 (4) -> 3 (16)
+      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
+    - 3da51fcfa771 "mm/swap: remove unused swap_entry_order()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
+- mm-new: 20 -> 11 commits
+  - series: 3 (16) -> 2 (6)
     - no role, nobody: 4 -> 4 commits (no change)
-    - no role, no role : 0 -> 4 commits
-    - no role, maintainer: 0 -> 1 commits
-    - maintainer, nobody: 0 -> 10 commits
-    - maintainer, no role : 0 -> 1 commits
+    - no role, no role : 4 -> 3 commits
+    - no role, maintainer: 1 -> 0 commits
+    - maintainer, nobody: 10 -> 4 commits
+    - maintainer, no role : 1 -> 0 commits
   - new commits
+    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
+      - bc2fe56fa65b "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
+      - 83e9a5cd7708 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
+    - 0cb0cc796ba7 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+  - dropped commits
     - series "mm/userfaultfd: various fixes". (5)
       - e089c416d252 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
         - Authored by a maintainer, reviewed by nobody
@@ -124,12 +69,6 @@
         - Authored by a maintainer, reviewed by nobody
       - 5f5e18b41a3b "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
         - Authored by a maintainer, reviewed by nobody
-    - c5ab32fa9c0c "mm/zsmalloc: pin the module once its movable_ops are registered"
-      - Authored by a maintainer, reviewed by nobody
-    - 5ce1a4b4e94b "mm/mempolicy: fix MPOL_INTERLEAVE placement of vmalloc() pages"
-      - Authored by a maintainer, reviewed by nobody
-    - d487a430e828 "mm/mempolicy: mbind: don't test pages against a relative nodemask"
-      - Authored by a maintainer, reviewed by nobody
     - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7)
       - 4ff8df27a846 "mm: make page-table allocation orders generally available (0/7)"
         - Authored by no role player, reviewed by no role player
@@ -163,59 +102,39 @@
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261210115613.2684136-8-hca@linux.ibm.com
         - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
-    - 91c799b464ea "alloc_tag: do not remove /proc/allocinfo with the codetag lock held"
-      - Authored by a maintainer, reviewed by nobody
-- mm-nonmm-stable: 201 -> 198 commits
-  - series: 24 (110) -> 23 (108)
-    - no role, nobody: 66 -> 64 commits
+- mm-nonmm-stable: 198 -> 198 commits (no change)
+  - series: 23 (108) -> 23 (108) (no change)
+    - no role, nobody: 64 -> 64 commits (no change)
     - no role, no role : 52 -> 52 commits (no change)
     - no role, reviewer: 9 -> 9 commits (no change)
-    - no role, maintainer: 21 -> 20 commits
+    - no role, maintainer: 20 -> 20 commits (no change)
     - reviewer, nobody: 4 -> 4 commits (no change)
     - reviewer, no role : 1 -> 1 commits (no change)
     - reviewer, maintainer: 2 -> 2 commits (no change)
     - maintainer, nobody: 46 -> 46 commits (no change)
-  - dropped commits
+- mm-nonmm-unstable: 47 -> 49 commits
+  - series: 2 (25) -> 3 (27)
+    - no role, nobody: 10 -> 11 commits
+    - no role, no role : 6 -> 7 commits
+    - no role, maintainer: 7 -> 7 commits (no change)
+    - maintainer, nobody: 23 -> 23 commits (no change)
+    - maintainer, maintainer: 1 -> 1 commits (no change)
+  - new commits
     - series "objpool: fix nested pushes from NMI context". (2)
-      - 99df82fd2870 "objpool: keep objpool_push() correct when a push from NMI nests in it (0/2)"
-        - Authored by no role player, reviewed by nobody
+      - e5c427265382 "objpool: keep objpool_push() correct when a push from NMI nests in it (0/2)"
+        - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20260928084125.67104-1-jain.sm@gmail.com
         - Link: https://patch.msgid.link/20260928084125.67104-2-jain.sm@gmail.com
         - Link: https://lore.kernel.org/all/20231012230237.45726dfad125cf0e8d00ba53@kernel.org/ [1]
         - Link: : https://lore.kernel.org/20261208204103.617761328555faf7c9784883@linux-foundation.org
-- mm-nonmm-unstable: 43 -> 47 commits
-  - series: 2 (25) -> 2 (25) (no change)
-    - no role, nobody: 7 -> 10 commits
-    - no role, no role : 6 -> 6 commits (no change)
-    - no role, maintainer: 6 -> 7 commits
-    - maintainer, nobody: 23 -> 23 commits (no change)
-    - maintainer, maintainer: 1 -> 1 commits (no change)
-  - new commits
-    - f35e92bd987e "selftests/ipc: use IPC_STAT to get queue information"
+    - 7ebbe1e104b9 "mailmap: add entry for Javier Carrasco"
       - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261101194814.188536-1-asiyee994@gmail.com
-      - Link: : https://lore.kernel.org/0e376ae141a7b8308af63f7c4e3bbdf3.ndokutovich@gmail.com
-    - 9a30e72655c7 "kernfs: clear SB_POSIXACL on new superblocks"
-      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213-mailmap_entry-v1-1-96703f197c63@gmail.com
   - changed commits
-    - 1e8b01b12eed "objpool: fix missing acquire when reading slot->last"
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-nonmm-stable -> mm-nonmm-unstable
-      - Link: https://patch.msgid.link/20261128124922.3900189-1-hanguidong02@gmail.com
-    - b1eeb6490e02 "lib/tests: add KUnit test for nested objpool pushes"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-nonmm-stable -> mm-nonmm-unstable
-      - added "Link: https://patch.msgid.link/11c3ffcb95c54bd7a67b19d3f0ae678e.2@linux-foundation.org"
-      - added "Link: https://lore.kernel.org/20260928084125.67104-3-jain.sm@gmail.com"
-      - dropped "[akpm@linux-foundation.org: pick CPUs before checking there are two of them]"
-      - dropped "Link: : https://lore.kernel.org/20261208204103.617761328555faf7c9784883@linux-foundation.org"
-      - dropped "Link: https://patch.msgid.link/20260928084125.67104-3-jain.sm@gmail.com"
-      - dropped "Link: : https://lore.kernel.org/sashiko-outbox-258055@kernel.org [1]"
-      - dropped "Link: : https://lore.kernel.org/20260928085435.6D9E61F00893@smtp.kernel.org [1]"
-      - dropped "Tested-by: Andrew Morton <akpm@linux-foundation.org>"
-      - Link: https://patch.msgid.link/11c3ffcb95c54bd7a67b19d3f0ae678e.2@linux-foundation.org
-      - Link: https://lore.kernel.org/20260928084125.67104-3-jain.sm@gmail.com
-    - f29e567e83c3 "selftests: uevent filtering: don't shrink the socket buffer"
-      - Authored by no role player, reviewed by nobody
-      - dropped "Cc: Maximilian Heyne <mheyne@amazon.de>"
-      - Link: https://patch.msgid.link/20260619-get-swam-a1cd4cca@mheyne-amazon
+    - series "objpool: fix nested pushes from NMI context". (2)
+      - e795896c9992 "lib/tests: add KUnit test for nested objpool pushes (1/2)"
+        - Authored by no role player, reviewed by nobody
+        - added "Link: https://lore.kernel.org/20260928085435.6D9E61F00893@smtp.kernel.org [1]"
+        - Link: https://patch.msgid.link/11c3ffcb95c54bd7a67b19d3f0ae678e.2@linux-foundation.org
+        - Link: https://lore.kernel.org/20260928085435.6D9E61F00893@smtp.kernel.org [1]
+        - Link: https://lore.kernel.org/20260928084125.67104-3-jain.sm@gmail.com

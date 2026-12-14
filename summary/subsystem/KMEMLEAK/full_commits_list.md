@@ -16,16 +16,16 @@
     - maintainer, nobody: 3 commits
   - full commits list
     - series "mm: kmemleak: fix the disable-time cleanup races". (3 commits)
-      - 2a0f03df214d "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup" (0/3)
+      - c74e0d724a93 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup" (0/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
         - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
         - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
         - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
-      - 1a143902d4fb "mm: kmemleak: do not hex dump objects once free tracking has stopped" (1/3)
+      - db7b4b1f4dde "mm: kmemleak: do not hex dump objects once free tracking has stopped" (1/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
-      - 0e2eb42d47ce "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
+      - 772c16b08329 "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

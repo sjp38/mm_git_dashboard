@@ -8,10 +8,10 @@
     - no role, maintainer: 1 -> 1 commits (no change)
 - mm-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-new: 0 -> 1 commits
-  - series: 0 (0) -> 0 (1)
-    - no role, no role : 0 -> 1 commits
-  - new commits
+- mm-new: 1 -> 0 commits
+  - series: 0 (1) -> 0 (0)
+    - no role, no role : 1 -> 0 commits
+  - dropped commits
     - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7)
       - c88f01d8338c "mm/kasan: honor page-table allocation orders (2/7)"
         - Authored by no role player, reviewed by no role player

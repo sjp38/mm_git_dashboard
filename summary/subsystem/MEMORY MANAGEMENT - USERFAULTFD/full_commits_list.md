@@ -72,21 +72,15 @@
   - author/reviewer role stat
     - no role, no role : 1 commits
   - full commits list
-      - f82b4696943f "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+      - 460b29e9963b "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
-- mm-new: 4 total, 1 (4) series, 0 non-series commits
+- mm-new: 1 total, 0 (1) series, 0 non-series commits
   - author/reviewer role stat
-    - maintainer, nobody: 4 commits
+    - no role, no role : 1 commits
   - full commits list
-    - series "mm/userfaultfd: various fixes". (5 commits)
-      - e089c416d252 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
-        - Authored by a maintainer, reviewed by nobody
-      - 0d7944fbd669 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
-        - Authored by a maintainer, reviewed by nobody
-      - 5aba97c26272 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
-        - Authored by a maintainer, reviewed by nobody
-      - 5f5e18b41a3b "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (4/5)
-        - Authored by a maintainer, reviewed by nobody
+      - 83e9a5cd7708 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE" (1/2)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits
