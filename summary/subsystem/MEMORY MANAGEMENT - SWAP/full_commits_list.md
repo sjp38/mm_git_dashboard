@@ -47,16 +47,16 @@
     - maintainer, no role : 1 commits
     - maintainer, maintainer: 2 commits
   - full commits list
-      - f750c30124b0 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - 79dc1de86b5b "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-    - f6191df56679 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - 7446985b6a91 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - b45b4e506cea "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 5ab57f7604ee "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - 3da51fcfa771 "mm/swap: remove unused swap_entry_order()"
+    - 1162da2ca9bf "mm/swap: remove unused swap_entry_order()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

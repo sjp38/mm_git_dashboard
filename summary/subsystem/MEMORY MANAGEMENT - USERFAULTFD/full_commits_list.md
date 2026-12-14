@@ -68,19 +68,28 @@
       - 0d6153c3e4af "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
-- mm-unstable: 1 total, 0 (1) series, 0 non-series commits
+- mm-unstable: 2 total, 0 (2) series, 0 non-series commits
   - author/reviewer role stat
-    - no role, no role : 1 commits
+    - no role, no role : 2 commits
   - full commits list
-      - 460b29e9963b "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+      - e5bb4003e8ed "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
-- mm-new: 1 total, 0 (1) series, 0 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 1 commits
-  - full commits list
-      - 83e9a5cd7708 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE" (1/2)
+      - 848003042a02 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
+- mm-new: 4 total, 1 (4) series, 0 non-series commits
+  - author/reviewer role stat
+    - maintainer, no role : 4 commits
+  - full commits list
+    - series "mm/userfaultfd: various fixes". (5 commits)
+      - ce37fc5584c8 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
+        - Authored by a maintainer, reviewed by no role player
+      - 1634283a1a09 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
+        - Authored by a maintainer, reviewed by no role player
+      - 2571c66b13b9 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
+        - Authored by a maintainer, reviewed by no role player
+      - 99ffc666d238 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (4/5)
+        - Authored by a maintainer, reviewed by no role player
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

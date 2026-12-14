@@ -7,21 +7,25 @@
 - mm-stable: 10 -> 10 commits (no change)
   - series: 1 (9) -> 1 (9) (no change)
     - no role, no role : 10 -> 10 commits (no change)
-- mm-unstable: 1 -> 2 commits
+- mm-unstable: 2 -> 3 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 1 -> 2 commits
-  - new commits
-    - 1afb49b34042 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
-- mm-new: 0 -> 1 commits
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 1 commits
-  - new commits
-    - 0cb0cc796ba7 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+    - no role, nobody: 2 -> 1 commits
+    - no role, no role : 0 -> 2 commits
+  - changed commits
+    - 937ada45e554 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
       - Authored by no role player, reviewed by no role player
+      - added "Reviewed-by: Hao Ge <hao.ge@linux.dev>"
+      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
+      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
+      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
+    - 947baf36adcf "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-new -> mm-unstable
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+- mm-new: 1 -> 0 commits
+  - series: 0 (0) -> 0 (0) (no change)
+    - no role, no role : 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

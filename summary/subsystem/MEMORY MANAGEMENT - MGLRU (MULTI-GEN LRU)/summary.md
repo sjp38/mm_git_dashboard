@@ -7,11 +7,11 @@
     - no role, reviewer: 6 commits
     - no role, maintainer: 4 commits
     - reviewer, nobody: 1 commits
-- mm-unstable: 50 total, 4 (45) series, 5 non-series commits
+- mm-unstable: 53 total, 4 (45) series, 8 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 1 commits
+    - no role, nobody: 2 commits
     - no role, no role : 6 commits
-    - no role, reviewer: 15 commits
+    - no role, reviewer: 17 commits
     - no role, maintainer: 8 commits
     - reviewer, nobody: 1 commits
     - maintainer, nobody: 2 commits

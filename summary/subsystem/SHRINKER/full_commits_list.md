@@ -40,7 +40,7 @@
   - author/reviewer role stat
     - no role, reviewer: 1 commits
   - full commits list
-      - d1575c0077b9 "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
+      - be35f3cb8dc5 "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-3-ridong.chen@linux.dev
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

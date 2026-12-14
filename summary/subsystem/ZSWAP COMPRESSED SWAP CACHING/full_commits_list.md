@@ -55,10 +55,10 @@
   - author/reviewer role stat
     - maintainer, maintainer: 2 commits
   - full commits list
-    - f6191df56679 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - 7446985b6a91 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - b45b4e506cea "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 5ab57f7604ee "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

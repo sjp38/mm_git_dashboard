@@ -10,27 +10,27 @@
     - no role, reviewer: 2 -> 2 commits (no change)
     - no role, maintainer: 6 -> 6 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-- mm-unstable: 14 -> 14 commits (no change)
-  - series: 1 (13) -> 1 (13) (no change)
-    - no role, no role : 5 -> 5 commits (no change)
-    - no role, reviewer: 2 -> 2 commits (no change)
+- mm-unstable: 14 -> 16 commits
+  - series: 1 (13) -> 2 (14)
+    - no role, no role : 5 -> 6 commits
+    - no role, reviewer: 2 -> 3 commits
     - no role, maintainer: 2 -> 2 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, reviewer: 2 -> 2 commits (no change)
-- mm-new: 1 -> 0 commits
-  - series: 1 (1) -> 0 (0)
-    - no role, no role : 1 -> 0 commits
-  - dropped commits
-    - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7)
-      - 4ff8df27a846 "mm: make page-table allocation orders generally available (0/7)"
+  - new commits
+    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
+      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
+      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
+    - series "mm: Vmemmap optimization documentation updates", v2. (3)
+      - 89d6275c84ce "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261210115613.2684136-1-hca@linux.ibm.com
-        - Link: https://patch.msgid.link/20261210115613.2684136-2-hca@linux.ibm.com
-        - Link: https://lore.kernel.org/all/20261207150127.1701117-11-hca@linux.ibm.com/ [1]
-        - Link: https://lore.kernel.org/all/20261210055409.21985-1-songmuchun@bytedance.com [2]
-        - Link: https://lore.kernel.org/all/20261208133219.1559914-1-hca@linux.ibm.com/ [3]
-        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
+        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
+- mm-new: 0 -> 0 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

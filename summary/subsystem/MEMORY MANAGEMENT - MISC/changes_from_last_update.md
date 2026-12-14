@@ -12,22 +12,41 @@
     - maintainer, nobody: 4 -> 4 commits (no change)
     - maintainer, no role : 10 -> 10 commits (no change)
     - maintainer, maintainer: 11 -> 11 commits (no change)
-- mm-unstable: 7 -> 7 commits (no change)
-  - series: 1 (4) -> 1 (4) (no change)
+- mm-unstable: 7 -> 11 commits
+  - series: 1 (4) -> 2 (7)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 1 -> 1 commits (no change)
+    - no role, no role : 1 -> 5 commits
     - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 2 -> 2 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-- mm-new: 5 -> 4 commits
-  - series: 1 (5) -> 1 (4)
-    - no role, nobody: 4 -> 4 commits (no change)
-    - maintainer, nobody: 1 -> 0 commits
-  - dropped commits
+  - new commits
+    - 9b9b81bc6d99 "mm/early_ioremap: remove unnecessary KERN_WARNING"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261214021320.315-1-adrianhuang0701@gmail.com
+    - series "mm: Vmemmap optimization documentation updates", v2. (3)
+      - 89d6275c84ce "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
+      - 5c20242ffca9 "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document (1/3)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261213085404.18807-3-songmuchun@bytedance.com
+      - 2fbb770f2e5b "Documentation/mm: generalize vmemmap optimization documentation (2/3)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
+- mm-new: 4 -> 6 commits
+  - series: 1 (4) -> 1 (5)
+    - no role, nobody: 4 -> 5 commits
+    - maintainer, no role : 0 -> 1 commits
+  - new commits
     - series "mm/userfaultfd: various fixes". (5)
-      - 4f979109d7dc "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (3/5)"
-        - Authored by a maintainer, reviewed by nobody
+      - a95e61e62d30 "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (3/5)"
+        - Authored by a maintainer, reviewed by no role player
+    - 4fc3951ad1cc "tools/mm/thp_swap_allocator_test: Also print swapin counters"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
+      - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

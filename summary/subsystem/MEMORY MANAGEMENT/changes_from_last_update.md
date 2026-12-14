@@ -18,63 +18,102 @@
     - maintainer, no role : 39 -> 39 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
     - maintainer, maintainer: 17 -> 17 commits (no change)
-- mm-unstable: 121 -> 123 commits
-  - series: 13 (105) -> 13 (105) (no change)
-    - no role, nobody: 5 -> 7 commits
-    - no role, no role : 55 -> 55 commits (no change)
-    - no role, reviewer: 17 -> 17 commits (no change)
+- mm-unstable: 123 -> 134 commits
+  - series: 13 (105) -> 15 (109)
+    - no role, nobody: 7 -> 8 commits
+    - no role, no role : 55 -> 62 commits
+    - no role, reviewer: 17 -> 19 commits
     - no role, maintainer: 20 -> 20 commits (no change)
-    - maintainer, nobody: 6 -> 6 commits (no change)
+    - maintainer, nobody: 6 -> 5 commits
     - maintainer, no role : 11 -> 11 commits (no change)
-    - maintainer, reviewer: 5 -> 5 commits (no change)
-    - maintainer, maintainer: 2 -> 2 commits (no change)
+    - maintainer, reviewer: 5 -> 6 commits
+    - maintainer, maintainer: 2 -> 3 commits
   - new commits
-    - 1afb49b34042 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
+    - 98ba4f83148c "percpu: add kernel-doc summary for pcpu_block_refresh_hint()"
       - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
-    - 3da51fcfa771 "mm/swap: remove unused swap_entry_order()"
+      - Link: https://patch.msgid.link/20261212201547.38-1-ndokutovich@gmail.com
+    - 9b9b81bc6d99 "mm/early_ioremap: remove unnecessary KERN_WARNING"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261214021320.315-1-adrianhuang0701@gmail.com
+    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
+      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
+      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
+    - 92076154ee0a "mm/mglru: allow drained aging at extreme swappiness under higher pressure"
       - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
-- mm-new: 11 -> 7 commits
-  - series: 1 (7) -> 1 (2)
-    - no role, no role : 3 -> 3 commits (no change)
-    - maintainer, nobody: 8 -> 4 commits
-  - new commits
-    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
-      - bc2fe56fa65b "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+      - Link: https://patch.msgid.link/20261214073223.78788-1-baohua@kernel.org
+    - series "mm: Vmemmap optimization documentation updates", v2. (3)
+      - 89d6275c84ce "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
         - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
+      - 2fbb770f2e5b "Documentation/mm: generalize vmemmap optimization documentation (2/3)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
+    - eeb21d22a3e1 "mm/mglru: reset the Bloom filter under mm_list->lock to avoid a memory leak"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261212091933.58467-1-baohua@kernel.org
+  - changed commits
+    - series "alloc_tag: fixes for module tag area handling and the show_mem() report", v3. (3)
+      - e26cde6321a5 "mm/show_mem: avoid unsafe locking when reporting allocation profiling (2/3)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - added "Reviewed-by: Hao Ge <hao.ge@linux.dev>"
+        - dropped "Cc: Hao Ge <hao.ge@linux.dev>"
+        - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
+    - 937ada45e554 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
+      - Authored by no role player, reviewed by no role player
+      - added "Reviewed-by: Hao Ge <hao.ge@linux.dev>"
+      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
+      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
+      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
+    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
+      - 23cc36d5824d "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
         - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
-      - 83e9a5cd7708 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
+      - 848003042a02 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
         - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
-    - 0cb0cc796ba7 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+    - c4e933ec4f2a "mm/zsmalloc: pin the module once its movable_ops are registered"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-new -> mm-unstable
+      - added "Reviewed-by: Sergey Senozhatsky <senozhatsky@chromium.org>"
+      - dropped "Cc: Sergey Senozhatsky <senozhatsky@chromium.org>"
+    - 947baf36adcf "mm/vmalloc: acquire init_mm write lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
+      - branch: mm-new -> mm-unstable
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-  - dropped commits
+- mm-new: 7 -> 5 commits
+  - series: 1 (2) -> 1 (4)
+    - no role, nobody: 0 -> 1 commits
+    - no role, no role : 3 -> 0 commits
+    - maintainer, nobody: 4 -> 0 commits
+    - maintainer, no role : 0 -> 4 commits
+  - new commits
     - series "mm/userfaultfd: various fixes". (5)
-      - e089c416d252 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
-        - Authored by a maintainer, reviewed by nobody
-      - 0d7944fbd669 "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
-        - Authored by a maintainer, reviewed by nobody
-      - 5aba97c26272 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
-        - Authored by a maintainer, reviewed by nobody
-      - 5f5e18b41a3b "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
-        - Authored by a maintainer, reviewed by nobody
-    - series "mm/hugetlb_vmemmap: Add page table update hooks and re-enable HVO on s390", v2. (7)
-      - 7f35e5e45ab5 "mm/sparse-vmemmap: honor page-table allocation orders (1/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261210115613.2684136-3-hca@linux.ibm.com
-        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
-      - c88f01d8338c "mm/kasan: honor page-table allocation orders (2/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261210115613.2684136-4-hca@linux.ibm.com
-        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
-      - 3ddff56791fb "mm/hugetlb_vmemmap: add hooks for live kernel page table replacements (4/7)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261210115613.2684136-6-hca@linux.ibm.com
-        - Link: : https://lore.kernel.org/ca8e0c31-6035-465c-b7d0-a4b770cc5b1b@linux.dev
+      - ce37fc5584c8 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
+        - Authored by a maintainer, reviewed by no role player
+      - 1634283a1a09 "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
+        - Authored by a maintainer, reviewed by no role player
+      - 2571c66b13b9 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
+        - Authored by a maintainer, reviewed by no role player
+      - 99ffc666d238 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
+        - Authored by a maintainer, reviewed by no role player
+    - 4fc3951ad1cc "tools/mm/thp_swap_allocator_test: Also print swapin counters"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
+      - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
+  - dropped commits
+    - 042cd4bfedf3 "mm/mempolicy: fix MPOL_INTERLEAVE placement of vmalloc() pages"
+      - Authored by a maintainer, reviewed by nobody
+    - b91c01df50db "mm/mempolicy: mbind: don't test pages against a relative nodemask"
+      - Authored by a maintainer, reviewed by nobody
+    - 2a1bf643e45a "alloc_tag: do not remove /proc/allocinfo with the codetag lock held"
+      - Authored by a maintainer, reviewed by nobody
 - mm-nonmm-stable: 6 -> 6 commits (no change)
   - series: 0 (4) -> 0 (4) (no change)
     - no role, no role : 2 -> 2 commits (no change)

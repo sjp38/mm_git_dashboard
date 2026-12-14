@@ -9,16 +9,28 @@
     - no role, reviewer: 6 -> 6 commits (no change)
     - no role, maintainer: 4 -> 4 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
-- mm-unstable: 50 -> 50 commits (no change)
+- mm-unstable: 50 -> 53 commits
   - series: 4 (45) -> 4 (45) (no change)
-    - no role, nobody: 1 -> 1 commits (no change)
+    - no role, nobody: 1 -> 2 commits
     - no role, no role : 6 -> 6 commits (no change)
-    - no role, reviewer: 15 -> 15 commits (no change)
+    - no role, reviewer: 15 -> 17 commits
     - no role, maintainer: 8 -> 8 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 2 -> 2 commits (no change)
     - maintainer, no role : 13 -> 13 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
+  - new commits
+    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
+      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
+      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
+    - 92076154ee0a "mm/mglru: allow drained aging at extreme swappiness under higher pressure"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214073223.78788-1-baohua@kernel.org
+    - eeb21d22a3e1 "mm/mglru: reset the Bloom filter under mm_list->lock to avoid a memory leak"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261212091933.58467-1-baohua@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

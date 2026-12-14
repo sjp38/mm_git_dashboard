@@ -7,28 +7,29 @@
   - series: 4 (9) -> 4 (9) (no change)
     - no role, no role : 14 -> 14 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-- mm-unstable: 1 -> 1 commits (no change)
-  - series: 0 (1) -> 0 (1) (no change)
-    - no role, no role : 1 -> 1 commits (no change)
-- mm-new: 4 -> 1 commits
-  - series: 1 (4) -> 0 (1)
-    - no role, no role : 0 -> 1 commits
-    - maintainer, nobody: 4 -> 0 commits
-  - new commits
+- mm-unstable: 1 -> 2 commits
+  - series: 0 (1) -> 0 (2)
+    - no role, no role : 1 -> 2 commits
+  - changed commits
     - series "userfaultfd: UFFDIO_MOVE fixes". (2)
-      - 83e9a5cd7708 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
+      - 848003042a02 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
         - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
-  - dropped commits
+- mm-new: 1 -> 4 commits
+  - series: 0 (1) -> 1 (4)
+    - no role, no role : 1 -> 0 commits
+    - maintainer, no role : 0 -> 4 commits
+  - new commits
     - series "mm/userfaultfd: various fixes". (5)
-      - e089c416d252 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
-        - Authored by a maintainer, reviewed by nobody
-      - 0d7944fbd669 "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
-        - Authored by a maintainer, reviewed by nobody
-      - 5aba97c26272 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
-        - Authored by a maintainer, reviewed by nobody
-      - 5f5e18b41a3b "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
-        - Authored by a maintainer, reviewed by nobody
+      - ce37fc5584c8 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
+        - Authored by a maintainer, reviewed by no role player
+      - 1634283a1a09 "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
+        - Authored by a maintainer, reviewed by no role player
+      - 2571c66b13b9 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
+        - Authored by a maintainer, reviewed by no role player
+      - 99ffc666d238 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
+        - Authored by a maintainer, reviewed by no role player
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

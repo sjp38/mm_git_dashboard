@@ -8,15 +8,11 @@
     - no role, reviewer: 4 -> 4 commits (no change)
     - no role, maintainer: 2 -> 2 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
-- mm-unstable: 3 -> 4 commits
+- mm-unstable: 4 -> 4 commits (no change)
   - series: 0 (1) -> 0 (1) (no change)
-    - no role, nobody: 0 -> 1 commits
+    - no role, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
-  - new commits
-    - 3da51fcfa771 "mm/swap: remove unused swap_entry_order()"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 2 -> 2 commits (no change)

@@ -9,21 +9,22 @@
     - no role, no role : 8 -> 8 commits (no change)
     - no role, reviewer: 2 -> 2 commits (no change)
     - no role, maintainer: 4 -> 4 commits (no change)
-- mm-unstable: 4 -> 4 commits (no change)
-  - series: 0 (4) -> 0 (4) (no change)
-    - no role, no role : 1 -> 1 commits (no change)
+- mm-unstable: 4 -> 5 commits
+  - series: 0 (4) -> 1 (5)
+    - no role, no role : 1 -> 2 commits
     - no role, reviewer: 1 -> 1 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
-- mm-new: 0 -> 1 commits
-  - series: 0 (0) -> 1 (1)
-    - no role, no role : 0 -> 1 commits
-  - new commits
+  - changed commits
     - series "userfaultfd: UFFDIO_MOVE fixes". (2)
-      - bc2fe56fa65b "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+      - 23cc36d5824d "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
         - Authored by no role player, reviewed by no role player
+        - branch: mm-new -> mm-unstable
         - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
+- mm-new: 1 -> 0 commits
+  - series: 1 (1) -> 0 (0)
+    - no role, no role : 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)
