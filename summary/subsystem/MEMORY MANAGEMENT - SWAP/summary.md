@@ -6,9 +6,10 @@
     - no role, reviewer: 4 commits
     - no role, maintainer: 2 commits
     - reviewer, maintainer: 3 commits
-- mm-unstable: 4 total, 0 (1) series, 3 non-series commits
+- mm-unstable: 5 total, 0 (1) series, 4 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
+    - no role, reviewer: 1 commits
     - maintainer, no role : 1 commits
     - maintainer, maintainer: 2 commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

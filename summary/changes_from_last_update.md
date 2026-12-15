@@ -10,8 +10,8 @@
 - mm-stable: 468 -> 468 commits (no change)
   - series: 74 (331) -> 74 (331) (no change)
     - no role, nobody: 32 -> 32 commits (no change)
-    - no role, no role : 163 -> 163 commits (no change)
-    - no role, reviewer: 21 -> 21 commits (no change)
+    - no role, no role : 163 -> 164 commits
+    - no role, reviewer: 21 -> 20 commits
     - no role, maintainer: 116 -> 116 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
@@ -19,124 +19,423 @@
     - maintainer, no role : 65 -> 65 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
     - maintainer, maintainer: 26 -> 26 commits (no change)
-- mm-unstable: 155 -> 167 commits
-  - series: 16 (132) -> 18 (137)
-    - no role, nobody: 9 -> 10 commits
-    - no role, no role : 70 -> 78 commits
-    - no role, reviewer: 22 -> 24 commits
-    - no role, maintainer: 26 -> 26 commits (no change)
+- mm-unstable: 167 -> 196 commits
+  - series: 18 (137) -> 20 (155)
+    - no role, nobody: 10 -> 17 commits
+    - no role, no role : 78 -> 92 commits
+    - no role, reviewer: 24 -> 25 commits
+    - no role, maintainer: 26 -> 28 commits
     - reviewer, nobody: 1 -> 1 commits (no change)
-    - maintainer, nobody: 6 -> 5 commits
-    - maintainer, no role : 13 -> 13 commits (no change)
-    - maintainer, reviewer: 6 -> 7 commits
-    - maintainer, maintainer: 2 -> 3 commits
+    - maintainer, nobody: 5 -> 5 commits (no change)
+    - maintainer, no role : 13 -> 18 commits
+    - maintainer, reviewer: 7 -> 7 commits (no change)
+    - maintainer, maintainer: 3 -> 3 commits (no change)
   - new commits
-    - 98ba4f83148c "percpu: add kernel-doc summary for pcpu_block_refresh_hint()"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261212201547.38-1-ndokutovich@gmail.com
-    - 9b9b81bc6d99 "mm/early_ioremap: remove unnecessary KERN_WARNING"
+    - aad291ff3581 "mailmap: map old mail addresses of active MM contributors"
       - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261214021320.315-1-adrianhuang0701@gmail.com
-    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
-      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
-      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
-    - 92076154ee0a "mm/mglru: allow drained aging at extreme swappiness under higher pressure"
+      - Link: https://patch.msgid.link/20261212-b4-mailmap_mm-v1-1-b055c6e0c1c3@kernel.org
+    - 7f6dee159a43 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
       - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261214073223.78788-1-baohua@kernel.org
-    - series "mm: Vmemmap optimization documentation updates", v2. (3)
-      - 89d6275c84ce "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
+      - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+    - db7da7c4a925 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261214200839.47372-1-baohua@kernel.org
+    - f2f00a12fd1f "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
+    - a5cffe333a92 "mm/swap: update stale comments in get_swap_device()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
+    - 103aaba3bef3 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/801e4a5faf956d31f851f91f11804f0f85534c93.1797189982.git.chris@chrisdown.name
+    - 4506117f0962 "mm/mglru: account refaults regardless of the evicting memcg"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261211073611.3162162-1-ridong.chen@linux.dev
+      - Link: : https://lore.kernel.org/20261214041540.81329-2-lianux.mm@gmail.com
+    - f666df99ca06 "kasan: fix resampling of mempool page unpoisoning"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261201-fix-mempool-resample-v1-1-79bdf0278f68@google.com
+    - 6ceff16552b1 "mm/hugetlb_vmemmap: disable HVO with KMSAN"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261213104508.883929-1-songmuchun@bytedance.com
+    - 35d70208366d "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261214134257.37706-1-mhocko@kernel.org
+    - 183fc1e0e011 "MAINTAINERS: add tree for execmem, secretmem and userfaultfd"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261214-weirdos-v1-1-699b26b65b3f@kernel.org
+    - series "MAINTAINERS: remove inactive mm maintainers and reviewers", v2. (13)
+      - 26329e06ed31 "MAINTAINERS: remove inactive per-cpu maintainers (0/13)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261214-cleanup-inactive-mm-maintainers-v2-0-01225afefe67@kernel.org
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-1-01225afefe67@kernel.org
+      - 54e36fbcf983 "MAINTAINERS: remove inactive memory failure reviewer (1/13)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-2-01225afefe67@kernel.org
+      - eb326bb6ce67 "MAINTAINERS: remove inactive GUP reviewers (2/13)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-3-01225afefe67@kernel.org
+      - e1efeec67064 "MAINTAINERS: remove inactive migration reviewers (3/13)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-      - 5c20242ffca9 "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document (1/3)"
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-4-01225afefe67@kernel.org
+      - a22698600ed6 "MAINTAINERS: remove inactive MGLRU reviewers (4/13)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261213085404.18807-3-songmuchun@bytedance.com
-      - 2fbb770f2e5b "Documentation/mm: generalize vmemmap optimization documentation (2/3)"
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-5-01225afefe67@kernel.org
+      - db65b39c53e0 "MAINTAINERS: remove inactive swap reviewer (5/13)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-6-01225afefe67@kernel.org
+      - 26ba274640b6 "MAINTAINERS: remove inactive KSM reviewer (6/13)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-7-01225afefe67@kernel.org
+      - e039eea2e214 "MAINTAINERS: remove inactive slab reviewers (7/13)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-8-01225afefe67@kernel.org
+      - 7b066dd7f988 "MAINTAINERS: remove inactive zswap reviewer (8/13)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-9-01225afefe67@kernel.org
+      - 9261404e9a5a "MAINTAINERS: remove inactive KHO reviewer (9/13)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-10-01225afefe67@kernel.org
+      - 17f937bc321b "MAINTAINERS: remove inactive THP reviewers (10/13)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-11-01225afefe67@kernel.org
+      - 2fab93e357f7 "MAINTAINERS: remove inactive VMA reviewers (11/13)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-12-01225afefe67@kernel.org
+      - f55e371bfd6d "MAINTAINERS: remove inactive rmap reviewer (12/13)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261214-cleanup-inactive-mm-maintainers-v2-13-01225afefe67@kernel.org
+    - 4eae942d6b6f "mm/vmemmap-optimization: remove the single replacement page assumption"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214095354.4174174-1-songmuchun@bytedance.com
+    - a863fa1cb97f "mm: zswap: avoid OOM kills during zswap writeback"
+      - Authored by a maintainer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261209194716.661271-1-yosry@kernel.org
+  - changed commits
+    - 28fddb4cc50f "mips: rename unroll() to avoid a Clang loop pragma collision"
+      - Authored by no role player, reviewed by no role player
+      - added "Reviewed-by: Lorenzo Stoakes (ARM) <ljs@kernel.org>"
+      - dropped "Cc: Lorenzo Stoakes (ARM) <ljs@kernel.org>"
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - 24e010c326cb "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it (8/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Oscar Salvador (SUSE) <osalvador@kernel.org>"
+        - dropped "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-10-c58829b0625c@kernel.org
+      - 54ac306d380b "hugetlbfs: don't zero poisoned pages in a hole punch (12/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Oscar Salvador (SUSE) <osalvador@kernel.org>"
+        - dropped "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-14-c58829b0625c@kernel.org
+      - 03c11814ebfc "hugetlbfs: fix deadlock between hole punching and memory failure (13/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Acked-by: Oscar Salvador (SUSE) <osalvador@kernel.org>"
+        - dropped "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
+    - 669a042484a1 "mm: make mm_count an atomic_long_t"
+      - Authored by no role player, reviewed by a reviewer
+      - added "Reviewed-by: Lorenzo Stoakes (ARM) <ljs@kernel.org>"
+      - dropped "Cc: Lorenzo Stoakes <ljs@kernel.org>"
+      - Link: https://patch.msgid.link/20261209214808.21440-1-mason@kernel.org
+    - c4215c78ac02 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
+      - Authored by no role player, reviewed by no role player
+      - added "Closes: https://sashiko.dev/#/bug/linux-a99dfd25-ba6c-40a4-94db-2046a2d97d70"
+      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
+    - b9f0eee0ec2e "mm/early_ioremap: remove unnecessary KERN_WARNING"
+      - Authored by no role player, reviewed by no role player
+      - added "Reviewed-by: David Hildenbrand (Arm) <david@kernel.org>"
+      - dropped "Cc: David Hildenbrand <david@kernel.org>"
+      - Link: https://patch.msgid.link/20261214021320.315-1-adrianhuang0701@gmail.com
+    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
+      - 8579be46418a "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name"
+        - added "Reviewed-by: David Hildenbrand (Arm) <david@kernel.org>"
+        - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
+        - added "Tested-by: Chris Down <chris@chrisdown.name>"
+        - dropped "Cc: David Hildenbrand <david@kernel.org>"
+        - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
+        - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
+      - 417710cdf67b "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
+        - Authored by no role player, reviewed by no role player
+        - added "Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name"
+        - added "Reviewed-by: David Hildenbrand (Arm) <david@kernel.org>"
+        - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
+        - added "Tested-by: Chris Down <chris@chrisdown.name>"
+        - dropped "Cc: David Hildenbrand <david@kernel.org>"
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
+        - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
+    - 187ac67229d6 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+      - Authored by no role player, reviewed by no role player
+      - added "Fixes: 41d88484c71c ("x86/mm/pat: restore large ROX pages after fragmentation")"
+      - dropped "Fixes: 41d88484c71cd ("x86/mm/pat: restore large ROX pages after fragmentation")"
+      - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+    - series "mm/userfaultfd: various fixes". (5)
+      - 2635f7837b55 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+      - 0d6ccc68924d "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+      - 61ad5e9e9dc9 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+      - e9fe73ba32af "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (3/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "[akpm@linux-foundation.org: s/dst_ptep/old_dst_pte/, per Mike]"
+        - added "Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org"
+        - added "Fixes: fe2567eb5521 ("mm/shmem: allow uffd wr-protect none pte for file-backed mem")"
+        - added "Fixes: 2bad466cc9d9 ("mm/uffd: UFFD_FEATURE_WP_UNPOPULATED")"
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+        - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
+      - 66980d0e8a9b "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (4/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+  - dropped commits
+    - c4e933ec4f2a "mm/zsmalloc: pin the module once its movable_ops are registered"
+      - Authored by a maintainer, reviewed by a maintainer
     - eeb21d22a3e1 "mm/mglru: reset the Bloom filter under mm_list->lock to avoid a memory leak"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261212091933.58467-1-baohua@kernel.org
-  - changed commits
-    - series "alloc_tag: fixes for module tag area handling and the show_mem() report", v3. (3)
-      - e26cde6321a5 "mm/show_mem: avoid unsafe locking when reporting allocation profiling (2/3)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - added "Reviewed-by: Hao Ge <hao.ge@linux.dev>"
-        - dropped "Cc: Hao Ge <hao.ge@linux.dev>"
-        - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
-    - 937ada45e554 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
-      - Authored by no role player, reviewed by no role player
-      - added "Reviewed-by: Hao Ge <hao.ge@linux.dev>"
-      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
-      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
-      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
-    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
-      - 23cc36d5824d "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
-        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
-      - 848003042a02 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
-    - c4e933ec4f2a "mm/zsmalloc: pin the module once its movable_ops are registered"
-      - Authored by a maintainer, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - added "Reviewed-by: Sergey Senozhatsky <senozhatsky@chromium.org>"
-      - dropped "Cc: Sergey Senozhatsky <senozhatsky@chromium.org>"
-    - 947baf36adcf "mm/vmalloc: acquire init_mm write lock in vread_iter()"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
-      - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
-      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-- mm-new: 11 -> 11 commits (no change)
-  - series: 2 (6) -> 2 (9)
-    - no role, nobody: 4 -> 5 commits
-    - no role, no role : 3 -> 0 commits
-    - maintainer, nobody: 4 -> 1 commits
-    - maintainer, no role : 0 -> 5 commits
+- mm-new: 11 -> 6 commits
+  - series: 2 (9) -> 1 (4)
+    - no role, nobody: 5 -> 4 commits
+    - no role, no role : 0 -> 1 commits
+    - maintainer, nobody: 1 -> 1 commits (no change)
+    - maintainer, no role : 5 -> 0 commits
   - new commits
-    - series "mm/userfaultfd: various fixes". (5)
-      - ce37fc5584c8 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
-        - Authored by a maintainer, reviewed by no role player
-      - 1634283a1a09 "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
-        - Authored by a maintainer, reviewed by no role player
-      - 2571c66b13b9 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
-        - Authored by a maintainer, reviewed by no role player
-      - a95e61e62d30 "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (3/5)"
-        - Authored by a maintainer, reviewed by no role player
-      - 99ffc666d238 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
-        - Authored by a maintainer, reviewed by no role player
+    - cd420a9aeec7 "tools/mm/thp_swap_allocator_test: also print swapin counters"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
+      - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
+      - Link: : https://lore.kernel.org/ayAJ3e56VoCZgsyY@quatroqueijos.cascardo.eti.br
+  - changed commits
+    - series "selftests/mm: run all hugetlb cgroup reservation tests". (4)
+      - 50db361eb058 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail (0/4)"
+        - Authored by no role player, reviewed by no role player
+        - added "Reviewed-by: Zi Yan <ziy@nvidia.com>"
+        - dropped "Cc: Zi Yan <ziy@nvidia.com>"
+        - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
+        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
+        - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
+  - dropped commits
     - 4fc3951ad1cc "tools/mm/thp_swap_allocator_test: Also print swapin counters"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
       - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
-    - 816e2113d487 "lib/test_xarray: fix lockdep splat in check_xa_root_offset()"
-      - Authored by a maintainer, reviewed by nobody
-  - dropped commits
-    - 042cd4bfedf3 "mm/mempolicy: fix MPOL_INTERLEAVE placement of vmalloc() pages"
-      - Authored by a maintainer, reviewed by nobody
-    - b91c01df50db "mm/mempolicy: mbind: don't test pages against a relative nodemask"
-      - Authored by a maintainer, reviewed by nobody
-    - 2a1bf643e45a "alloc_tag: do not remove /proc/allocinfo with the codetag lock held"
-      - Authored by a maintainer, reviewed by nobody
-- mm-nonmm-stable: 198 -> 198 commits (no change)
-  - series: 23 (108) -> 23 (108) (no change)
-    - no role, nobody: 64 -> 64 commits (no change)
-    - no role, no role : 52 -> 52 commits (no change)
+- mm-nonmm-stable: 198 -> 240 commits
+  - series: 23 (108) -> 25 (133)
+    - no role, nobody: 64 -> 69 commits
+    - no role, no role : 52 -> 58 commits
     - no role, reviewer: 9 -> 9 commits (no change)
-    - no role, maintainer: 20 -> 20 commits (no change)
+    - no role, maintainer: 20 -> 27 commits
     - reviewer, nobody: 4 -> 4 commits (no change)
     - reviewer, no role : 1 -> 1 commits (no change)
     - reviewer, maintainer: 2 -> 2 commits (no change)
-    - maintainer, nobody: 46 -> 46 commits (no change)
-- mm-nonmm-unstable: 49 -> 49 commits (no change)
-  - series: 3 (27) -> 3 (27) (no change)
-    - no role, nobody: 11 -> 11 commits (no change)
-    - no role, no role : 7 -> 7 commits (no change)
-    - no role, maintainer: 7 -> 7 commits (no change)
-    - maintainer, nobody: 23 -> 23 commits (no change)
-    - maintainer, maintainer: 1 -> 1 commits (no change)
+    - maintainer, nobody: 46 -> 69 commits
+    - maintainer, maintainer: 0 -> 1 commits
+  - changed commits
+    - series "Squashfs: fix a lot of AI issues and AI style issues", v5. (23)
+      - 1d4a5c7cf670 "Squashfs: fix regression in squashfs_copy_cache() (0/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://lore.kernel.org/20261209235049.821595-1-phillip@squashfs.org.uk
+        - Link: https://patch.msgid.link/20261209235049.821595-2-phillip@squashfs.org.uk
+      - 3378c8b1cda4 "Squashfs: convert SQUASHFS_COMPRESSED_* to inline functions (1/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-3-phillip@squashfs.org.uk
+      - 4d74603a634d "Squashfs: convert SQUASHFS_INODE_* and SQUASHFS_MKINODE to inline functions (2/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-4-phillip@squashfs.org.uk
+      - 1dffed2e5e11 "Squashfs: convert SQUASHFS_FRAGMENT_* to inline functions (3/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-5-phillip@squashfs.org.uk
+      - d92e088b64fa "Squashfs: convert SQUASHFS_LOOKUP_* to inline functions (4/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-6-phillip@squashfs.org.uk
+      - 6c4a4434bf23 "Squashfs: convert SQUASHFS_ID_* to inline functions (5/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-7-phillip@squashfs.org.uk
+      - 1295edbc5963 "Squashfs: convert SQUASHFS_XATTR_* to inline functions (6/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-8-phillip@squashfs.org.uk
+      - fbecaacebf9b "Squashfs: fix offset in squashfs_read_inode() TRACE statements (7/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-9-phillip@squashfs.org.uk
+      - 53818385c5a7 "Squashfs: don't compute start or alloc memory on empty directory or index (8/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-10-phillip@squashfs.org.uk
+      - cc2626088f04 "Squashfs: fix fragment bytes overflow on 32-bit architectures (9/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-11-phillip@squashfs.org.uk
+      - 7dfcffdbbea3 "Squashfs: fix fragment index table length too large exploit (10/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-12-phillip@squashfs.org.uk
+      - 511e79c20014 "Squashfs: sanity check inode metadata block location (11/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-13-phillip@squashfs.org.uk
+      - 9241028a4991 "Squashfs: sanity check directory metadata block location (12/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-14-phillip@squashfs.org.uk
+      - 77eaf345d350 "Squashfs: widen xattr count variables and add sanity check (13/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-15-phillip@squashfs.org.uk
+      - c773f2c64f1c "Squashfs: very large files can exceed an int or size_t (14/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-16-phillip@squashfs.org.uk
+      - be59d1a97d0b "Squashfs: add more sanity checking to squashfs_block_size() (15/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-17-phillip@squashfs.org.uk
+      - c2df6d60f9b5 "Squashfs: sanity check fragment block location and range (16/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-18-phillip@squashfs.org.uk
+      - 65e8320f7624 "Squashfs: sanity check block list sizes and range (17/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-19-phillip@squashfs.org.uk
+      - e00315d8ed45 "Squashfs: don't store large export table indexes in memory (18/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-20-phillip@squashfs.org.uk
+      - c505571721ad "Squashfs: don't store large fragment table indexes in memory (19/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-21-phillip@squashfs.org.uk
+      - 39421c976a81 "Squashfs: don't store large xattr id table indexes in memory (20/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-22-phillip@squashfs.org.uk
+      - 6139cca9ef9a "Squashfs: fix variables in directory code and add more sanity checks (21/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-23-phillip@squashfs.org.uk
+      - 39206ed2d09b "Squashfs: check index isn't greater than S64_MAX in squashfs_read_data() (22/23)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/20261209235049.821595-24-phillip@squashfs.org.uk
+    - 9eb3ad024707 "squashfs: identify device in mount errors"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20260912145314.788588-1-christian.loehle@arm.com
+    - 19cef929a0de "params: reject command-line values for parameters without a setter"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261210014522.332727-1-xiaoleiwangxiaolei@gmail.com
+    - 55402a875034 "mailmap: add entry for Tianyi Gao"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261209144620.23733-1-tianyi.gao@linux.dev
+    - 1e9d9ef34c28 "Partially revert "hung_task: dump blocker task if it is not hung""
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261209115056.58598-1-zhujia.zj@bytedance.com
+    - 4154a467b6ca "ocfs2: respect the destination layout when remapping inline data"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261206-kbug-l1981-v1-1-88598e038644@gmail.com
+    - f0e4397a4615 "ocfs2/cluster: clear a removed region's bit in the failed region bitmap"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261209171146.3492957-1-nico.schmidt@pegaprox.com
+    - cef2215d21c1 "ocfs2: check target superblock in ocfs2_reflink_ioctl()"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261209193359.c112a36fd1763c69@gmail.com
+    - cc5d3c27e5af "relay: set buf->cpu before relay_open_buf() can fail"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261209.relay-buf-cpu-v1@kernel-lab
+    - 8d95c0088511 "ipc/shm: fix SHM_HUGETLB size overflow in newseg()"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261211064748.759170-1-vernon2gm@gmail.com
+    - e6352e85a6b9 "ocfs2: validate the extent list of a refcount tree root"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/R6eWgzA9YeOO7e42o6uuK4vt8ZGMaORd5K7H@talkjune.com
+      - Link: https://lore.kernel.org/ocfs2-devel/20260118190523.42581-1-jiashengjiangcool@gmail.com/ [1]
+      - Link: https://lore.kernel.org/ocfs2-devel/20260710133355.7c0b0d781d148f1262138902@linux-foundation.org/ [2]
+    - 131645769c80 "printk.h: fix overzealous pr_fmt in pr_debug_ratelimited"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261125-pr-fmt-v1-1-3ff6832f5a50@gmail.com
+    - 06092e723c36 "watchdog/softlockup: fix CPU utilization across counter wraparound"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261206044337.93661-1-thnkslprpt@gmail.com
+    - f1f6e9b4846f "list: make list_count_nodes() take a const head"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261212075956.12809-1-zhangcoder@yeah.net
+    - 3a536b29a9fb "list: document hlist_move_list() behavior for non-empty new"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261212080030.13009-1-zhangcoder@yeah.net
+    - 8599ace5b8fe "selftests/ipc: use IPC_STAT to get queue information"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - dropped "Cc: Nikolai Dokutovich <ndokutovich@gmail.com>"
+      - Link: https://patch.msgid.link/20261101194814.188536-1-asiyee994@gmail.com
+      - Link: : https://lore.kernel.org/0e376ae141a7b8308af63f7c4e3bbdf3.ndokutovich@gmail.com
+    - c9182a0bfc1e "objpool: fix missing acquire when reading slot->last"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261128124922.3900189-1-hanguidong02@gmail.com
+    - series "objpool: fix nested pushes from NMI context". (2)
+      - d038630d2580 "objpool: keep objpool_push() correct when a push from NMI nests in it (0/2)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://lore.kernel.org/20260928084125.67104-1-jain.sm@gmail.com
+        - Link: https://patch.msgid.link/20260928084125.67104-2-jain.sm@gmail.com
+        - Link: https://lore.kernel.org/all/20231012230237.45726dfad125cf0e8d00ba53@kernel.org/ [1]
+        - Link: : https://lore.kernel.org/20261208204103.617761328555faf7c9784883@linux-foundation.org
+      - 161883bbe334 "lib/tests: add KUnit test for nested objpool pushes (1/2)"
+        - Authored by no role player, reviewed by nobody
+        - branch: mm-nonmm-unstable -> mm-nonmm-stable
+        - Link: https://patch.msgid.link/11c3ffcb95c54bd7a67b19d3f0ae678e.2@linux-foundation.org
+        - Link: https://lore.kernel.org/20260928085435.6D9E61F00893@smtp.kernel.org [1]
+        - Link: https://lore.kernel.org/20260928084125.67104-3-jain.sm@gmail.com
+    - a96e503e1ea8 "mailmap: add entry for Javier Carrasco"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-nonmm-unstable -> mm-nonmm-stable
+      - Link: https://patch.msgid.link/20261213-mailmap_entry-v1-1-96703f197c63@gmail.com
+- mm-nonmm-unstable: 49 -> 6 commits
+  - series: 3 (27) -> 1 (2)
+    - no role, nobody: 11 -> 5 commits
+    - no role, no role : 7 -> 1 commits
+    - no role, maintainer: 7 -> 0 commits
+    - maintainer, nobody: 23 -> 0 commits
+    - maintainer, maintainer: 1 -> 0 commits
+  - dropped commits
+    - 4ccef3e3af72 "kernfs: clear SB_POSIXACL on new superblocks"
+      - Authored by no role player, reviewed by nobody

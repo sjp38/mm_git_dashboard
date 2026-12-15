@@ -29,18 +29,18 @@
     - maintainer, no role : 2 commits
   - full commits list
     - series "mm/damon: fix infinite folio walk loops from PHYS_PFN() info loss". (2 commits)
-      - b9ccfbbf4af7 "mm/damon/core: use pfns covered physical addresses for eligible_mem_bp" (0/2)
+      - d99f4c23b632 "mm/damon/core: use pfns covered physical addresses for eligible_mem_bp" (0/2)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://lore.kernel.org/20261209142639.87202-1-sj@kernel.org
         - Link: https://patch.msgid.link/20261209142639.87202-2-sj@kernel.org
-      - dbd0f89cea3d "mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()" (1/2)
+      - 0b0ed31d500b "mm/damon/paddr: return pfns covered address from damon_pa_phys_addr()" (1/2)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209142639.87202-3-sj@kernel.org
 - mm-stable: 273 total, 43 (188) series, 85 non-series commits
   - author/reviewer role stat
     - no role, nobody: 12 commits
-    - no role, no role : 94 commits
-    - no role, reviewer: 17 commits
+    - no role, no role : 95 commits
+    - no role, reviewer: 16 commits
     - no role, maintainer: 79 commits
     - reviewer, nobody: 1 commits
     - reviewer, maintainer: 3 commits
@@ -168,7 +168,7 @@
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
     - 41e1b45fa094 "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
-      - Authored by no role player, reviewed by a reviewer
+      - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
       - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
     - series "mm/damon/core: iterate over installed probes instead of DAMON_MAX_PROBES", v5. (2 commits)
@@ -1044,490 +1044,517 @@
       - 66f20158827b "mm/hugetlb_vmemmap: remove HPG_vmemmap_optimized" (3/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208034431.2106799-5-songmuchun@bytedance.com
-- mm-unstable: 134 total, 15 (109) series, 25 non-series commits
+- mm-unstable: 145 total, 16 (113) series, 32 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 8 commits
-    - no role, no role : 62 commits
-    - no role, reviewer: 19 commits
-    - no role, maintainer: 20 commits
+    - no role, nobody: 10 commits
+    - no role, no role : 64 commits
+    - no role, reviewer: 20 commits
+    - no role, maintainer: 22 commits
     - maintainer, nobody: 5 commits
-    - maintainer, no role : 11 commits
+    - maintainer, no role : 15 commits
     - maintainer, reviewer: 6 commits
     - maintainer, maintainer: 3 commits
   - full commits list
     - series "mm: kmemleak: fix the disable-time cleanup races". (3 commits)
-      - 4df6a12e15ad "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup" (0/3)
+      - 92aca36f1452 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup" (0/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
         - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
         - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
         - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
-      - 59473326f3a8 "mm: kmemleak: do not hex dump objects once free tracking has stopped" (1/3)
+      - 59641173eba3 "mm: kmemleak: do not hex dump objects once free tracking has stopped" (1/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
-      - 76d4e2b2cafe "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
+      - 7c14d84bd8ed "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
-    - f251caf7b6d0 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
+    - 2796b17ac689 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261210083855.482119-1-hui.zhu@linux.dev
-      - e5bb4003e8ed "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+      - 515be9bcf340 "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
     - series "mm/damon: improve efficiency (paddr, core), fix a selftest, add a kunit". (4 commits)
-      - a49781f6c1f0 "mm/damon/paddr: skip non-LRU folios as a whole in pageout" (0/4)
+      - d74ffeea094d "mm/damon/paddr: skip non-LRU folios as a whole in pageout" (0/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261124153021.90142-1-sj@kernel.org
         - Link: https://patch.msgid.link/20261124153021.90142-2-sj@kernel.org
-      - 48fff1d06ae0 "mm/damon/core: skip apply_probes() when no probes are installed" (1/4)
+      - 2e126ce3f449 "mm/damon/core: skip apply_probes() when no probes are installed" (1/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261124153021.90142-3-sj@kernel.org
-      - 46ead0c87e3a "mm/damon/tests/core-kunit: add test for damon_call()" (3/4)
+      - d1ce148ce831 "mm/damon/tests/core-kunit: add test for damon_call()" (3/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261124153021.90142-5-sj@kernel.org
     - series "mm: batch of (urgentish?) fixes in oomk, cachestat, dev-migrate, percpu", v2. (6 commits)
-      - 12f6ad6a29b7 "mm/mmap: free gathered pages before MMF_OOM_SKIP" (0/6)
+      - 616512f13d74 "mm/mmap: free gathered pages before MMF_OOM_SKIP" (0/6)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261113-mason-migrate-et-al-fixes-v2-0-50a2ed382b61@kernel.org
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-1-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115630.0b75d0b49869d4fa@chrisdown.name
-      - 56654bfa56cb "mm: cachestat: count each page only once" (1/6)
+      - c76987224f60 "mm: cachestat: count each page only once" (1/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-2-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115635.8346206195d50372@chrisdown.name
-      - a60008f93cd0 "mm: cachestat: restart the walk after each entry" (2/6)
+      - b2167b357fcb "mm: cachestat: restart the walk after each entry" (2/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-3-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115640.c707f5c9496fcea4@chrisdown.name
-      - 0f0ef2de7bf4 "percpu: fix contig hints that are too low" (3/6)
+      - e0558602c94b "percpu: fix contig hints that are too low" (3/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-11-50a2ed382b61@kernel.org
-      - 7ee96ce78a25 "percpu: search the whole reserved chunk" (4/6)
+      - 35a9a3477f37 "percpu: search the whole reserved chunk" (4/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-12-50a2ed382b61@kernel.org
-      - 6b11fe904868 "percpu: queue the balance work on an unbound workqueue" (5/6)
+      - 3c64176f5e0a "percpu: queue the balance work on an unbound workqueue" (5/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-13-50a2ed382b61@kernel.org
     - series "mm/vmscan: move tracepoints to mm/ and add MGLRU tracepoints", v7. (7 commits)
-      - 0afc4624ead7 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
+      - 216ce7161b08 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104130817.849089-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261104130817.849089-2-ridong.chen@linux.dev
         - Link: https://lore.kernel.org/linux-mm/20260916095122.50cbb620@robin/ [1]
-      - be35f3cb8dc5 "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
+      - 66b6571e94f3 "mm/vmscan: move vmscan tracepoints to a local header" (1/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-3-ridong.chen@linux.dev
-      - 1d56e1e5812f "mm/vmscan: move struct scan_control to a dedicated header" (2/7)
+      - dafe485661b8 "mm/vmscan: move struct scan_control to a dedicated header" (2/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-4-ridong.chen@linux.dev
-      - b9a43465929e "mm/vmscan: pass scan_control to the vmscan tracepoints" (3/7)
+      - a7090dd43359 "mm/vmscan: pass scan_control to the vmscan tracepoints" (3/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-5-ridong.chen@linux.dev
-      - a25eb69e2795 "mm/mglru: add tracepoint for scan_folios()" (4/7)
+      - 0760c891438c "mm/mglru: add tracepoint for scan_folios()" (4/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-6-ridong.chen@linux.dev
-      - 56829b830b7a "mm/mglru: add lruvec_gen_size() helper" (5/7)
+      - 8b8d317c66f4 "mm/mglru: add lruvec_gen_size() helper" (5/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-7-ridong.chen@linux.dev
-      - 9ca098e60fb6 "mm/mglru: add tracepoint for aging" (6/7)
+      - a5198d1f4f2f "mm/mglru: add tracepoint for aging" (6/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104130817.849089-8-ridong.chen@linux.dev
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - d666848fc1fb "alloc_tag: add trace events for tracing allocations" (0/5)
+      - 7ec1861baf3e "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
-      - 34dc1a34b131 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints" (1/5)
+      - b7fc5eeef426 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints" (1/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/
         - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
-      - b9ba17162fcd "alloc_tag: add a flags field to allocinfo_filter" (2/5)
+      - 406482eee3bf "alloc_tag: add a flags field to allocinfo_filter" (2/5)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/64ce5ba6eedf0950c22d1416b794e83afbab8ea8.1793818636.git.abhishekbapat@google.com
-      - 4b4bda8a4478 "alloc_tag: extend allocinfo_filter to support tracing queries" (3/5)
+      - d9e926e0c8de "alloc_tag: extend allocinfo_filter to support tracing queries" (3/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/1cb54b7e6ffe2e7a0890815c3072d8a3819b48d9.1793818636.git.abhishekbapat@google.com
     - series "mm: mglru: fix swappiness behavior", v9. (16 commits)
-      - 065456154307 "mm/mglru: report evictable sizes per type" (0/16)
+      - e3cd155ab7f9 "mm/mglru: report evictable sizes per type" (0/16)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261114200803.23129-1-baohua@kernel.org
         - Link: https://patch.msgid.link/20261114200803.23129-2-baohua@kernel.org
         - Link: https://github.com/ryncsn/emm-test-project/tree/master/file-anon-mix-pressure [1]
         - Link: https://lore.kernel.org/all/20260318-mglru-reclaim-v1-0-2c46f9eb0508@tencent.com/ [2]
         - Link: https://lore.kernel.org/linux-mm/20260428-mglru-reclaim-v7-0-02fabb92dc43@tencent.com/ [3]
-      - 9158ae4d9f18 "mm/mglru: extract lruvec_populated_min_seq() helper" (1/16)
+      - 372e3d108474 "mm/mglru: extract lruvec_populated_min_seq() helper" (1/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-3-baohua@kernel.org
-      - 85c555217ac8 "mm/mglru: reclaim from the oldest populated gen" (2/16)
+      - 8f74094b59c4 "mm/mglru: reclaim from the oldest populated gen" (2/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-4-baohua@kernel.org
         - Link: https://lore.kernel.org/linux-mm/20260726122123.7614-4-baohua@kernel.org/ [1]
-      - 9da48100097f "mm/mglru: lift the forced protection of reclaimer" (3/16)
+      - a2072c795cfd "mm/mglru: lift the forced protection of reclaimer" (3/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-5-baohua@kernel.org
         - Link: https://github.com/ryncsn/emm-test-project/tree/master/file-anon-mix-pressure [1]
         - Link: https://lore.kernel.org/linux-mm/20260428-mglru-reclaim-v7-0-02fabb92dc43@tencent.com/ [2]
         - Link: https://lore.kernel.org/linux-mm/20260502-mglru-fg-v1-0-913619b014d9@tencent.com/ [3]
-      - 491c34451349 "mm/mglru: skip zones above reclaim_idx instead of rotating them" (4/16)
+      - 11da5c553d2b "mm/mglru: skip zones above reclaim_idx instead of rotating them" (4/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-6-baohua@kernel.org
-      - 354dc82e8cb5 "mm/mglru: return for unavailable anon reclaim earlier" (5/16)
+      - 175c75793f79 "mm/mglru: return for unavailable anon reclaim earlier" (5/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-7-baohua@kernel.org
-      - 2f68021aa7ce "mm/mglru: balance anon and file scan budget by refault rate" (6/16)
+      - 8d34065f6455 "mm/mglru: balance anon and file scan budget by refault rate" (6/16)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261114200803.23129-8-baohua@kernel.org
-      - 30e8c43448dd "mm/mglru: lift youngest gen protection for higher priority" (7/16)
+      - 37798e761be6 "mm/mglru: lift youngest gen protection for higher priority" (7/16)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-9-baohua@kernel.org
-      - e46355dd8d40 "mm/mglru: avoid placing rejected folios below populated gen" (8/16)
+      - 896b654c835c "mm/mglru: avoid placing rejected folios below populated gen" (8/16)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261114200803.23129-10-baohua@kernel.org
-      - da57f91c992e "mm/mglru: run aging when pages are rare outside the youngest gen" (9/16)
+      - 99728da78037 "mm/mglru: run aging when pages are rare outside the youngest gen" (9/16)
         - Authored by no role player, reviewed by a maintainer
         - Link: : https://patch.msgid.link/20261116042556.42111-1-baohua@kernel.org
         - Link: https://patch.msgid.link/20261114200803.23129-11-baohua@kernel.org
-      - 1bb0bf19b7eb "mm/mglru: run aging when one type is drained" (10/16)
+      - 3fbad16c7257 "mm/mglru: run aging when one type is drained" (10/16)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-12-baohua@kernel.org
-      - c94a041c1222 "fix-mm-mglru-Run-aging-when-one-type-is-drained.patch" (11/16)
+      - f679b75d25d8 "fix-mm-mglru-Run-aging-when-one-type-is-drained.patch" (11/16)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261114214438.70148-1-baohua@kernel.org
-      - 421f8a749dbb "mm/mglru: restrict eviction accounting to eligible zones" (12/16)
+      - 29e985a13ee2 "mm/mglru: restrict eviction accounting to eligible zones" (12/16)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-13-baohua@kernel.org
-      - 8b754d076a65 "mm/mglru: reduce LRU lock contention by shrinking folio batches in inc_min_seq" (13/16)
+      - 8b39b63c74e1 "mm/mglru: reduce LRU lock contention by shrinking folio batches in inc_min_seq" (13/16)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261114200803.23129-14-baohua@kernel.org
-      - 17b52c0b8bb7 "mm/mglru: avoid prolonged anon reclaim with swappiness=200" (14/16)
+      - 79413ff3cc70 "mm/mglru: avoid prolonged anon reclaim with swappiness=200" (14/16)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-15-baohua@kernel.org
-      - 640abb722811 "mm/mglru: make swappiness=1 file reclaim more aggressive" (15/16)
+      - d72c509470f5 "mm/mglru: make swappiness=1 file reclaim more aggressive" (15/16)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261114200803.23129-16-baohua@kernel.org
-    - 4234c13f7fdf "mm/mglru: avoid scan anon while swapcache is low for GFP_NOIO allocation"
+    - 800dac947549 "mm/mglru: avoid scan anon while swapcache is low for GFP_NOIO allocation"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261114200803.23129-17-baohua@kernel.org
       - Link: https://lore.kernel.org/linux-mm/179248830836.1744016.8424217811286616919.noio-mglru-rfc-v2@bytedance.com/ [1]
     - series "mm: continue vma_flags_t conversion", v2. (11 commits)
-      - 09dd1ab6ab93 "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
+      - e750a238a9a0 "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261124-late-2026-vma-flags-v2-0-bf3fade93064@kernel.org
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-1-bf3fade93064@kernel.org
-      - 8125da990904 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - a6683e2637cb "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
-      - 2d48ebcbeead "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
+      - 07fb20055e38 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
-      - 38f9908e6027 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
+      - 6476c97b443c "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
         - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
     - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2 commits)
-      - 3818a3c5e201 "mm/mglru: pass a seq range to lru_gen_add_folio()" (0/2)
+      - 5d5e1260948f "mm/mglru: pass a seq range to lru_gen_add_folio()" (0/2)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261127031110.1034854-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261127031110.1034854-2-ridong.chen@linux.dev
-      - b8242e6db5a5 "mm/mglru: deactivate anon folios into the oldest generation" (1/2)
+      - 3b67a5b8bfef "mm/mglru: deactivate anon folios into the oldest generation" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
-    - 866b291e0ceb "mm/hmm: refuse secretmem VMAs in hmm_range_fault()"
+    - 41f889c17b46 "mm/hmm: refuse secretmem VMAs in hmm_range_fault()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261129-hmm_secretmem-v1-1-113c4f5e18a1@kernel.org
     - series "mm/mglru: fix a few reclaim issues". (3 commits)
-      - c6bc77a214ec "mm/mglru: count all generations as evictable" (0/3)
+      - f500c07a34a8 "mm/mglru: count all generations as evictable" (0/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261129143759.96221-1-baohua@kernel.org
         - Link: https://patch.msgid.link/20261129143759.96221-2-baohua@kernel.org
-      - d3fd82c3a5a0 "mm/mglru: test PG_lru before taking a folio reference" (1/3)
+      - e45a1474afd6 "mm/mglru: test PG_lru before taking a folio reference" (1/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261129143759.96221-3-baohua@kernel.org
-      - c58003ce43ab "mm/mglru: report root reclaim to memory.pressure_level" (2/3)
+      - 03225860a922 "mm/mglru: report root reclaim to memory.pressure_level" (2/3)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261129143759.96221-4-baohua@kernel.org
     - series "mm/hugetlb: various fixes (2)", v3. (32 commits)
-      - b0a8cafe4405 "mm/hugetlb: restore the reservation if vma_needs_reservation() fails" (0/32)
+      - 445ecdba399c "mm/hugetlb: restore the reservation if vma_needs_reservation() fails" (0/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-2-c58829b0625c@kernel.org
-      - e17c907e9d0e "mm/hugetlb: restore the reservation when racing with another reservation" (1/32)
+      - 52f5e48a1a64 "mm/hugetlb: restore the reservation when racing with another reservation" (1/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-3-c58829b0625c@kernel.org
-      - e5473685ad1b "mm/hugetlb: return the reservation to the subpool on error" (2/32)
+      - 0519b9c8fdbc "mm/hugetlb: return the reservation to the subpool on error" (2/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org
-      - 0d980bac2f85 "mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages()" (3/32)
+      - 7c4f5314605a "mm/hugetlb: report reservations that we actually added from hugetlb_reserve_pages()" (3/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-5-c58829b0625c@kernel.org
-      - 40cdf41ab459 "mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking" (4/32)
+      - d0db1d32db81 "mm/hugetlb: keep HPAGE_RESV_UNMAPPED when forking" (4/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-6-c58829b0625c@kernel.org
-      - 056d0109d4e4 "mm/hugetlb: always mark new page cache folios migratable" (5/32)
+      - 4afa4eb0bd86 "mm/hugetlb: always mark new page cache folios migratable" (5/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-7-c58829b0625c@kernel.org
-      - 9748eecff5eb "mm/memfd: mark new hugetlb folios migratable" (6/32)
+      - ead43ad559fa "mm/memfd: mark new hugetlb folios migratable" (6/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-8-c58829b0625c@kernel.org
-      - 814504304cb2 "mm/hugetlb: free surplus folios of other nodes on free" (7/32)
+      - e93b7912783c "mm/hugetlb: free surplus folios of other nodes on free" (7/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-9-c58829b0625c@kernel.org
-      - 46547dd849da "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it" (8/32)
+      - 24e010c326cb "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it" (8/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-10-c58829b0625c@kernel.org
-      - ce828e7846f6 "mm/hugetlb: fix truncated copy result in UFFDIO_COPY" (9/32)
+      - 3b2aeb06a88b "mm/hugetlb: fix truncated copy result in UFFDIO_COPY" (9/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-11-c58829b0625c@kernel.org
-      - f50848b949b1 "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
+      - 03c11814ebfc "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
-      - 1b34437d1392 "mm/hugetlb: don't zap non-present entries when unmapping a folio" (17/32)
+      - bd341305c7a2 "mm/hugetlb: don't zap non-present entries when unmapping a folio" (17/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-19-c58829b0625c@kernel.org
-      - db144f3aec9b "mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON" (18/32)
+      - a49dd9df7abb "mm/hugetlb: check EOF for UFFDIO_COPY and UFFDIO_POISON" (18/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-20-c58829b0625c@kernel.org
-      - 4016fdeae175 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
+      - c49355673a4f "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org
-      - c8a3fecd3b7c "mm/hugetlb: only check PMD table sharing for PMD-sized folios" (22/32)
+      - 8ac60e6f1ec1 "mm/hugetlb: only check PMD table sharing for PMD-sized folios" (22/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-24-c58829b0625c@kernel.org
-      - 1b1e83c3d3b2 "mm/migrate: check hugetlb PMD sharing in move_pages()" (23/32)
+      - 8a149f866a21 "mm/migrate: check hugetlb PMD sharing in move_pages()" (23/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-25-c58829b0625c@kernel.org
-      - 559cfd3722cf "mm/hugetlb: don't share page tables of a VMA during mprotect()" (24/32)
+      - a9bf1276b5e1 "mm/hugetlb: don't share page tables of a VMA during mprotect()" (24/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-26-c58829b0625c@kernel.org
-      - 72561e588e6b "mm/hugetlb: don't unshare PMDs without PMD table sharing" (25/32)
+      - 209a9aa0f629 "mm/hugetlb: don't unshare PMDs without PMD table sharing" (25/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-27-c58829b0625c@kernel.org
-      - 99db5c4ae8c1 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails" (26/32)
+      - b27c040db2c8 "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails" (26/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-28-c58829b0625c@kernel.org
-      - 122e4872531e "mm/hugetlb: count migration entries at fork and unmap" (27/32)
+      - a52cc68879f9 "mm/hugetlb: count migration entries at fork and unmap" (27/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-29-c58829b0625c@kernel.org
-      - 3819aa0a9bf4 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared" (28/32)
+      - ebd70b9a0f20 "mm/hugetlb: stop accounting HugetlbPages once PMD tables were shared" (28/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-30-c58829b0625c@kernel.org
-      - 51f3d565f42f "mm/hugetlb_cgroup: track in-use folios per cgroup" (29/32)
+      - 32c70a569646 "mm/hugetlb_cgroup: track in-use folios per cgroup" (29/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-31-c58829b0625c@kernel.org
-      - 4d82fbf72ba5 "mm/hugetlb_cgroup: charge faults to mm->owner" (30/32)
+      - af13cac2b2e7 "mm/hugetlb_cgroup: charge faults to mm->owner" (30/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-32-c58829b0625c@kernel.org
-      - 8347836259c4 "mm/hugetlb: resolve protnone faults without a uffd bit" (31/32)
+      - 79ec3a5fb49e "mm/hugetlb: resolve protnone faults without a uffd bit" (31/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-33-c58829b0625c@kernel.org
-    - 9c627b7c4c57 "mm: memcg: always move nr_pages on reparenting for all zones"
+    - 70ae92bd0af6 "mm: memcg: always move nr_pages on reparenting for all zones"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
       - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-      - 8d1effcb41bf "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
+      - b956bd9c35b1 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com
-      - ed637f45aa58 "mm/mglru: make generation page counters atomic" (4/19)
+      - f162cac5b298 "mm/mglru: make generation page counters atomic" (4/19)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-5-9a20fce0c70d@tencent.com
-      - 0b224499ee65 "mm/mglru: skip the flags cmpxchg when nothing changes" (5/19)
+      - a5df6e45dbdf "mm/mglru: skip the flags cmpxchg when nothing changes" (5/19)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-6-9a20fce0c70d@tencent.com
-      - 61eee406edc8 "mm/mglru: frequency guided workingset promotion (MGLRU-FG)" (6/19)
+      - 6f907057dbe2 "mm/mglru: frequency guided workingset promotion (MGLRU-FG)" (6/19)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-7-9a20fce0c70d@tencent.com
-      - fe2888edf9dc "mm/mglru: make folio lru referenced times count a generic API" (7/19)
+      - 9c2dc5a4d9c2 "mm/mglru: make folio lru referenced times count a generic API" (7/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-8-9a20fce0c70d@tencent.com
-      - c27c0275a781 "mm/mglru, gup: mark folios referenced via a fast helper" (9/19)
+      - b07029b4a905 "mm/mglru, gup: mark folios referenced via a fast helper" (9/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-10-9a20fce0c70d@tencent.com
         - Link: https://lore.kernel.org/linux-mm/20261201192218.3cbb143406a2744a33e555ec@linux-foundation.org/
-      - 61e5119c550a "mm/damon: convert to LRU refs based operations for MGLRU" (11/19)
+      - 67e0c9fd6879 "mm/damon: convert to LRU refs based operations for MGLRU" (11/19)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-12-9a20fce0c70d@tencent.com
-      - bb5a8866e83b "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
+      - 5986e04329bc "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-13-9a20fce0c70d@tencent.com
-      - 0c2f7c0f1417 "mm/madvise: adapt for LRU refs based operations for MGLRU" (13/19)
+      - 64e7a2573284 "mm/madvise: adapt for LRU refs based operations for MGLRU" (13/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-14-9a20fce0c70d@tencent.com
-      - d2228ea4b934 "mm: factor out folio_mark_accessed_vma()" (14/19)
+      - 01ac6e66a8c5 "mm: factor out folio_mark_accessed_vma()" (14/19)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
         - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - 05e39456034c "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
+      - e5f9fac5737f "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-16-9a20fce0c70d@tencent.com
-      - 79dc1de86b5b "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - ca72da8b36d2 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-      - f225af6dd180 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
+      - b3987761268a "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
-      - 41ae1cad1e8f "mm/mglru: make folio_inc_lru_refs lruvec lockless" (18/19)
+      - 939e46682e92 "mm/mglru: make folio_inc_lru_refs lruvec lockless" (18/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-19-9a20fce0c70d@tencent.com
-      - caa430244cf9 "mm/vmscan: move code to lru_gen_{add,del}_memcg()" (1/5)
+      - b6009dfc5f65 "mm/vmscan: move code to lru_gen_{add,del}_memcg()" (1/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261123135200.4086519-3-max.kellermann@ionos.com
-      - 7a527ea470ec "mm/mglru: cache the last memcg node, make tail insertion constant time" (2/5)
+      - b0f1fd16a8f2 "mm/mglru: cache the last memcg node, make tail insertion constant time" (2/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
-      - 7585a4d16fff "mm/mglru: avoid redundant rotations of young memcgs" (3/5)
+      - ecd3c4823e73 "mm/mglru: avoid redundant rotations of young memcgs" (3/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261123135200.4086519-5-max.kellermann@ionos.com
-      - 7c7b8b3221ef "mm/mglru: reschedule between memcg reclaim attempts" (4/5)
+      - b849494e29b5 "mm/mglru: reschedule between memcg reclaim attempts" (4/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261123135200.4086519-6-max.kellermann@ionos.com
-    - 53bf5db8875d "mm/hugetlb: serialize subpool release with folio reserve restoration"
+    - 8ceeee4b5ea7 "mm/hugetlb: serialize subpool release with folio reserve restoration"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261125-hugetlb-subpool-release-v1-1-7398c24d09b0@gmail.com
-    - eb31055c02f5 "mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()"
+    - 5969b49b329a "mm/hugetlb: always wait for free_hpage_work in test_pages_isolated()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261208-for-hugetlb-patch2-v1-1-0ef4fe6c7bed@kylinos.cn
-    - 2e5e21676ca1 "mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure"
+    - 8d81318bbed7 "mm/hugetlb: restore -ENOMEM on UFFDIO_COPY allocation failure"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261208113446.10842-1-simplemessager@163.com
-    - 424eee064725 "lib/test_vmalloc: check vrealloc page counts and data ranges"
+    - 5bd2c6117647 "lib/test_vmalloc: check vrealloc page counts and data ranges"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261128063608.3434982-1-wangxuewen_ky@163.com
-    - 21bd58decace "mm/execmem: make sure freed memory is removed from busy_areas"
+    - 08d43f0cc95d "mm/execmem: make sure freed memory is removed from busy_areas"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261129-fixes-execmem-cache-free-v1-1-66a4c9c99272@kernel.org
-    - 4d03e9d835dc "mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap"
+    - a451b62a473a "mm/hugetlb: preserve HPAGE_RESV_UNMAPPED across VMA splits and mremap"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261210130607.149402-1-wujianyue000@gmail.com
     - series "mm: Generalize HVO vmemmap population", v2. (7 commits)
-      - 2923f76dafb4 "mm/sparse-vmemmap: use page-table constructors for runtime tables" (0/7)
+      - a2913137c8b2 "mm/sparse-vmemmap: use page-table constructors for runtime tables" (0/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261205032627.4745-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261205032627.4745-2-songmuchun@bytedance.com
-      - 1fe3b0b569d2 "mm/sparse-vmemmap: align page-table helpers with core MM" (1/7)
+      - 5107a252ad12 "mm/sparse-vmemmap: align page-table helpers with core MM" (1/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261205032627.4745-3-songmuchun@bytedance.com
-      - f3144b0dd239 "mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate" (2/7)
+      - 559941292e9d "mm/sparse-vmemmap: introduce vmemmap_optimizable_pte_populate" (2/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261205032627.4745-4-songmuchun@bytedance.com
-      - cab1a22bf181 "mm/sparse-vmemmap: support PMD mappings spanning sections" (3/7)
+      - 580958eada1f "mm/sparse-vmemmap: support PMD mappings spanning sections" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261205032627.4745-5-songmuchun@bytedance.com
-      - dfed329b4e96 "powerpc/mm: remove radix-specific vmemmap PMD overrides" (4/7)
+      - 3eb50c5181cb "powerpc/mm: remove radix-specific vmemmap PMD overrides" (4/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: : https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261205032627.4745-6-songmuchun@bytedance.com
-    - 171203312868 "mm: make mm_count an atomic_long_t"
+    - 669a042484a1 "mm: make mm_count an atomic_long_t"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261209214808.21440-1-mason@kernel.org
-    - bce99620f6e6 "mm/mglru: prefetch the previous folio in scan_folios()"
+    - 8d921f0993e5 "mm/mglru: prefetch the previous folio in scan_folios()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261207071321.3788560-1-ridong.chen@linux.dev
-    - 7446985b6a91 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - c0707ed61596 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 5ab57f7604ee "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - e8606b9f94e3 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - 4f9ac7fe876c "mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()"
+    - ab149b6a9463 "mm/hugetlb: use account_new_hugetlb_folio() in add_hugetlb_folio()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261128133954.87349-1-enze.li@linux.dev
     - series "alloc_tag: fixes for module tag area handling and the show_mem() report", v3. (3 commits)
-      - fc8fbe4ffc28 "alloc_tag: preserve the error when reserving a module tag area fails" (0/3)
+      - 9cc196e39a5c "alloc_tag: preserve the error when reserving a module tag area fails" (0/3)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261211030041.2301648-1-surenb@google.com
         - Link: https://patch.msgid.link/20261211030041.2301648-2-surenb@google.com
         - Link: https://lore.kernel.org/all/20261209020219.509452-1-surenb@google.com/ [1]
-      - 0eaf9a6043ed "alloc_tag: do not leak module tag areas when removing them fails" (1/3)
+      - 8d5fb859515f "alloc_tag: do not leak module tag areas when removing them fails" (1/3)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261211030041.2301648-3-surenb@google.com
-      - e26cde6321a5 "mm/show_mem: avoid unsafe locking when reporting allocation profiling" (2/3)
+      - 8f90a0c0b13e "mm/show_mem: avoid unsafe locking when reporting allocation profiling" (2/3)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
     - series "mm: Centralize vmemmap optimization code", v2. (7 commits)
-      - bda7003564d6 "mm/hugetlb_vmemmap: generalize the self-hosted vmemmap comment" (0/7)
+      - c7b9bb64136e "mm/hugetlb_vmemmap: generalize the self-hosted vmemmap comment" (0/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261211094320.1731184-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261211094320.1731184-2-songmuchun@bytedance.com
-      - 9a8857e76bf5 "mm/hugetlb_vmemmap: rename vmemmap page list helpers" (1/7)
+      - c24956521c53 "mm/hugetlb_vmemmap: rename vmemmap page list helpers" (1/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211094320.1731184-3-songmuchun@bytedance.com
-      - 62f7c83cf01a "mm/hugetlb_vmemmap: rename vmemmap remap lock helpers" (2/7)
+      - b221854c6958 "mm/hugetlb_vmemmap: rename vmemmap remap lock helpers" (2/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211094320.1731184-4-songmuchun@bytedance.com
-      - df0d534f3f6f "mm/vmemmap-optimization: move folio vmemmap remapping helpers" (3/7)
+      - d4248255dcf0 "mm/vmemmap-optimization: move folio vmemmap remapping helpers" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211094320.1731184-5-songmuchun@bytedance.com
-      - 103bd620c8c4 "mm/vmemmap-optimization: move common helpers out of sparse-vmemmap" (4/7)
+      - 76b9188ee302 "mm/vmemmap-optimization: move common helpers out of sparse-vmemmap" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211094320.1731184-6-songmuchun@bytedance.com
-      - b34023145b6d "mm/vmemmap-optimization: make vmemmap_shared_tail_page() static" (5/7)
+      - 96d65d9b75a5 "mm/vmemmap-optimization: make vmemmap_shared_tail_page() static" (5/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211094320.1731184-7-songmuchun@bytedance.com
-    - 937ada45e554 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
+    - c4215c78ac02 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
-    - 1162da2ca9bf "mm/swap: remove unused swap_entry_order()"
+    - 500a3bcd56bf "mm/swap: remove unused swap_entry_order()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
-    - 98ba4f83148c "percpu: add kernel-doc summary for pcpu_block_refresh_hint()"
+    - 4e1b0847edfc "percpu: add kernel-doc summary for pcpu_block_refresh_hint()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261212201547.38-1-ndokutovich@gmail.com
-    - 9b9b81bc6d99 "mm/early_ioremap: remove unnecessary KERN_WARNING"
+    - b9f0eee0ec2e "mm/early_ioremap: remove unnecessary KERN_WARNING"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214021320.315-1-adrianhuang0701@gmail.com
     - series "userfaultfd: UFFDIO_MOVE fixes". (2 commits)
-      - 23cc36d5824d "userfaultfd: keep clean THPs clean in UFFDIO_MOVE" (0/2)
+      - 8579be46418a "userfaultfd: keep clean THPs clean in UFFDIO_MOVE" (0/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
-      - 848003042a02 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE" (1/2)
+        - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
+      - 417710cdf67b "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
-    - c4e933ec4f2a "mm/zsmalloc: pin the module once its movable_ops are registered"
-      - Authored by a maintainer, reviewed by a maintainer
-    - 947baf36adcf "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+        - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
+    - 187ac67229d6 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
+    - 755c77f36eff "mm/mglru: reparent without aging the parent memcg"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
       - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
       - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
-    - 92076154ee0a "mm/mglru: allow drained aging at extreme swappiness under higher pressure"
+    - c81694bc0d2d "mm/mglru: allow drained aging at extreme swappiness under higher pressure"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261214073223.78788-1-baohua@kernel.org
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - 89d6275c84ce "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - f7367aef6dbb "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-      - 2fbb770f2e5b "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
+      - b45b67a7fdb0 "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
-    - eeb21d22a3e1 "mm/mglru: reset the Bloom filter under mm_list->lock to avoid a memory leak"
+    - series "mm/userfaultfd: various fixes". (5 commits)
+      - 2635f7837b55 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
+        - Authored by a maintainer, reviewed by no role player
+      - 0d6ccc68924d "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
+        - Authored by a maintainer, reviewed by no role player
+      - 61ad5e9e9dc9 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
+        - Authored by a maintainer, reviewed by no role player
+      - e9fe73ba32af "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
+    - 7f6dee159a43 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+    - db7da7c4a925 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
       - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261212091933.58467-1-baohua@kernel.org
-    - 06d5d02207fc "percpu: skip sidelined slot in pcpu_balance_populated()"
+      - Link: https://patch.msgid.link/20261214200839.47372-1-baohua@kernel.org
+    - f2f00a12fd1f "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
+    - a5cffe333a92 "mm/swap: update stale comments in get_swap_device()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
+    - 4506117f0962 "mm/mglru: account refaults regardless of the evicting memcg"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261211073611.3162162-1-ridong.chen@linux.dev
+      - Link: : https://lore.kernel.org/20261214041540.81329-2-lianux.mm@gmail.com
+    - f666df99ca06 "kasan: fix resampling of mempool page unpoisoning"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261201-fix-mempool-resample-v1-1-79bdf0278f68@google.com
+    - 35d70208366d "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261214134257.37706-1-mhocko@kernel.org
+    - 4eae942d6b6f "mm/vmemmap-optimization: remove the single replacement page assumption"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214095354.4174174-1-songmuchun@bytedance.com
+    - a863fa1cb97f "mm: zswap: avoid OOM kills during zswap writeback"
+      - Authored by a maintainer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261209194716.661271-1-yosry@kernel.org
+    - 975abc6aeb25 "percpu: skip sidelined slot in pcpu_balance_populated()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/18e88cd2a725491b.3137322e32332e3235332e313736.c1dd7.0000sendgmr@google.com
-- mm-new: 5 total, 1 (4) series, 1 non-series commits
+- mm-new: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
-    - maintainer, no role : 4 commits
   - full commits list
-    - series "mm/userfaultfd: various fixes". (5 commits)
-      - ce37fc5584c8 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
-        - Authored by a maintainer, reviewed by no role player
-      - 1634283a1a09 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
-        - Authored by a maintainer, reviewed by no role player
-      - 2571c66b13b9 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
-        - Authored by a maintainer, reviewed by no role player
-      - 99ffc666d238 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (4/5)
-        - Authored by a maintainer, reviewed by no role player
-    - 4fc3951ad1cc "tools/mm/thp_swap_allocator_test: Also print swapin counters"
+    - cd420a9aeec7 "tools/mm/thp_swap_allocator_test: also print swapin counters"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
       - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
+      - Link: : https://lore.kernel.org/ayAJ3e56VoCZgsyY@quatroqueijos.cascardo.eti.br
 - mm-nonmm-stable: 6 total, 0 (4) series, 2 non-series commits
   - author/reviewer role stat
     - no role, no role : 2 commits

@@ -10,19 +10,27 @@
     - no role, maintainer: 14 -> 14 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, maintainer: 13 -> 13 commits (no change)
-- mm-unstable: 36 -> 38 commits
-  - series: 2 (31) -> 3 (33)
-    - no role, no role : 35 -> 37 commits
+- mm-unstable: 38 -> 38 commits (no change)
+  - series: 3 (33) -> 3 (33) (no change)
+    - no role, no role : 37 -> 37 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-  - new commits
-    - series "mm: Vmemmap optimization documentation updates", v2. (3)
-      - 89d6275c84ce "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
+  - changed commits
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - 24e010c326cb "mm/hugetlb_cma: reset hugetlb_cma_size if the arch doesn't support it (8/32)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-      - 2fbb770f2e5b "Documentation/mm: generalize vmemmap optimization documentation (2/3)"
+        - added "Reviewed-by: Oscar Salvador (SUSE) <osalvador@kernel.org>"
+        - dropped "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-10-c58829b0625c@kernel.org
+      - 54ac306d380b "hugetlbfs: don't zero poisoned pages in a hole punch (12/32)"
         - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
+        - added "Reviewed-by: Oscar Salvador (SUSE) <osalvador@kernel.org>"
+        - dropped "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-14-c58829b0625c@kernel.org
+      - 03c11814ebfc "hugetlbfs: fix deadlock between hole punching and memory failure (13/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Acked-by: Oscar Salvador (SUSE) <osalvador@kernel.org>"
+        - dropped "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

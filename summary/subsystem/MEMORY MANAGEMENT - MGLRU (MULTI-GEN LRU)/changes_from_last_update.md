@@ -9,25 +9,25 @@
     - no role, reviewer: 6 -> 6 commits (no change)
     - no role, maintainer: 4 -> 4 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
-- mm-unstable: 50 -> 53 commits
+- mm-unstable: 53 -> 54 commits
   - series: 4 (45) -> 4 (45) (no change)
-    - no role, nobody: 1 -> 2 commits
+    - no role, nobody: 2 -> 2 commits (no change)
     - no role, no role : 6 -> 6 commits (no change)
-    - no role, reviewer: 15 -> 17 commits
-    - no role, maintainer: 8 -> 8 commits (no change)
+    - no role, reviewer: 17 -> 17 commits (no change)
+    - no role, maintainer: 8 -> 9 commits
     - reviewer, nobody: 1 -> 1 commits (no change)
     - maintainer, nobody: 2 -> 2 commits (no change)
     - maintainer, no role : 13 -> 13 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
   - new commits
-    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
+    - db7da7c4a925 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
       - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
-      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
-      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
-    - 92076154ee0a "mm/mglru: allow drained aging at extreme swappiness under higher pressure"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261214073223.78788-1-baohua@kernel.org
+      - Link: https://patch.msgid.link/20261214200839.47372-1-baohua@kernel.org
+    - 4506117f0962 "mm/mglru: account refaults regardless of the evicting memcg"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261211073611.3162162-1-ridong.chen@linux.dev
+      - Link: : https://lore.kernel.org/20261214041540.81329-2-lianux.mm@gmail.com
+  - dropped commits
     - eeb21d22a3e1 "mm/mglru: reset the Bloom filter under mm_list->lock to avoid a memory leak"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261212091933.58467-1-baohua@kernel.org

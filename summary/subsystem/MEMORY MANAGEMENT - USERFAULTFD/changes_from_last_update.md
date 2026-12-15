@@ -7,29 +7,50 @@
   - series: 4 (9) -> 4 (9) (no change)
     - no role, no role : 14 -> 14 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-- mm-unstable: 1 -> 2 commits
-  - series: 0 (1) -> 0 (2)
-    - no role, no role : 1 -> 2 commits
+- mm-unstable: 2 -> 6 commits
+  - series: 0 (2) -> 1 (6)
+    - no role, no role : 2 -> 2 commits (no change)
+    - maintainer, no role : 0 -> 4 commits
   - changed commits
     - series "userfaultfd: UFFDIO_MOVE fixes". (2)
-      - 848003042a02 "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
+      - 417710cdf67b "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
         - Authored by no role player, reviewed by no role player
-        - branch: mm-new -> mm-unstable
+        - added "Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name"
+        - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
+        - added "Reviewed-by: David Hildenbrand (Arm) <david@kernel.org>"
+        - added "Tested-by: Chris Down <chris@chrisdown.name>"
+        - dropped "Cc: David Hildenbrand <david@kernel.org>"
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
-- mm-new: 1 -> 4 commits
-  - series: 0 (1) -> 1 (4)
-    - no role, no role : 1 -> 0 commits
-    - maintainer, no role : 0 -> 4 commits
-  - new commits
+        - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
     - series "mm/userfaultfd: various fixes". (5)
-      - ce37fc5584c8 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
+      - 2635f7837b55 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
         - Authored by a maintainer, reviewed by no role player
-      - 1634283a1a09 "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
+        - branch: mm-new -> mm-unstable
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+      - 0d6ccc68924d "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
         - Authored by a maintainer, reviewed by no role player
-      - 2571c66b13b9 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
+        - branch: mm-new -> mm-unstable
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+      - 61ad5e9e9dc9 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
         - Authored by a maintainer, reviewed by no role player
-      - 99ffc666d238 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (4/5)"
+        - branch: mm-new -> mm-unstable
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+      - e9fe73ba32af "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (3/5)"
         - Authored by a maintainer, reviewed by no role player
+        - branch: mm-new -> mm-unstable
+        - added "[akpm@linux-foundation.org: s/dst_ptep/old_dst_pte/, per Mike]"
+        - added "Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org"
+        - added "Fixes: fe2567eb5521 ("mm/shmem: allow uffd wr-protect none pte for file-backed mem")"
+        - added "Fixes: 2bad466cc9d9 ("mm/uffd: UFFD_FEATURE_WP_UNPOPULATED")"
+        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
+        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
+        - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
+- mm-new: 4 -> 0 commits
+  - series: 1 (4) -> 0 (0)
+    - maintainer, no role : 4 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

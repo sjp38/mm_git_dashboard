@@ -10,25 +10,24 @@
     - no role, reviewer: 2 -> 2 commits (no change)
     - no role, maintainer: 6 -> 6 commits (no change)
     - maintainer, no role : 1 -> 1 commits (no change)
-- mm-unstable: 14 -> 16 commits
-  - series: 1 (13) -> 2 (14)
-    - no role, no role : 5 -> 6 commits
-    - no role, reviewer: 2 -> 3 commits
+- mm-unstable: 16 -> 17 commits
+  - series: 2 (14) -> 2 (14) (no change)
+    - no role, no role : 6 -> 7 commits
+    - no role, reviewer: 3 -> 3 commits (no change)
     - no role, maintainer: 2 -> 2 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, reviewer: 2 -> 2 commits (no change)
   - new commits
-    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
+    - f2f00a12fd1f "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
+  - changed commits
+    - 669a042484a1 "mm: make mm_count an atomic_long_t"
       - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
-      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
-      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
-    - series "mm: Vmemmap optimization documentation updates", v2. (3)
-      - 89d6275c84ce "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
+      - added "Reviewed-by: Lorenzo Stoakes (ARM) <ljs@kernel.org>"
+      - dropped "Cc: Lorenzo Stoakes <ljs@kernel.org>"
+      - Link: https://patch.msgid.link/20261209214808.21440-1-mason@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

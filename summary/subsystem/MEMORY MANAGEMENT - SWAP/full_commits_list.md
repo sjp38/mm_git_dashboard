@@ -41,24 +41,28 @@
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
       - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-- mm-unstable: 4 total, 0 (1) series, 3 non-series commits
+- mm-unstable: 5 total, 0 (1) series, 4 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
+    - no role, reviewer: 1 commits
     - maintainer, no role : 1 commits
     - maintainer, maintainer: 2 commits
   - full commits list
-      - 79dc1de86b5b "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - ca72da8b36d2 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-    - 7446985b6a91 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - c0707ed61596 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 5ab57f7604ee "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - e8606b9f94e3 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - 1162da2ca9bf "mm/swap: remove unused swap_entry_order()"
+    - 500a3bcd56bf "mm/swap: remove unused swap_entry_order()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
+    - a5cffe333a92 "mm/swap: update stale comments in get_swap_device()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 2 total, 0 (2) series, 0 non-series commits
   - author/reviewer role stat

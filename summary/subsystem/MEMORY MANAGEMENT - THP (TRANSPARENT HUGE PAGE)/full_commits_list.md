@@ -4,8 +4,8 @@
 - mm-stable: 17 total, 3 (10) series, 7 non-series commits
   - author/reviewer role stat
     - no role, nobody: 3 commits
-    - no role, no role : 8 commits
-    - no role, reviewer: 2 commits
+    - no role, no role : 9 commits
+    - no role, reviewer: 1 commits
     - no role, maintainer: 4 commits
   - full commits list
     - 29f83c8bb5f2 "selftests/mm: skip collapse_compound_extreme() on THP allocation failure"
@@ -32,7 +32,7 @@
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
     - 41e1b45fa094 "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
-      - Authored by no role player, reviewed by a reviewer
+      - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
       - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
     - 6dfcda84a6f8 "selftests/mm: handle child status safely in khugepaged"
@@ -82,24 +82,25 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-      - 8125da990904 "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+      - a6683e2637cb "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
-      - bb5a8866e83b "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
+      - 5986e04329bc "mm/khugepaged: convert to LRU refs based operations for MGLRU" (12/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-13-9a20fce0c70d@tencent.com
-      - d2228ea4b934 "mm: factor out folio_mark_accessed_vma()" (14/19)
+      - 01ac6e66a8c5 "mm: factor out folio_mark_accessed_vma()" (14/19)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
         - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - 05e39456034c "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
+      - e5f9fac5737f "mm/huge_memory: mark folio as accessed more accurately on split" (15/19)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-16-9a20fce0c70d@tencent.com
     - series "userfaultfd: UFFDIO_MOVE fixes". (2 commits)
-      - 23cc36d5824d "userfaultfd: keep clean THPs clean in UFFDIO_MOVE" (0/2)
+      - 8579be46418a "userfaultfd: keep clean THPs clean in UFFDIO_MOVE" (0/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
+        - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

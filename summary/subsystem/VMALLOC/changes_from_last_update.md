@@ -7,25 +7,28 @@
 - mm-stable: 10 -> 10 commits (no change)
   - series: 1 (9) -> 1 (9) (no change)
     - no role, no role : 10 -> 10 commits (no change)
-- mm-unstable: 2 -> 3 commits
+- mm-unstable: 3 -> 4 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 2 -> 1 commits
-    - no role, no role : 0 -> 2 commits
+    - no role, nobody: 1 -> 2 commits
+    - no role, no role : 2 -> 2 commits (no change)
+  - new commits
+    - 7f6dee159a43 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
   - changed commits
-    - 937ada45e554 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
+    - c4215c78ac02 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
       - Authored by no role player, reviewed by no role player
-      - added "Reviewed-by: Hao Ge <hao.ge@linux.dev>"
-      - added "Reviewed-by: Baoquan He <baoquan.he@linux.dev>"
-      - dropped "Cc: Baoquan He <baoquan.he@linux.dev>"
+      - added "Closes: https://sashiko.dev/#/bug/linux-a99dfd25-ba6c-40a4-94db-2046a2d97d70"
       - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
-    - 947baf36adcf "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+    - 187ac67229d6 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
-      - branch: mm-new -> mm-unstable
+      - added "Fixes: 41d88484c71c ("x86/mm/pat: restore large ROX pages after fragmentation")"
+      - dropped "Fixes: 41d88484c71cd ("x86/mm/pat: restore large ROX pages after fragmentation")"
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-- mm-new: 1 -> 0 commits
+- mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 0 commits
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

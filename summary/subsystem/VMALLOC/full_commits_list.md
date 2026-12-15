@@ -54,20 +54,24 @@
       - 4e3b834ceaef "mm/vmalloc: avoid false sharing with drain_vmap_work" (12/13)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20260825104659.100134-1-jonaszhou-oc@zhaoxin.com
-- mm-unstable: 3 total, 0 (0) series, 3 non-series commits
+- mm-unstable: 4 total, 0 (0) series, 4 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 1 commits
+    - no role, nobody: 2 commits
     - no role, no role : 2 commits
   - full commits list
-    - 424eee064725 "lib/test_vmalloc: check vrealloc page counts and data ranges"
+    - 5bd2c6117647 "lib/test_vmalloc: check vrealloc page counts and data ranges"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261128063608.3434982-1-wangxuewen_ky@163.com
-    - 937ada45e554 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
+    - c4215c78ac02 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
-    - 947baf36adcf "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+    - 187ac67229d6 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+    - 7f6dee159a43 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

@@ -48,11 +48,11 @@
     - maintainer, reviewer: 1 commits
   - full commits list
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - d666848fc1fb "alloc_tag: add trace events for tracing allocations" (0/5)
+      - 7ec1861baf3e "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
-      - e26cde6321a5 "mm/show_mem: avoid unsafe locking when reporting allocation profiling" (2/3)
+      - 8f90a0c0b13e "mm/show_mem: avoid unsafe locking when reporting allocation profiling" (2/3)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

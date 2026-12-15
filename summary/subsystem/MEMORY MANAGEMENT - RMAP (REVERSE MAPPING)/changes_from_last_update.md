@@ -10,6 +10,13 @@
 - mm-unstable: 2 -> 2 commits (no change)
   - series: 0 (2) -> 0 (2) (no change)
     - no role, no role : 2 -> 2 commits (no change)
+  - changed commits
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - 03c11814ebfc "hugetlbfs: fix deadlock between hole punching and memory failure (13/32)"
+        - Authored by no role player, reviewed by no role player
+        - added "Acked-by: Oscar Salvador (SUSE) <osalvador@kernel.org>"
+        - dropped "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

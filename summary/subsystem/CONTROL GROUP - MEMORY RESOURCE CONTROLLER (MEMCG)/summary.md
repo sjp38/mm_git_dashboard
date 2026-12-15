@@ -9,9 +9,9 @@
     - maintainer, nobody: 2 commits
     - maintainer, no role : 2 commits
     - maintainer, reviewer: 4 commits
-- mm-unstable: 8 total, 1 (3) series, 5 non-series commits
+- mm-unstable: 9 total, 1 (3) series, 6 non-series commits
   - author/reviewer role stat
-    - no role, no role : 2 commits
+    - no role, no role : 3 commits
     - no role, reviewer: 3 commits
     - no role, maintainer: 1 commits
     - maintainer, maintainer: 2 commits

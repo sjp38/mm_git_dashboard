@@ -51,16 +51,19 @@
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
         - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
-- mm-unstable: 2 total, 0 (0) series, 2 non-series commits
+- mm-unstable: 3 total, 0 (0) series, 3 non-series commits
   - author/reviewer role stat
-    - maintainer, maintainer: 2 commits
+    - maintainer, maintainer: 3 commits
   - full commits list
-    - 7446985b6a91 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - c0707ed61596 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 5ab57f7604ee "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - e8606b9f94e3 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+    - a863fa1cb97f "mm: zswap: avoid OOM kills during zswap writeback"
+      - Authored by a maintainer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261209194716.661271-1-yosry@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

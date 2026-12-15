@@ -8,18 +8,14 @@
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, no role : 4 -> 4 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-- mm-unstable: 0 -> 1 commits
+- mm-unstable: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, maintainer: 0 -> 1 commits
-  - changed commits
+    - maintainer, maintainer: 1 -> 0 commits
+  - dropped commits
     - c4e933ec4f2a "mm/zsmalloc: pin the module once its movable_ops are registered"
       - Authored by a maintainer, reviewed by a maintainer
-      - branch: mm-new -> mm-unstable
-      - added "Reviewed-by: Sergey Senozhatsky <senozhatsky@chromium.org>"
-      - dropped "Cc: Sergey Senozhatsky <senozhatsky@chromium.org>"
-- mm-new: 1 -> 0 commits
+- mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, nobody: 1 -> 0 commits
 - mm-nonmm-stable: 2 -> 2 commits (no change)
   - series: 0 (1) -> 0 (1) (no change)
     - no role, maintainer: 1 -> 1 commits (no change)

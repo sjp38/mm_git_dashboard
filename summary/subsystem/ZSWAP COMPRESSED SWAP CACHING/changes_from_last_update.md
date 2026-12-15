@@ -7,9 +7,13 @@
   - series: 2 (8) -> 2 (8) (no change)
     - no role, maintainer: 10 -> 10 commits (no change)
     - maintainer, maintainer: 3 -> 3 commits (no change)
-- mm-unstable: 2 -> 2 commits (no change)
+- mm-unstable: 2 -> 3 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, maintainer: 2 -> 2 commits (no change)
+    - maintainer, maintainer: 2 -> 3 commits
+  - new commits
+    - a863fa1cb97f "mm: zswap: avoid OOM kills during zswap writeback"
+      - Authored by a maintainer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261209194716.661271-1-yosry@kernel.org
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

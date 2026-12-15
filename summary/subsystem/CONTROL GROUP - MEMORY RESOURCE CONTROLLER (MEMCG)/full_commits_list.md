@@ -127,43 +127,46 @@
       - 7e88edffe8d5 "selftests: cgroup: don't report success when socket() fails in tcp_client()" (3/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211-for-selftests-cgroup-v2-4-2b322c75c4d8@kylinos.cn
-- mm-unstable: 8 total, 1 (3) series, 5 non-series commits
+- mm-unstable: 9 total, 1 (3) series, 6 non-series commits
   - author/reviewer role stat
-    - no role, no role : 2 commits
+    - no role, no role : 3 commits
     - no role, reviewer: 3 commits
     - no role, maintainer: 1 commits
     - maintainer, maintainer: 2 commits
   - full commits list
-    - f251caf7b6d0 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
+    - 2796b17ac689 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261210083855.482119-1-hui.zhu@linux.dev
     - series "mm/vmscan: move tracepoints to mm/ and add MGLRU tracepoints", v7. (7 commits)
-      - 0afc4624ead7 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
+      - 216ce7161b08 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104130817.849089-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261104130817.849089-2-ridong.chen@linux.dev
         - Link: https://lore.kernel.org/linux-mm/20260916095122.50cbb620@robin/ [1]
-    - 9c627b7c4c57 "mm: memcg: always move nr_pages on reparenting for all zones"
+    - 70ae92bd0af6 "mm: memcg: always move nr_pages on reparenting for all zones"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
       - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-      - 8d1effcb41bf "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
+      - b956bd9c35b1 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com
-      - d6df2f17e7d2 "mm/memcg: add folio-based lruvec live helper" (2/19)
+      - 61f2fc3fd558 "mm/memcg: add folio-based lruvec live helper" (2/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-3-9a20fce0c70d@tencent.com
-    - 7446985b6a91 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - c0707ed61596 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 5ab57f7604ee "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - e8606b9f94e3 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
+    - 755c77f36eff "mm/mglru: reparent without aging the parent memcg"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
       - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
       - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
+    - 103aaba3bef3 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/801e4a5faf956d31f851f91f11804f0f85534c93.1797189982.git.chris@chrisdown.name
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

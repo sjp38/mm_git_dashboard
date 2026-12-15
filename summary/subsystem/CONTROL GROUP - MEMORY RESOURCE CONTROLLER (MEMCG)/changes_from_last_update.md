@@ -11,18 +11,16 @@
     - maintainer, nobody: 2 -> 2 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
-- mm-unstable: 7 -> 8 commits
+- mm-unstable: 8 -> 9 commits
   - series: 1 (3) -> 1 (3) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
-    - no role, reviewer: 2 -> 3 commits
+    - no role, no role : 2 -> 3 commits
+    - no role, reviewer: 3 -> 3 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, maintainer: 2 -> 2 commits (no change)
   - new commits
-    - e785dc096158 "mm/mglru: reparent without aging the parent memcg"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
-      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
-      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
+    - 103aaba3bef3 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/801e4a5faf956d31f851f91f11804f0f85534c93.1797189982.git.chris@chrisdown.name
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
