@@ -3,17 +3,26 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 13 -> 13 commits (no change)
+- mm-stable: 13 -> 16 commits
   - series: 2 (8) -> 2 (8) (no change)
     - no role, maintainer: 10 -> 10 commits (no change)
-    - maintainer, maintainer: 3 -> 3 commits (no change)
-- mm-unstable: 2 -> 3 commits
-  - series: 0 (0) -> 0 (0) (no change)
-    - maintainer, maintainer: 2 -> 3 commits
-  - new commits
-    - a863fa1cb97f "mm: zswap: avoid OOM kills during zswap writeback"
+    - maintainer, maintainer: 3 -> 6 commits
+  - changed commits
+    - d2bd68400427 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
+    - 118c7026397e "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+    - 78d2f14c6b12 "mm: zswap: avoid OOM kills during zswap writeback"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
       - Link: https://patch.msgid.link/20261209194716.661271-1-yosry@kernel.org
+- mm-unstable: 3 -> 0 commits
+  - series: 0 (0) -> 0 (0) (no change)
+    - maintainer, maintainer: 3 -> 0 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

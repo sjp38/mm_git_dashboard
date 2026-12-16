@@ -6,13 +6,9 @@
 - mm-stable: 1 -> 1 commits (no change)
   - series: 0 (1) -> 0 (1) (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-- mm-unstable: 0 -> 1 commits
+- mm-unstable: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 0 -> 1 commits
-  - new commits
-    - f666df99ca06 "kasan: fix resampling of mempool page unpoisoning"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261201-fix-mempool-resample-v1-1-79bdf0278f68@google.com
+    - no role, maintainer: 1 -> 1 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

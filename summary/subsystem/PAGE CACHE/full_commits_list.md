@@ -1,10 +1,12 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 9 total, 1 (2) series, 7 non-series commits
+- mm-stable: 14 total, 2 (7) series, 7 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
-    - no role, maintainer: 8 commits
+    - no role, no role : 2 commits
+    - no role, maintainer: 10 commits
+    - maintainer, no role : 1 commits
   - full commits list
     - 22e5858710d8 "mm/filemap: clear page cache marks once when removing a folio"
       - Authored by no role player, reviewed by a maintainer
@@ -37,32 +39,27 @@
     - 0a8cee31b50e "mm/page-writeback: avoid 32-bit truncation of balanced_dirty_ratelimit"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/tencent_8B77365D820A03A16DF87AB48716BB531C07@qq.com
-- mm-unstable: 5 total, 1 (5) series, 0 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 2 commits
-    - no role, maintainer: 2 commits
-    - maintainer, no role : 1 commits
-  - full commits list
-      - c76987224f60 "mm: cachestat: count each page only once" (1/6)
+      - 1dfdf842fa61 "mm: cachestat: count each page only once" (1/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-2-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115635.8346206195d50372@chrisdown.name
-      - b2167b357fcb "mm: cachestat: restart the walk after each entry" (2/6)
+      - 440f463f3926 "mm: cachestat: restart the walk after each entry" (2/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-3-50a2ed382b61@kernel.org
         - Link: : https://lore.kernel.org/20261114115640.c707f5c9496fcea4@chrisdown.name
     - series "mm: continue vma_flags_t conversion", v2. (11 commits)
-      - e750a238a9a0 "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
+      - a5c29c541204 "mm/filemap: convert fault and readahead logic to use vma_flags_t" (0/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261124-late-2026-vma-flags-v2-0-bf3fade93064@kernel.org
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-1-bf3fade93064@kernel.org
-      - 6476c97b443c "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
+      - 652567257593 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
         - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-      - ca72da8b36d2 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - 68a368e2aee1 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 1 total, 1 (1) series, 0 non-series commits
   - author/reviewer role stat

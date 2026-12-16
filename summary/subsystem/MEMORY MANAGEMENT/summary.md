@@ -3,34 +3,30 @@
   - author/reviewer role stat
     - no role, no role : 1 commits
     - no role, maintainer: 5 commits
-- mm-hotfixes-unstable: 2 total, 1 (2) series, 0 non-series commits
+- mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
+- mm-stable: 401 total, 57 (294) series, 107 non-series commits
   - author/reviewer role stat
-    - maintainer, no role : 2 commits
-- mm-stable: 273 total, 43 (188) series, 85 non-series commits
-  - author/reviewer role stat
-    - no role, nobody: 12 commits
-    - no role, no role : 95 commits
-    - no role, reviewer: 16 commits
-    - no role, maintainer: 79 commits
+    - no role, nobody: 19 commits
+    - no role, no role : 154 commits
+    - no role, reviewer: 34 commits
+    - no role, maintainer: 96 commits
     - reviewer, nobody: 1 commits
     - reviewer, maintainer: 3 commits
-    - maintainer, nobody: 7 commits
-    - maintainer, no role : 39 commits
-    - maintainer, reviewer: 4 commits
-    - maintainer, maintainer: 17 commits
-- mm-unstable: 145 total, 16 (113) series, 32 non-series commits
+    - maintainer, nobody: 12 commits
+    - maintainer, no role : 52 commits
+    - maintainer, reviewer: 10 commits
+    - maintainer, maintainer: 20 commits
+- mm-unstable: 22 total, 4 (13) series, 9 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 10 commits
-    - no role, no role : 64 commits
-    - no role, reviewer: 20 commits
-    - no role, maintainer: 22 commits
-    - maintainer, nobody: 5 commits
-    - maintainer, no role : 15 commits
-    - maintainer, reviewer: 6 commits
-    - maintainer, maintainer: 3 commits
-- mm-new: 1 total, 0 (0) series, 1 non-series commits
+    - no role, nobody: 4 commits
+    - no role, no role : 6 commits
+    - no role, reviewer: 2 commits
+    - no role, maintainer: 6 commits
+    - maintainer, no role : 4 commits
+- mm-new: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
+    - no role, no role : 1 commits
 - mm-nonmm-stable: 6 total, 0 (4) series, 2 non-series commits
   - author/reviewer role stat
     - no role, no role : 2 commits

@@ -1,9 +1,9 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 15 total, 4 (9) series, 6 non-series commits
+- mm-stable: 17 total, 4 (11) series, 6 non-series commits
   - author/reviewer role stat
-    - no role, no role : 14 commits
+    - no role, no role : 16 commits
     - no role, maintainer: 1 commits
   - full commits list
     - 112cad7ee919 "userfaultfd: docs: fix an error code, two names and the POLLERR cause"
@@ -68,26 +68,25 @@
       - 0d6153c3e4af "userfaultfd: mark zero pages moved by UFFDIO_MOVE soft-dirty" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-2-308ce557a7b6@kernel.org
-- mm-unstable: 6 total, 1 (6) series, 0 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 2 commits
-    - maintainer, no role : 4 commits
-  - full commits list
-      - 515be9bcf340 "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+      - 494c527a19cc "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
-      - 417710cdf67b "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE" (1/2)
+      - b6cd96d48afb "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
         - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
+- mm-unstable: 4 total, 1 (4) series, 0 non-series commits
+  - author/reviewer role stat
+    - maintainer, no role : 4 commits
+  - full commits list
     - series "mm/userfaultfd: various fixes". (5 commits)
-      - 2635f7837b55 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
+      - 253c0946c734 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
         - Authored by a maintainer, reviewed by no role player
-      - 0d6ccc68924d "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
+      - 1e8f04bdf2a8 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
         - Authored by a maintainer, reviewed by no role player
-      - 61ad5e9e9dc9 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
+      - bb243c341862 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
         - Authored by a maintainer, reviewed by no role player
-      - e9fe73ba32af "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
+      - 07083d1fe36c "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
         - Authored by a maintainer, reviewed by no role player
         - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

@@ -3,16 +3,29 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 11 -> 11 commits (no change)
-  - series: 0 (7) -> 0 (7) (no change)
+- mm-stable: 11 -> 13 commits
+  - series: 0 (7) -> 1 (9)
     - no role, nobody: 1 -> 1 commits (no change)
     - no role, no role : 6 -> 6 commits (no change)
     - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 3 -> 3 commits (no change)
-- mm-unstable: 2 -> 2 commits (no change)
-  - series: 1 (2) -> 1 (2) (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, reviewer: 1 -> 1 commits (no change)
+    - no role, maintainer: 3 -> 4 commits
+    - maintainer, reviewer: 0 -> 1 commits
+  - changed commits
+    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5)
+      - cb53da82e4f9 "alloc_tag: add trace events for tracing allocations (0/5)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
+        - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
+    - series "alloc_tag: fixes for module tag area handling and the show_mem() report", v3. (3)
+      - bffe28f0ade8 "mm/show_mem: avoid unsafe locking when reporting allocation profiling (2/3)"
+        - Authored by a maintainer, reviewed by a reviewer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
+- mm-unstable: 2 -> 0 commits
+  - series: 1 (2) -> 0 (0)
+    - no role, maintainer: 1 -> 0 commits
+    - maintainer, reviewer: 1 -> 0 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

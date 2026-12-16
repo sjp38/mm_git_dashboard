@@ -1,12 +1,13 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 11 total, 0 (7) series, 4 non-series commits
+- mm-stable: 13 total, 1 (9) series, 4 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
     - no role, no role : 6 commits
     - no role, reviewer: 1 commits
-    - no role, maintainer: 3 commits
+    - no role, maintainer: 4 commits
+    - maintainer, reviewer: 1 commits
   - full commits list
     - dfa47ad45449 "mm/page_alloc: remove unneeded forward declaration of __free_pages_ok()"
       - Authored by no role player, reviewed by a maintainer
@@ -42,19 +43,15 @@
       - d53b5164649e "mm/page_owner: also check PageTail before reading memcg_data" (1/2)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-2-f70e947fec85@samsung.com
-- mm-unstable: 2 total, 1 (2) series, 0 non-series commits
-  - author/reviewer role stat
-    - no role, maintainer: 1 commits
-    - maintainer, reviewer: 1 commits
-  - full commits list
     - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
-      - 7ec1861baf3e "alloc_tag: add trace events for tracing allocations" (0/5)
+      - cb53da82e4f9 "alloc_tag: add trace events for tracing allocations" (0/5)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
         - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
-      - 8f90a0c0b13e "mm/show_mem: avoid unsafe locking when reporting allocation profiling" (2/3)
+      - bffe28f0ade8 "mm/show_mem: avoid unsafe locking when reporting allocation profiling" (2/3)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261211030041.2301648-4-surenb@google.com
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

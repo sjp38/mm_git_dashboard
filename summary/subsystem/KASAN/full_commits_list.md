@@ -12,7 +12,7 @@
   - author/reviewer role stat
     - no role, maintainer: 1 commits
   - full commits list
-    - f666df99ca06 "kasan: fix resampling of mempool page unpoisoning"
+    - 7270af27848e "kasan: fix resampling of mempool page unpoisoning"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261201-fix-mempool-resample-v1-1-79bdf0278f68@google.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

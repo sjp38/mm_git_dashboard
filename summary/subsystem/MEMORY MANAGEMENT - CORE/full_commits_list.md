@@ -1,13 +1,15 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 24 total, 3 (14) series, 10 non-series commits
+- mm-stable: 39 total, 4 (27) series, 12 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
-    - no role, no role : 14 commits
-    - no role, reviewer: 2 commits
-    - no role, maintainer: 6 commits
-    - maintainer, no role : 1 commits
+    - no role, no role : 19 commits
+    - no role, reviewer: 5 commits
+    - no role, maintainer: 8 commits
+    - maintainer, nobody: 1 commits
+    - maintainer, no role : 3 commits
+    - maintainer, reviewer: 2 commits
   - full commits list
     - 85538ea66fec "mm/vmstat: annotate data race in zone_page_state_snapshot()"
       - Authored by no role player, reviewed by a reviewer
@@ -97,75 +99,73 @@
         - Link: https://patch.msgid.link/20261208034431.2106799-2-songmuchun@bytedance.com
         - Link: https://lore.kernel.org/20260903122128.12264-4-songmuchun@bytedance.com/ [1]
         - Link: https://lore.kernel.org/20261205121205.83068-1-songmuchun@bytedance.com/ [2]
-- mm-unstable: 17 total, 2 (14) series, 3 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 7 commits
-    - no role, reviewer: 3 commits
-    - no role, maintainer: 2 commits
-    - maintainer, nobody: 1 commits
-    - maintainer, no role : 2 commits
-    - maintainer, reviewer: 2 commits
-  - full commits list
     - series "mm/vma: ensure VMA flag operations are constant-folded". (2 commits)
-      - 78877d93f17b "mm/vma: fix mk_vma_flags() failing to constant-fold" (0/2)
+      - e6c8a8e5ec5d "mm/vma: fix mk_vma_flags() failing to constant-fold" (0/2)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261207-fix-gcc-vma-flags-folding-v1-0-fe21254695c2@kernel.org
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-1-fe21254695c2@kernel.org
         - Link: https://lore.kernel.org/all/CAEf4BzaZCcCUi4Gb7euH=cB1Oqy06hiw7nF5L72VA0fh_HUjHQ@mail.gmail.com/ [0]
-      - 515be9bcf340 "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+      - 494c527a19cc "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
-      - 07fb20055e38 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
+      - 146eba446253 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
-      - 6476c97b443c "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
+      - 652567257593 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze" (10/11)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
         - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-      - 3b67a5b8bfef "mm/mglru: deactivate anon folios into the oldest generation" (1/2)
+      - d7d51e6c8c34 "mm/mglru: deactivate anon folios into the oldest generation" (1/2)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
-      - 8ac60e6f1ec1 "mm/hugetlb: only check PMD table sharing for PMD-sized folios" (22/32)
+      - dd6cad71fffa "mm/hugetlb: only check PMD table sharing for PMD-sized folios" (22/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-24-c58829b0625c@kernel.org
-      - a52cc68879f9 "mm/hugetlb: count migration entries at fork and unmap" (27/32)
+      - a04262eb7776 "mm/hugetlb: count migration entries at fork and unmap" (27/32)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-29-c58829b0625c@kernel.org
-      - f162cac5b298 "mm/mglru: make generation page counters atomic" (4/19)
+      - 89f1c798647f "mm/mglru: make generation page counters atomic" (4/19)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-5-9a20fce0c70d@tencent.com
-      - 6f907057dbe2 "mm/mglru: frequency guided workingset promotion (MGLRU-FG)" (6/19)
+      - cfd4c94362f0 "mm/mglru: frequency guided workingset promotion (MGLRU-FG)" (6/19)
         - Authored by a maintainer, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-7-9a20fce0c70d@tencent.com
-      - 01ac6e66a8c5 "mm: factor out folio_mark_accessed_vma()" (14/19)
+      - 2bfa4b182652 "mm: factor out folio_mark_accessed_vma()" (14/19)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
         - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - b3987761268a "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
+      - 8e32b095b3a2 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
-      - 939e46682e92 "mm/mglru: make folio_inc_lru_refs lruvec lockless" (18/19)
+      - 01d3dc4f6473 "mm/mglru: make folio_inc_lru_refs lruvec lockless" (18/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-19-9a20fce0c70d@tencent.com
-      - b0f1fd16a8f2 "mm/mglru: cache the last memcg node, make tail insertion constant time" (2/5)
+      - 69df4b4ecda1 "mm/mglru: cache the last memcg node, make tail insertion constant time" (2/5)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
-    - 669a042484a1 "mm: make mm_count an atomic_long_t"
+    - b8d40ec4603f "mm: make mm_count an atomic_long_t"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261209214808.21440-1-mason@kernel.org
-    - 755c77f36eff "mm/mglru: reparent without aging the parent memcg"
+    - 9104a488e4d1 "mm/mglru: reparent without aging the parent memcg"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
       - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
       - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
+- mm-unstable: 3 total, 1 (2) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 3 commits
+  - full commits list
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - f7367aef6dbb "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - 1ca4d2421b8d "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-    - f2f00a12fd1f "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+    - 60603d845629 "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
+      - 9e45669c4943 "mm/mlock: don't mlock ZONE_DEVICE folios" (1/4)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-2-e6449ef993cc@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

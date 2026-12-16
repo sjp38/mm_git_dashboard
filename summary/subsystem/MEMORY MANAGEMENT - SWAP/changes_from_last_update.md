@@ -3,21 +3,38 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 9 -> 9 commits (no change)
-  - series: 2 (6) -> 2 (6) (no change)
+- mm-stable: 9 -> 13 commits
+  - series: 2 (6) -> 2 (7)
+    - no role, nobody: 0 -> 1 commits
     - no role, reviewer: 4 -> 4 commits (no change)
     - no role, maintainer: 2 -> 2 commits (no change)
     - reviewer, maintainer: 3 -> 3 commits (no change)
-- mm-unstable: 4 -> 5 commits
-  - series: 0 (1) -> 0 (1) (no change)
-    - no role, nobody: 1 -> 1 commits (no change)
-    - no role, reviewer: 0 -> 1 commits
-    - maintainer, no role : 1 -> 1 commits (no change)
-    - maintainer, maintainer: 2 -> 2 commits (no change)
-  - new commits
-    - a5cffe333a92 "mm/swap: update stale comments in get_swap_device()"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
+    - maintainer, no role : 0 -> 1 commits
+    - maintainer, maintainer: 0 -> 2 commits
+  - changed commits
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
+      - 68a368e2aee1 "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
+    - d2bd68400427 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
+    - 118c7026397e "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+      - Authored by a maintainer, reviewed by a maintainer
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
+    - 9cd606876a83 "mm/swap: remove unused swap_entry_order()"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
+- mm-unstable: 5 -> 1 commits
+  - series: 0 (1) -> 0 (0)
+    - no role, nobody: 1 -> 0 commits
+    - no role, reviewer: 1 -> 1 commits (no change)
+    - maintainer, no role : 1 -> 0 commits
+    - maintainer, maintainer: 2 -> 0 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 2 -> 2 commits (no change)

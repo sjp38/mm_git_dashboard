@@ -3,20 +3,23 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 2 -> 2 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 1 commits (no change)
+- mm-stable: 2 -> 4 commits
+  - series: 0 (0) -> 0 (2)
+    - no role, no role : 1 -> 3 commits
     - no role, maintainer: 1 -> 1 commits (no change)
-- mm-unstable: 2 -> 2 commits (no change)
-  - series: 0 (2) -> 0 (2) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
   - changed commits
     - series "mm/hugetlb: various fixes (2)", v3. (32)
-      - 03c11814ebfc "hugetlbfs: fix deadlock between hole punching and memory failure (13/32)"
+      - f3e6fd16e640 "hugetlbfs: fix deadlock between hole punching and memory failure (13/32)"
         - Authored by no role player, reviewed by no role player
-        - added "Acked-by: Oscar Salvador (SUSE) <osalvador@kernel.org>"
-        - dropped "Cc: Oscar Salvador <osalvador@kernel.org>"
+        - branch: mm-unstable -> mm-stable
         - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
+      - 125e89f38702 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs (21/32)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org
+- mm-unstable: 2 -> 0 commits
+  - series: 0 (2) -> 0 (0)
+    - no role, no role : 2 -> 0 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

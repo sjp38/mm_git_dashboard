@@ -1,10 +1,10 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 13 total, 2 (8) series, 5 non-series commits
+- mm-stable: 16 total, 2 (8) series, 8 non-series commits
   - author/reviewer role stat
     - no role, maintainer: 10 commits
-    - maintainer, maintainer: 3 commits
+    - maintainer, maintainer: 6 commits
   - full commits list
     - series "mm: zswap: reduce request contention on loads", v4. (3 commits)
       - eb2cb0491cb0 "mm: zswap: use separate compression and decompression requests" (0/3)
@@ -51,19 +51,16 @@
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261123105334.2524066-5-qinyuntan@linux.alibaba.com
         - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
-- mm-unstable: 3 total, 0 (0) series, 3 non-series commits
-  - author/reviewer role stat
-    - maintainer, maintainer: 3 commits
-  - full commits list
-    - c0707ed61596 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - d2bd68400427 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - e8606b9f94e3 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 118c7026397e "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - a863fa1cb97f "mm: zswap: avoid OOM kills during zswap writeback"
+    - 78d2f14c6b12 "mm: zswap: avoid OOM kills during zswap writeback"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261209194716.661271-1-yosry@kernel.org
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

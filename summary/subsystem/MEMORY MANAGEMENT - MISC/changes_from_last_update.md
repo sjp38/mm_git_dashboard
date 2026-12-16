@@ -3,60 +3,74 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 98 -> 98 commits (no change)
-  - series: 8 (62) -> 8 (62) (no change)
-    - no role, nobody: 11 -> 11 commits (no change)
-    - no role, no role : 36 -> 37 commits
-    - no role, reviewer: 2 -> 1 commits
-    - no role, maintainer: 24 -> 24 commits (no change)
+- mm-stable: 98 -> 105 commits
+  - series: 8 (62) -> 9 (66)
+    - no role, nobody: 11 -> 12 commits
+    - no role, no role : 37 -> 39 commits
+    - no role, reviewer: 1 -> 2 commits
+    - no role, maintainer: 24 -> 26 commits
     - maintainer, nobody: 4 -> 4 commits (no change)
-    - maintainer, no role : 10 -> 10 commits (no change)
+    - maintainer, no role : 10 -> 11 commits
     - maintainer, maintainer: 11 -> 11 commits (no change)
-- mm-unstable: 11 -> 12 commits
-  - series: 2 (7) -> 2 (8)
-    - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 5 -> 5 commits (no change)
-    - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 2 -> 2 commits (no change)
-    - reviewer, nobody: 1 -> 1 commits (no change)
-    - maintainer, no role : 1 -> 2 commits
   - changed commits
-    - b9f0eee0ec2e "mm/early_ioremap: remove unnecessary KERN_WARNING"
-      - Authored by no role player, reviewed by no role player
-      - added "Reviewed-by: David Hildenbrand (Arm) <david@kernel.org>"
-      - dropped "Cc: David Hildenbrand <david@kernel.org>"
-      - Link: https://patch.msgid.link/20261214021320.315-1-adrianhuang0701@gmail.com
-    - series "mm/userfaultfd: various fixes". (5)
-      - 66980d0e8a9b "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (4/5)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-new -> mm-unstable
-        - added "Acked-by: Mike Rapoport (Microsoft) <rppt@kernel.org>"
-        - dropped "Cc: Mike Rapoport <rppt@kernel.org>"
-- mm-new: 6 -> 5 commits
-  - series: 1 (5) -> 1 (4)
-    - no role, nobody: 5 -> 4 commits
-    - no role, no role : 0 -> 1 commits
-    - maintainer, no role : 1 -> 0 commits
-  - new commits
-    - cd420a9aeec7 "tools/mm/thp_swap_allocator_test: also print swapin counters"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
-      - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
-      - Link: : https://lore.kernel.org/ayAJ3e56VoCZgsyY@quatroqueijos.cascardo.eti.br
-  - changed commits
-    - series "selftests/mm: run all hugetlb cgroup reservation tests". (4)
-      - 50db361eb058 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail (0/4)"
+    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5)
+      - cb53da82e4f9 "alloc_tag: add trace events for tracing allocations (0/5)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
+        - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com
+      - 8dcc78169121 "alloc_tag: introduce IOCTLs to toggle allocation tracepoints (1/5)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: : https://lore.kernel.org/oe-kbuild-all/202611052344.mDV2DB89-lkp@intel.com/
+        - Link: https://patch.msgid.link/37ae7dca766994d3872fcc65b623a80d5d506369.1793818636.git.abhishekbapat@google.com
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - ecb4b66dd52a "mm/hugetlb: return the reservation to the subpool on error (2/32)"
         - Authored by no role player, reviewed by no role player
-        - added "Reviewed-by: Zi Yan <ziy@nvidia.com>"
-        - dropped "Cc: Zi Yan <ziy@nvidia.com>"
-        - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
-        - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
-        - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
-  - dropped commits
-    - 4fc3951ad1cc "tools/mm/thp_swap_allocator_test: Also print swapin counters"
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-4-c58829b0625c@kernel.org
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
+      - 8e32b095b3a2 "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
+    - 039697bfc896 "mm/mglru: fix the outdated can_swap field of the aging command"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-stable
+      - added "[baohua@kernel.org: update swappiness override for cgroup v1]"
+      - added "Link: : https://patch.msgid.link/20261203084013.13396-1-baohua@kernel.org"
+      - Link: : https://patch.msgid.link/20261203084013.13396-1-baohua@kernel.org
+      - Link: https://patch.msgid.link/20261203040003.16978-1-hanchuanhua802@gmail.com
+    - 3d6030c8126b "selftests/mm: check errno for MAP_FIXED_NOREPLACE collisions"
       - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
-      - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/AD4070258BC5165A%2B20261130053820.66354-1-warren.xiong@ugreen.com
+    - 55e3d9a9bf76 "mm/early_ioremap: remove unnecessary KERN_WARNING"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-stable
+      - Link: https://patch.msgid.link/20261214021320.315-1-adrianhuang0701@gmail.com
+- mm-unstable: 12 -> 5 commits
+  - series: 2 (8) -> 2 (5)
+    - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 5 -> 3 commits
+    - no role, reviewer: 1 -> 0 commits
+    - no role, maintainer: 2 -> 0 commits
+    - reviewer, nobody: 1 -> 0 commits
+    - maintainer, no role : 2 -> 1 commits
+  - new commits
+    - series "mm: yet further AI fixes". (4)
+      - d5ff185afa34 "mm/mlock: cap mlock_count at 1 for batched mlocks (0/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261215-some-more-ai-fixes-v1-0-e6449ef993cc@kernel.org
+        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-1-e6449ef993cc@kernel.org
+  - dropped commits
+    - 2686a520fbf8 "fix-mm-mglru-fix-the-outdated-can_swap-field-of-the-aging-command.patch"
+      - Authored by a reviewer, reviewed by nobody
+      - Link: https://patch.msgid.link/20261203084013.13396-1-baohua@kernel.org
+- mm-new: 5 -> 5 commits (no change)
+  - series: 1 (4) -> 1 (4) (no change)
+    - no role, nobody: 4 -> 4 commits (no change)
+    - no role, no role : 1 -> 1 commits (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

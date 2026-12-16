@@ -1,11 +1,14 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 9 total, 2 (6) series, 3 non-series commits
+- mm-stable: 13 total, 2 (7) series, 6 non-series commits
   - author/reviewer role stat
+    - no role, nobody: 1 commits
     - no role, reviewer: 4 commits
     - no role, maintainer: 2 commits
     - reviewer, maintainer: 3 commits
+    - maintainer, no role : 1 commits
+    - maintainer, maintainer: 2 commits
   - full commits list
     - 69c4051921be "mm: bypass swap readahead for zswap"
       - Authored by no role player, reviewed by a maintainer
@@ -41,26 +44,23 @@
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
       - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-- mm-unstable: 5 total, 0 (1) series, 4 non-series commits
-  - author/reviewer role stat
-    - no role, nobody: 1 commits
-    - no role, reviewer: 1 commits
-    - maintainer, no role : 1 commits
-    - maintainer, maintainer: 2 commits
-  - full commits list
-      - ca72da8b36d2 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+      - 68a368e2aee1 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-    - c0707ed61596 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - d2bd68400427 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - e8606b9f94e3 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 118c7026397e "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - 500a3bcd56bf "mm/swap: remove unused swap_entry_order()"
+    - 9cd606876a83 "mm/swap: remove unused swap_entry_order()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
-    - a5cffe333a92 "mm/swap: update stale comments in get_swap_device()"
+- mm-unstable: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, reviewer: 1 commits
+  - full commits list
+    - 0804aded86dc "mm/swap: update stale comments in get_swap_device()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

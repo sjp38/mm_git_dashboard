@@ -1,14 +1,16 @@
 - baseline: v7.4-rc6-3-g36727e33dc6a7
 - mm-hotfixes-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-hotfixes-unstable: 0 total, 0 (0) series, 0 non-series commits
-- mm-stable: 28 total, 9 (25) series, 3 non-series commits
+- mm-stable: 37 total, 10 (28) series, 9 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
-    - no role, no role : 5 commits
-    - no role, maintainer: 14 commits
+    - no role, no role : 7 commits
+    - no role, reviewer: 3 commits
+    - no role, maintainer: 16 commits
     - maintainer, nobody: 2 commits
     - maintainer, no role : 2 commits
     - maintainer, reviewer: 4 commits
+    - maintainer, maintainer: 2 commits
   - full commits list
     - series "memcg: Misc cleanup and perf improvement for TCP.", v3. (4 commits)
       - 1998eebfeec1 "memcg: remove unnecessary READ_ONCE() under memcg_stock.lock" (0/4)
@@ -127,44 +129,44 @@
       - 7e88edffe8d5 "selftests: cgroup: don't report success when socket() fails in tcp_client()" (3/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211-for-selftests-cgroup-v2-4-2b322c75c4d8@kylinos.cn
-- mm-unstable: 9 total, 1 (3) series, 6 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 3 commits
-    - no role, reviewer: 3 commits
-    - no role, maintainer: 1 commits
-    - maintainer, maintainer: 2 commits
-  - full commits list
-    - 2796b17ac689 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
+    - 9c3ecc88bae4 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261210083855.482119-1-hui.zhu@linux.dev
     - series "mm/vmscan: move tracepoints to mm/ and add MGLRU tracepoints", v7. (7 commits)
-      - 216ce7161b08 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
+      - efea01b97122 "mm/memcontrol: drop unused vmscan tracepoint include" (0/7)
         - Authored by no role player, reviewed by a reviewer
         - Link: https://lore.kernel.org/20261104130817.849089-1-ridong.chen@linux.dev
         - Link: https://patch.msgid.link/20261104130817.849089-2-ridong.chen@linux.dev
         - Link: https://lore.kernel.org/linux-mm/20260916095122.50cbb620@robin/ [1]
-    - 70ae92bd0af6 "mm: memcg: always move nr_pages on reparenting for all zones"
+    - 87996cc6fe54 "mm: memcg: always move nr_pages on reparenting for all zones"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
       - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-      - b956bd9c35b1 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
+      - 47469e32b7e2 "mm/memcontrol: avoid potential counter leak when reparenting local stats" (1/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com
-      - 61f2fc3fd558 "mm/memcg: add folio-based lruvec live helper" (2/19)
+      - 0338a1676749 "mm/memcg: add folio-based lruvec live helper" (2/19)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261209-mglru-fg-v9-3-9a20fce0c70d@tencent.com
-    - c0707ed61596 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
+    - d2bd68400427 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - e8606b9f94e3 "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
+    - 118c7026397e "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
       - Authored by a maintainer, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - 755c77f36eff "mm/mglru: reparent without aging the parent memcg"
+    - 9104a488e4d1 "mm/mglru: reparent without aging the parent memcg"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
       - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
       - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
-    - 103aaba3bef3 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
+    - 68d9de88d78d "selftests: cgroup: fix pipe fd leak in test_memcg_sock()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261210010125.723547-1-studyjinhuang@gmail.com
+- mm-unstable: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 1 commits
+  - full commits list
+    - f61e988ea7d1 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/801e4a5faf956d31f851f91f11804f0f85534c93.1797189982.git.chris@chrisdown.name
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

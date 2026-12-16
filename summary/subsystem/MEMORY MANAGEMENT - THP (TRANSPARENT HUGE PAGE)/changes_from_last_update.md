@@ -3,30 +3,46 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 17 -> 17 commits (no change)
-  - series: 3 (10) -> 3 (10) (no change)
+- mm-stable: 17 -> 22 commits
+  - series: 3 (10) -> 4 (15)
     - no role, nobody: 3 -> 3 commits (no change)
-    - no role, no role : 8 -> 9 commits
-    - no role, reviewer: 2 -> 1 commits
-    - no role, maintainer: 4 -> 4 commits (no change)
-- mm-unstable: 5 -> 5 commits (no change)
-  - series: 1 (5) -> 1 (5) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
-    - no role, reviewer: 1 -> 1 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
-    - maintainer, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 9 -> 11 commits
+    - no role, reviewer: 1 -> 2 commits
+    - no role, maintainer: 4 -> 5 commits
+    - maintainer, nobody: 0 -> 1 commits
   - changed commits
-    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
-      - 8579be46418a "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+    - series "mm: continue vma_flags_t conversion", v2. (11)
+      - 6175dcebcd0d "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t (1/11)"
+        - Authored by no role player, reviewed by a reviewer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
+      - b2b211f2774d "mm/khugepaged: convert to LRU refs based operations for MGLRU (12/19)"
         - Authored by no role player, reviewed by no role player
-        - added "Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name"
-        - added "Reviewed-by: Chris Down <chris@chrisdown.name>"
-        - added "Reviewed-by: David Hildenbrand (Arm) <david@kernel.org>"
-        - added "Tested-by: Chris Down <chris@chrisdown.name>"
-        - dropped "Cc: David Hildenbrand <david@kernel.org>"
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-13-9a20fce0c70d@tencent.com
+      - 2bfa4b182652 "mm: factor out folio_mark_accessed_vma() (14/19)"
+        - Authored by a maintainer, reviewed by nobody
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
+        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
+      - 903879ac40b6 "mm/huge_memory: mark folio as accessed more accurately on split (15/19)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-stable
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-16-9a20fce0c70d@tencent.com
+    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
+      - 6e5924a5b6bf "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-stable
         - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
         - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
+- mm-unstable: 5 -> 0 commits
+  - series: 1 (5) -> 0 (0)
+    - no role, no role : 2 -> 0 commits
+    - no role, reviewer: 1 -> 0 commits
+    - no role, maintainer: 1 -> 0 commits
+    - maintainer, nobody: 1 -> 0 commits
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)
