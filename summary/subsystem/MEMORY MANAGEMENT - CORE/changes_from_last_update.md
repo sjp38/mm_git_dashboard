@@ -3,101 +3,18 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 24 -> 39 commits
-  - series: 3 (14) -> 4 (27)
+- mm-stable: 39 -> 39 commits (no change)
+  - series: 4 (27) -> 4 (27) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 14 -> 19 commits
-    - no role, reviewer: 2 -> 5 commits
-    - no role, maintainer: 6 -> 8 commits
-    - maintainer, nobody: 0 -> 1 commits
-    - maintainer, no role : 1 -> 3 commits
-    - maintainer, reviewer: 0 -> 2 commits
-  - changed commits
-    - series "mm/vma: ensure VMA flag operations are constant-folded". (2)
-      - e6c8a8e5ec5d "mm/vma: fix mk_vma_flags() failing to constant-fold (0/2)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261207-fix-gcc-vma-flags-folding-v1-0-fe21254695c2@kernel.org
-        - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-1-fe21254695c2@kernel.org
-        - Link: https://lore.kernel.org/all/CAEf4BzaZCcCUi4Gb7euH=cB1Oqy06hiw7nF5L72VA0fh_HUjHQ@mail.gmail.com/ [0]
-      - 494c527a19cc "mm/vma: ensure constant-folding of VMA flag operations (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
-    - series "mm: continue vma_flags_t conversion", v2. (11)
-      - 146eba446253 "mm: convert miscellaneous VMA flag tests to use vma_flags_t (2/11)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
-      - 652567257593 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze (10/11)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
-        - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-    - series "mm/mglru: deactivate anon folios into the oldest generation", v4. (2)
-      - d7d51e6c8c34 "mm/mglru: deactivate anon folios into the oldest generation (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261127031110.1034854-3-ridong.chen@linux.dev
-    - series "mm/hugetlb: various fixes (2)", v3. (32)
-      - dd6cad71fffa "mm/hugetlb: only check PMD table sharing for PMD-sized folios (22/32)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-24-c58829b0625c@kernel.org
-      - a04262eb7776 "mm/hugetlb: count migration entries at fork and unmap (27/32)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-29-c58829b0625c@kernel.org
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
-      - 89f1c798647f "mm/mglru: make generation page counters atomic (4/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-5-9a20fce0c70d@tencent.com
-      - cfd4c94362f0 "mm/mglru: frequency guided workingset promotion (MGLRU-FG) (6/19)"
-        - Authored by a maintainer, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-7-9a20fce0c70d@tencent.com
-      - 2bfa4b182652 "mm: factor out folio_mark_accessed_vma() (14/19)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
-      - 8e32b095b3a2 "mm/mglru: folio LRU refs based active/inactive number accounting (17/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
-      - 01d3dc4f6473 "mm/mglru: make folio_inc_lru_refs lruvec lockless (18/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-19-9a20fce0c70d@tencent.com
-    - series "mm: multi-gen LRU: reduce memcg rotation overhead", v4. (5)
-      - 69df4b4ecda1 "mm/mglru: cache the last memcg node, make tail insertion constant time (2/5)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261123135200.4086519-4-max.kellermann@ionos.com
-    - b8d40ec4603f "mm: make mm_count an atomic_long_t"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261209214808.21440-1-mason@kernel.org
-    - 9104a488e4d1 "mm/mglru: reparent without aging the parent memcg"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
-      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
-      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
-- mm-unstable: 17 -> 3 commits
-  - series: 2 (14) -> 1 (2)
-    - no role, no role : 7 -> 3 commits
-    - no role, reviewer: 3 -> 0 commits
-    - no role, maintainer: 2 -> 0 commits
-    - maintainer, nobody: 1 -> 0 commits
-    - maintainer, no role : 2 -> 0 commits
-    - maintainer, reviewer: 2 -> 0 commits
-  - new commits
-    - series "mm: yet further AI fixes". (4)
-      - 9e45669c4943 "mm/mlock: don't mlock ZONE_DEVICE folios (1/4)"
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-2-e6449ef993cc@kernel.org
+    - no role, no role : 19 -> 19 commits (no change)
+    - no role, reviewer: 5 -> 5 commits (no change)
+    - no role, maintainer: 8 -> 8 commits (no change)
+    - maintainer, nobody: 1 -> 1 commits (no change)
+    - maintainer, no role : 3 -> 3 commits (no change)
+    - maintainer, reviewer: 2 -> 2 commits (no change)
+- mm-unstable: 3 -> 3 commits (no change)
+  - series: 1 (2) -> 1 (2) (no change)
+    - no role, no role : 3 -> 3 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

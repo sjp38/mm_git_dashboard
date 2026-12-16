@@ -3,45 +3,14 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 9 -> 14 commits
-  - series: 1 (2) -> 2 (7)
+- mm-stable: 14 -> 14 commits (no change)
+  - series: 2 (7) -> 2 (7) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 0 -> 2 commits
-    - no role, maintainer: 8 -> 10 commits
-    - maintainer, no role : 0 -> 1 commits
-  - changed commits
-    - series "mm: batch of (urgentish?) fixes in oomk, cachestat, dev-migrate, percpu", v2. (6)
-      - 1dfdf842fa61 "mm: cachestat: count each page only once (1/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-2-50a2ed382b61@kernel.org
-        - Link: : https://lore.kernel.org/20261114115635.8346206195d50372@chrisdown.name
-      - 440f463f3926 "mm: cachestat: restart the walk after each entry (2/6)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-3-50a2ed382b61@kernel.org
-        - Link: : https://lore.kernel.org/20261114115640.c707f5c9496fcea4@chrisdown.name
-    - series "mm: continue vma_flags_t conversion", v2. (11)
-      - a5c29c541204 "mm/filemap: convert fault and readahead logic to use vma_flags_t (0/11)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261124-late-2026-vma-flags-v2-0-bf3fade93064@kernel.org
-        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-1-bf3fade93064@kernel.org
-      - 652567257593 "mm/vmscan: fix legacy memcg reclaim deadlock against filesystem freeze (10/11)"
-        - Authored by no role player, reviewed by a maintainer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/17d0d1395c0237d201a1abb2473d51f5@kernel.org
-        - Link: : https://lore.kernel.org/awom5tLa6tNWPZYK@chrisdown.name
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
-      - 68a368e2aee1 "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-- mm-unstable: 5 -> 0 commits
-  - series: 1 (5) -> 0 (0)
-    - no role, no role : 2 -> 0 commits
-    - no role, maintainer: 2 -> 0 commits
-    - maintainer, no role : 1 -> 0 commits
+    - no role, no role : 2 -> 2 commits (no change)
+    - no role, maintainer: 10 -> 10 commits (no change)
+    - maintainer, no role : 1 -> 1 commits (no change)
+- mm-unstable: 0 -> 0 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 1 -> 1 commits (no change)

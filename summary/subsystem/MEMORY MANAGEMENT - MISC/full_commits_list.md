@@ -362,20 +362,20 @@
     - maintainer, no role : 1 commits
   - full commits list
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - 1ca4d2421b8d "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - 31360cd565cf "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-      - 9aaf5d78a7e7 "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document" (1/3)
+      - 1bd94ceaf3b2 "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document" (1/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-3-songmuchun@bytedance.com
-      - cec73a63e1d8 "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
+      - 9680b2cf0e0b "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
-      - b23d8e9bde0b "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker" (4/5)
+      - e3a8e7397f76 "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker" (4/5)
         - Authored by a maintainer, reviewed by no role player
     - series "mm: yet further AI fixes". (4 commits)
-      - d5ff185afa34 "mm/mlock: cap mlock_count at 1 for batched mlocks" (0/4)
+      - 8dce0daffa07 "mm/mlock: cap mlock_count at 1 for batched mlocks" (0/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261215-some-more-ai-fixes-v1-0-e6449ef993cc@kernel.org
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-1-e6449ef993cc@kernel.org
@@ -384,24 +384,24 @@
     - no role, nobody: 4 commits
     - no role, no role : 1 commits
   - full commits list
-    - 0131c246d748 "tools/mm/thp_swap_allocator_test: also print swapin counters"
+    - cea914c3f42b "tools/mm/thp_swap_allocator_test: also print swapin counters"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
       - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
       - Link: : https://lore.kernel.org/ayAJ3e56VoCZgsyY@quatroqueijos.cascardo.eti.br
     - series "selftests/mm: run all hugetlb cgroup reservation tests". (4 commits)
-      - 8efde228f8e2 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
+      - 78807c04d41f "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
         - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
-      - edf062433493 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
+      - 53973cff5fd2 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-2-e88105afc12a@gmail.com
-      - 9da365adf787 "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
+      - f49b4b8640c8 "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-3-e88105afc12a@gmail.com
-      - 1974a7555ce9 "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
+      - 406c092a85c5 "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-4-e88105afc12a@gmail.com
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

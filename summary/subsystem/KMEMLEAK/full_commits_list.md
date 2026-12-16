@@ -29,7 +29,7 @@
   - author/reviewer role stat
     - no role, maintainer: 1 commits
   - full commits list
-    - d6bcdc38a125 "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
+    - fe9b176d408a "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261215153650.3108345-1-stefan.wiehler@nokia.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

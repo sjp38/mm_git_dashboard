@@ -2334,119 +2334,120 @@
     - maintainer, no role : 5 commits
   - full commits list
     - series "mm/damon: improve efficiency (paddr, core), fix a selftest, add a kunit". (4 commits)
-      - ac29411f5cae "mm/damon/paddr: skip non-LRU folios as a whole in pageout" (0/4)
+      - 0b23d5a337bf "mm/damon/paddr: skip non-LRU folios as a whole in pageout" (0/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261124153021.90142-1-sj@kernel.org
         - Link: https://patch.msgid.link/20261124153021.90142-2-sj@kernel.org
-      - 99870c9f888a "mm/damon/core: skip apply_probes() when no probes are installed" (1/4)
+      - 769b6d35038d "mm/damon/core: skip apply_probes() when no probes are installed" (1/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261124153021.90142-3-sj@kernel.org
-      - 66258b12fffc "selftests/damon/damos_quota: skip the last sample when counting exceeds" (2/4)
+      - 8c0c2e85e733 "selftests/damon/damos_quota: skip the last sample when counting exceeds" (2/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261124153021.90142-4-sj@kernel.org
-      - e790e35acafd "mm/damon/tests/core-kunit: add test for damon_call()" (3/4)
+      - 060623159d93 "mm/damon/tests/core-kunit: add test for damon_call()" (3/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261124153021.90142-5-sj@kernel.org
-    - 9fdbfc8485ba "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+    - 2dcc6c3bf477 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - 1ca4d2421b8d "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - 31360cd565cf "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-      - 9aaf5d78a7e7 "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document" (1/3)
+      - 1bd94ceaf3b2 "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document" (1/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-3-songmuchun@bytedance.com
-      - cec73a63e1d8 "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
+      - 9680b2cf0e0b "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
     - series "mm/userfaultfd: various fixes". (5 commits)
-      - 253c0946c734 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
+      - b351f4a69f1b "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
         - Authored by a maintainer, reviewed by no role player
-      - 1e8f04bdf2a8 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
+      - a30ecfbbaa86 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
         - Authored by a maintainer, reviewed by no role player
-      - bb243c341862 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
+      - 12ac183bb674 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
         - Authored by a maintainer, reviewed by no role player
-      - 07083d1fe36c "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
+      - 4a16c5589f96 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
         - Authored by a maintainer, reviewed by no role player
         - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
-      - b23d8e9bde0b "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker" (4/5)
+      - e3a8e7397f76 "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker" (4/5)
         - Authored by a maintainer, reviewed by no role player
-    - 8a3f3fd45a87 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
+    - e739d6a70b34 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-    - 82d6cf0bd048 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
+    - fed7499efbe8 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261214200839.47372-1-baohua@kernel.org
-    - 60603d845629 "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+    - 9c8c9365265b "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
-    - 0804aded86dc "mm/swap: update stale comments in get_swap_device()"
+    - 3d11b80ea750 "mm/swap: update stale comments in get_swap_device()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
-    - f61e988ea7d1 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
+    - 2592774903c4 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/801e4a5faf956d31f851f91f11804f0f85534c93.1797189982.git.chris@chrisdown.name
-    - fb34b6f92b9c "mm/mglru: account refaults regardless of the evicting memcg"
+    - 82f5057d23e1 "mm/mglru: account refaults regardless of the evicting memcg"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261211073611.3162162-1-ridong.chen@linux.dev
       - Link: : https://lore.kernel.org/20261214041540.81329-2-lianux.mm@gmail.com
-    - 7270af27848e "kasan: fix resampling of mempool page unpoisoning"
+    - 80ff94302742 "kasan: fix resampling of mempool page unpoisoning"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261201-fix-mempool-resample-v1-1-79bdf0278f68@google.com
     - series "mm: yet further AI fixes". (4 commits)
-      - d5ff185afa34 "mm/mlock: cap mlock_count at 1 for batched mlocks" (0/4)
+      - 8dce0daffa07 "mm/mlock: cap mlock_count at 1 for batched mlocks" (0/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261215-some-more-ai-fixes-v1-0-e6449ef993cc@kernel.org
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-1-e6449ef993cc@kernel.org
-      - 9e45669c4943 "mm/mlock: don't mlock ZONE_DEVICE folios" (1/4)
+      - a3c47cc441fb "mm/mlock: don't mlock ZONE_DEVICE folios" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-2-e6449ef993cc@kernel.org
-      - 92ddee666e4b "mm/madvise: don't hold zapped pages over a uffd wait" (2/4)
+      - 9d7ddbb4904b "mm/madvise: don't hold zapped pages over a uffd wait" (2/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-3-e6449ef993cc@kernel.org
-      - 2d548fde7256 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal" (3/4)
+      - 8a2ffef79294 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal" (3/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-4-e6449ef993cc@kernel.org
-    - d6bcdc38a125 "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
+    - fe9b176d408a "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261215153650.3108345-1-stefan.wiehler@nokia.com
-    - dc65416022d6 "percpu: skip sidelined slot in pcpu_balance_populated()"
+    - 0a6b02ba7216 "percpu: skip sidelined slot in pcpu_balance_populated()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/18e88cd2a725491b.3137322e32332e3235332e313736.c1dd7.0000sendgmr@google.com
 - mm-new: 7 total, 1 (4) series, 3 non-series commits
   - author/reviewer role stat
     - no role, nobody: 4 commits
-    - no role, no role : 2 commits
+    - no role, no role : 1 commits
+    - no role, reviewer: 1 commits
     - maintainer, nobody: 1 commits
   - full commits list
-    - 0131c246d748 "tools/mm/thp_swap_allocator_test: also print swapin counters"
+    - cea914c3f42b "tools/mm/thp_swap_allocator_test: also print swapin counters"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
       - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
       - Link: : https://lore.kernel.org/ayAJ3e56VoCZgsyY@quatroqueijos.cascardo.eti.br
-    - 1c290f7afdd6 "lib/test_xarray: fix lockdep splat in check_xa_root_offset()"
+    - 9d3d49a3fa39 "lib/test_xarray: fix lockdep splat in check_xa_root_offset()"
       - Authored by a maintainer, reviewed by nobody
     - series "selftests/mm: run all hugetlb cgroup reservation tests". (4 commits)
-      - 8efde228f8e2 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
+      - 78807c04d41f "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
         - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
-      - edf062433493 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
+      - 53973cff5fd2 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-2-e88105afc12a@gmail.com
-      - 9da365adf787 "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
+      - f49b4b8640c8 "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-3-e88105afc12a@gmail.com
-      - 1974a7555ce9 "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
+      - 406c092a85c5 "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-4-e88105afc12a@gmail.com
-    - 267e6d01715c "mm/mincore: use correct swap entry for large swapped out shmem folios"
-      - Authored by no role player, reviewed by no role player
+    - 4e808629daee "mm/mincore: use correct swap entry for large swapped out shmem folios"
+      - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261215-fix-mincore-large-shmem-swap-v2-1-c962f32550d3@kernel.org
 - mm-nonmm-stable: 240 total, 25 (133) series, 107 non-series commits
   - author/reviewer role stat
@@ -3257,26 +3258,28 @@
     - a96e503e1ea8 "mailmap: add entry for Javier Carrasco"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213-mailmap_entry-v1-1-96703f197c63@gmail.com
-- mm-nonmm-unstable: 6 total, 1 (2) series, 4 non-series commits
+- mm-nonmm-unstable: 7 total, 1 (2) series, 5 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 5 commits
+    - no role, nobody: 6 commits
     - no role, no role : 1 commits
   - full commits list
-    - 6914d1d3859f "afs: don't put an error pointer after a failed address lookup"
+    - d7e0ff105f59 "afs: don't put an error pointer after a failed address lookup"
       - Authored by no role player, reviewed by nobody
-    - 1eae19f60481 "lib/asn1_encoder: fix encoding of zero OID components"
+    - 1a0e2103ceae "LoongArch: avoid ELF32 relocation overflow in debug builds"
+      - Authored by no role player, reviewed by nobody
+    - 0c97de864f53 "lib/asn1_encoder: fix encoding of zero OID components"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/tencent_AFE15D698FFD4F18E16A6EF7CDA002D69806@qq.com
-    - 96859fbc1fe1 "selftests: uevent filtering: don't shrink the socket buffer"
+    - 1b71b8d80bfe "selftests: uevent filtering: don't shrink the socket buffer"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20260619-get-swam-a1cd4cca@mheyne-amazon
     - series "dyndbg: fix incorrect mod_ct value in dynamic_debug_init()". (2 commits)
-      - 5e7fcb959399 "dyndbg: fix incorrect mod_ct value in dynamic_debug_init()" (0/2)
+      - 1d64a6b70342 "dyndbg: fix incorrect mod_ct value in dynamic_debug_init()" (0/2)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20260811121831.577848-1-yuntao.wang@linux.dev
         - Link: https://patch.msgid.link/20260811121831.577848-2-yuntao.wang@linux.dev
-      - f1f6e225af5d "dyndbg: clean up dynamic_debug_init() to improve readability" (1/2)
+      - 0a6de3736f07 "dyndbg: clean up dynamic_debug_init() to improve readability" (1/2)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20260811121831.577848-3-yuntao.wang@linux.dev
-    - 2bfc53cbe233 "drivers/media/v4l2-core/v4l2-vp9.c: reduce inlining"
+    - 605221ed7d35 "drivers/media/v4l2-core/v4l2-vp9.c: reduce inlining"
       - Authored by no role player, reviewed by no role player

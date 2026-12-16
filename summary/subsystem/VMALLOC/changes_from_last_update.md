@@ -4,30 +4,13 @@
     - no role, no role : 1 -> 1 commits (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 10 -> 12 commits
+- mm-stable: 12 -> 12 commits (no change)
   - series: 1 (9) -> 1 (9) (no change)
-    - no role, nobody: 0 -> 1 commits
-    - no role, no role : 10 -> 11 commits
-  - changed commits
-    - 459d1d27470d "lib/test_vmalloc: check vrealloc page counts and data ranges"
-      - Authored by no role player, reviewed by nobody
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261128063608.3434982-1-wangxuewen_ky@163.com
-    - 07bc4a4f87d6 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
-      - Authored by no role player, reviewed by no role player
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
-- mm-unstable: 4 -> 2 commits
+    - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 11 -> 11 commits (no change)
+- mm-unstable: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 2 -> 0 commits
     - no role, no role : 2 -> 2 commits (no change)
-  - changed commits
-    - 8a3f3fd45a87 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
-      - Authored by no role player, reviewed by no role player
-      - added "Reviewed-by: Lorenzo Stoakes (ARM) <ljs@kernel.org>"
-      - dropped "Cc: Lorenzo Stoakes <ljs@kernel.org>"
-      - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
-      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

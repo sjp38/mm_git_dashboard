@@ -3,66 +3,19 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 28 -> 37 commits
-  - series: 9 (25) -> 10 (28)
+- mm-stable: 37 -> 37 commits (no change)
+  - series: 10 (28) -> 10 (28) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 5 -> 7 commits
-    - no role, reviewer: 0 -> 3 commits
-    - no role, maintainer: 14 -> 16 commits
+    - no role, no role : 7 -> 7 commits (no change)
+    - no role, reviewer: 3 -> 3 commits (no change)
+    - no role, maintainer: 16 -> 16 commits (no change)
     - maintainer, nobody: 2 -> 2 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, reviewer: 4 -> 4 commits (no change)
-    - maintainer, maintainer: 0 -> 2 commits
-  - new commits
-    - 68d9de88d78d "selftests: cgroup: fix pipe fd leak in test_memcg_sock()"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261210010125.723547-1-studyjinhuang@gmail.com
-  - changed commits
-    - 9c3ecc88bae4 "Revert "mm: memcg: skip the RCU lock when the memcg is not dying""
-      - Authored by no role player, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261210083855.482119-1-hui.zhu@linux.dev
-    - series "mm/vmscan: move tracepoints to mm/ and add MGLRU tracepoints", v7. (7)
-      - efea01b97122 "mm/memcontrol: drop unused vmscan tracepoint include (0/7)"
-        - Authored by no role player, reviewed by a reviewer
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261104130817.849089-1-ridong.chen@linux.dev
-        - Link: https://patch.msgid.link/20261104130817.849089-2-ridong.chen@linux.dev
-        - Link: https://lore.kernel.org/linux-mm/20260916095122.50cbb620@robin/ [1]
-    - 87996cc6fe54 "mm: memcg: always move nr_pages on reparenting for all zones"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261208-mglru-reparent-fix-v3-1-d0de7818ba38@kernel.org
-      - Link: https://lore.kernel.org/linux-mm/sashiko-outbox-253315@kernel.org [1]
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
-      - 47469e32b7e2 "mm/memcontrol: avoid potential counter leak when reparenting local stats (1/19)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-2-9a20fce0c70d@tencent.com
-      - 0338a1676749 "mm/memcg: add folio-based lruvec live helper (2/19)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-3-9a20fce0c70d@tencent.com
-    - d2bd68400427 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 118c7026397e "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - 9104a488e4d1 "mm/mglru: reparent without aging the parent memcg"
-      - Authored by no role player, reviewed by a reviewer
-      - branch: mm-unstable -> mm-stable
-      - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
-      - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
-      - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
-- mm-unstable: 9 -> 1 commits
-  - series: 1 (3) -> 0 (0)
-    - no role, no role : 3 -> 1 commits
-    - no role, reviewer: 3 -> 0 commits
-    - no role, maintainer: 1 -> 0 commits
-    - maintainer, maintainer: 2 -> 0 commits
+    - maintainer, maintainer: 2 -> 2 commits (no change)
+- mm-unstable: 1 -> 1 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
+    - no role, no role : 1 -> 1 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

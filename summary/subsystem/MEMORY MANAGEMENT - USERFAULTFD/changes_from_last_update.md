@@ -3,25 +3,12 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 15 -> 17 commits
-  - series: 4 (9) -> 4 (11)
-    - no role, no role : 14 -> 16 commits
+- mm-stable: 17 -> 17 commits (no change)
+  - series: 4 (11) -> 4 (11) (no change)
+    - no role, no role : 16 -> 16 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-  - changed commits
-    - series "mm/vma: ensure VMA flag operations are constant-folded". (2)
-      - 494c527a19cc "mm/vma: ensure constant-folding of VMA flag operations (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
-    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
-      - b6cd96d48afb "userfaultfd: move write-protected holes like holes in UFFDIO_MOVE (1/2)"
-        - Authored by no role player, reviewed by no role player
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
-        - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
-- mm-unstable: 6 -> 4 commits
-  - series: 1 (6) -> 1 (4)
-    - no role, no role : 2 -> 0 commits
+- mm-unstable: 4 -> 4 commits (no change)
+  - series: 1 (4) -> 1 (4) (no change)
     - maintainer, no role : 4 -> 4 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)

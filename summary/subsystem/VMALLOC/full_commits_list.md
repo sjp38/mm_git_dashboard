@@ -65,11 +65,11 @@
   - author/reviewer role stat
     - no role, no role : 2 commits
   - full commits list
-    - 9fdbfc8485ba "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+    - 2dcc6c3bf477 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-    - 8a3f3fd45a87 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
+    - e739d6a70b34 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]

@@ -340,11 +340,11 @@
     - no role, no role : 2 commits
   - full commits list
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - 1ca4d2421b8d "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - 31360cd565cf "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-      - cec73a63e1d8 "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
+      - 9680b2cf0e0b "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

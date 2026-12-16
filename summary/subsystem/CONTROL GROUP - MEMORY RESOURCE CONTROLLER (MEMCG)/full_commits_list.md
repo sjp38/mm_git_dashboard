@@ -166,7 +166,7 @@
   - author/reviewer role stat
     - no role, no role : 1 commits
   - full commits list
-    - f61e988ea7d1 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
+    - 2592774903c4 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/801e4a5faf956d31f851f91f11804f0f85534c93.1797189982.git.chris@chrisdown.name
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

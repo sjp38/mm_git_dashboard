@@ -241,10 +241,10 @@
     - no role, reviewer: 1 commits
     - no role, maintainer: 1 commits
   - full commits list
-    - 82d6cf0bd048 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
+    - fed7499efbe8 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261214200839.47372-1-baohua@kernel.org
-    - fb34b6f92b9c "mm/mglru: account refaults regardless of the evicting memcg"
+    - 82f5057d23e1 "mm/mglru: account refaults regardless of the evicting memcg"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261211073611.3162162-1-ridong.chen@linux.dev
       - Link: : https://lore.kernel.org/20261214041540.81329-2-lianux.mm@gmail.com

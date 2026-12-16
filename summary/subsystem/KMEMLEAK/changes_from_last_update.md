@@ -3,35 +3,13 @@
   - series: 0 (0) -> 0 (0) (no change)
 - mm-hotfixes-unstable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- mm-stable: 2 -> 5 commits
-  - series: 0 (0) -> 1 (3)
+- mm-stable: 5 -> 5 commits (no change)
+  - series: 1 (3) -> 1 (3) (no change)
     - no role, maintainer: 2 -> 2 commits (no change)
-    - maintainer, nobody: 0 -> 3 commits
-  - changed commits
-    - series "mm: kmemleak: fix the disable-time cleanup races". (3)
-      - ec0799e03db5 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup (0/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
-        - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
-        - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
-        - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
-      - 57aa5f9305c5 "mm: kmemleak: do not hex dump objects once free tracking has stopped (1/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
-      - 10dfa92fb782 "mm: kmemleak: annotate the lockless accesses to the enable flags (2/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - branch: mm-unstable -> mm-stable
-        - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
-- mm-unstable: 3 -> 1 commits
-  - series: 1 (3) -> 0 (0)
-    - no role, maintainer: 0 -> 1 commits
-    - maintainer, nobody: 3 -> 0 commits
-  - new commits
-    - d6bcdc38a125 "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261215153650.3108345-1-stefan.wiehler@nokia.com
+    - maintainer, nobody: 3 -> 3 commits (no change)
+- mm-unstable: 1 -> 1 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
+    - no role, maintainer: 1 -> 1 commits (no change)
 - mm-new: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-stable: 0 -> 0 commits (no change)

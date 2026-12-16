@@ -80,13 +80,13 @@
     - maintainer, no role : 4 commits
   - full commits list
     - series "mm/userfaultfd: various fixes". (5 commits)
-      - 253c0946c734 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
+      - b351f4a69f1b "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
         - Authored by a maintainer, reviewed by no role player
-      - 1e8f04bdf2a8 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
+      - a30ecfbbaa86 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
         - Authored by a maintainer, reviewed by no role player
-      - bb243c341862 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
+      - 12ac183bb674 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
         - Authored by a maintainer, reviewed by no role player
-      - 07083d1fe36c "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
+      - 4a16c5589f96 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
         - Authored by a maintainer, reviewed by no role player
         - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

@@ -1480,90 +1480,90 @@
     - maintainer, no role : 4 commits
   - full commits list
     - series "mm/damon: improve efficiency (paddr, core), fix a selftest, add a kunit". (4 commits)
-      - ac29411f5cae "mm/damon/paddr: skip non-LRU folios as a whole in pageout" (0/4)
+      - 0b23d5a337bf "mm/damon/paddr: skip non-LRU folios as a whole in pageout" (0/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://lore.kernel.org/20261124153021.90142-1-sj@kernel.org
         - Link: https://patch.msgid.link/20261124153021.90142-2-sj@kernel.org
-      - 99870c9f888a "mm/damon/core: skip apply_probes() when no probes are installed" (1/4)
+      - 769b6d35038d "mm/damon/core: skip apply_probes() when no probes are installed" (1/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261124153021.90142-3-sj@kernel.org
-      - e790e35acafd "mm/damon/tests/core-kunit: add test for damon_call()" (3/4)
+      - 060623159d93 "mm/damon/tests/core-kunit: add test for damon_call()" (3/4)
         - Authored by no role player, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261124153021.90142-5-sj@kernel.org
-    - 9fdbfc8485ba "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+    - 2dcc6c3bf477 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - 1ca4d2421b8d "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - 31360cd565cf "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-      - cec73a63e1d8 "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
+      - 9680b2cf0e0b "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
     - series "mm/userfaultfd: various fixes". (5 commits)
-      - 253c0946c734 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
+      - b351f4a69f1b "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
         - Authored by a maintainer, reviewed by no role player
-      - 1e8f04bdf2a8 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
+      - a30ecfbbaa86 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
         - Authored by a maintainer, reviewed by no role player
-      - bb243c341862 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
+      - 12ac183bb674 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
         - Authored by a maintainer, reviewed by no role player
-      - 07083d1fe36c "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
+      - 4a16c5589f96 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
         - Authored by a maintainer, reviewed by no role player
         - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
-    - 8a3f3fd45a87 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
+    - e739d6a70b34 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-    - 82d6cf0bd048 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
+    - fed7499efbe8 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261214200839.47372-1-baohua@kernel.org
-    - 60603d845629 "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+    - 9c8c9365265b "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
-    - 0804aded86dc "mm/swap: update stale comments in get_swap_device()"
+    - 3d11b80ea750 "mm/swap: update stale comments in get_swap_device()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
-    - fb34b6f92b9c "mm/mglru: account refaults regardless of the evicting memcg"
+    - 82f5057d23e1 "mm/mglru: account refaults regardless of the evicting memcg"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261211073611.3162162-1-ridong.chen@linux.dev
       - Link: : https://lore.kernel.org/20261214041540.81329-2-lianux.mm@gmail.com
-    - 7270af27848e "kasan: fix resampling of mempool page unpoisoning"
+    - 80ff94302742 "kasan: fix resampling of mempool page unpoisoning"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261201-fix-mempool-resample-v1-1-79bdf0278f68@google.com
     - series "mm: yet further AI fixes". (4 commits)
-      - d5ff185afa34 "mm/mlock: cap mlock_count at 1 for batched mlocks" (0/4)
+      - 8dce0daffa07 "mm/mlock: cap mlock_count at 1 for batched mlocks" (0/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://lore.kernel.org/20261215-some-more-ai-fixes-v1-0-e6449ef993cc@kernel.org
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-1-e6449ef993cc@kernel.org
-      - 9e45669c4943 "mm/mlock: don't mlock ZONE_DEVICE folios" (1/4)
+      - a3c47cc441fb "mm/mlock: don't mlock ZONE_DEVICE folios" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-2-e6449ef993cc@kernel.org
-      - 92ddee666e4b "mm/madvise: don't hold zapped pages over a uffd wait" (2/4)
+      - 9d7ddbb4904b "mm/madvise: don't hold zapped pages over a uffd wait" (2/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-3-e6449ef993cc@kernel.org
-      - 2d548fde7256 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal" (3/4)
+      - 8a2ffef79294 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal" (3/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-4-e6449ef993cc@kernel.org
-    - d6bcdc38a125 "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
+    - fe9b176d408a "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261215153650.3108345-1-stefan.wiehler@nokia.com
-    - dc65416022d6 "percpu: skip sidelined slot in pcpu_balance_populated()"
+    - 0a6b02ba7216 "percpu: skip sidelined slot in pcpu_balance_populated()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/18e88cd2a725491b.3137322e32332e3235332e313736.c1dd7.0000sendgmr@google.com
 - mm-new: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
-    - no role, no role : 1 commits
+    - no role, reviewer: 1 commits
   - full commits list
-    - 0131c246d748 "tools/mm/thp_swap_allocator_test: also print swapin counters"
+    - cea914c3f42b "tools/mm/thp_swap_allocator_test: also print swapin counters"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
       - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
       - Link: : https://lore.kernel.org/ayAJ3e56VoCZgsyY@quatroqueijos.cascardo.eti.br
-    - 267e6d01715c "mm/mincore: use correct swap entry for large swapped out shmem folios"
-      - Authored by no role player, reviewed by no role player
+    - 4e808629daee "mm/mincore: use correct swap entry for large swapped out shmem folios"
+      - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261215-fix-mincore-large-shmem-swap-v2-1-c962f32550d3@kernel.org
 - mm-nonmm-stable: 6 total, 0 (4) series, 2 non-series commits
   - author/reviewer role stat

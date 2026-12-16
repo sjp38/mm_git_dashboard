@@ -60,7 +60,7 @@
   - author/reviewer role stat
     - no role, reviewer: 1 commits
   - full commits list
-    - 0804aded86dc "mm/swap: update stale comments in get_swap_device()"
+    - 3d11b80ea750 "mm/swap: update stale comments in get_swap_device()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits

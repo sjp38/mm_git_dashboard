@@ -156,14 +156,14 @@
     - no role, no role : 3 commits
   - full commits list
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - 1ca4d2421b8d "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - 31360cd565cf "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-    - 60603d845629 "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+    - 9c8c9365265b "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
-      - 9e45669c4943 "mm/mlock: don't mlock ZONE_DEVICE folios" (1/4)
+      - a3c47cc441fb "mm/mlock: don't mlock ZONE_DEVICE folios" (1/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-2-e6449ef993cc@kernel.org
 - mm-new: 0 total, 0 (0) series, 0 non-series commits
