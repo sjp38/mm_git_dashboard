@@ -18,25 +18,129 @@
     - maintainer, no role : 80 -> 80 commits (no change)
     - maintainer, reviewer: 11 -> 11 commits (no change)
     - maintainer, maintainer: 29 -> 29 commits (no change)
-- mm-unstable: 26 -> 26 commits (no change)
-  - series: 4 (16) -> 4 (16) (no change)
-    - no role, nobody: 4 -> 4 commits (no change)
-    - no role, no role : 8 -> 8 commits (no change)
-    - no role, reviewer: 2 -> 2 commits (no change)
-    - no role, maintainer: 7 -> 7 commits (no change)
-    - maintainer, no role : 5 -> 5 commits (no change)
-- mm-new: 7 -> 7 commits (no change)
-  - series: 1 (4) -> 1 (4) (no change)
-    - no role, nobody: 4 -> 4 commits (no change)
-    - no role, no role : 2 -> 1 commits
-    - no role, reviewer: 0 -> 1 commits
+- mm-unstable: 26 -> 0 commits
+  - series: 4 (16) -> 0 (0)
+    - no role, nobody: 4 -> 0 commits
+    - no role, no role : 8 -> 0 commits
+    - no role, reviewer: 2 -> 0 commits
+    - no role, maintainer: 7 -> 0 commits
+    - maintainer, no role : 5 -> 0 commits
+  - dropped commits
+    - series "mm: yet further AI fixes". (4)
+      - 8dce0daffa07 "mm/mlock: cap mlock_count at 1 for batched mlocks (0/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261215-some-more-ai-fixes-v1-0-e6449ef993cc@kernel.org
+        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-1-e6449ef993cc@kernel.org
+      - a3c47cc441fb "mm/mlock: don't mlock ZONE_DEVICE folios (1/4)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-2-e6449ef993cc@kernel.org
+      - 9d7ddbb4904b "mm/madvise: don't hold zapped pages over a uffd wait (2/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-3-e6449ef993cc@kernel.org
+      - 8a2ffef79294 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal (3/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-4-e6449ef993cc@kernel.org
+- mm-new: 7 -> 29 commits
+  - series: 1 (4) -> 4 (16)
+    - no role, nobody: 4 -> 5 commits
+    - no role, no role : 1 -> 8 commits
+    - no role, reviewer: 1 -> 3 commits
+    - no role, maintainer: 0 -> 7 commits
     - maintainer, nobody: 1 -> 1 commits (no change)
+    - maintainer, no role : 0 -> 5 commits
   - changed commits
-    - 4e808629daee "mm/mincore: use correct swap entry for large swapped out shmem folios"
+    - 66927218d3b7 "percpu: skip sidelined slot in pcpu_balance_populated()"
+      - Authored by no role player, reviewed by nobody
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/18e88cd2a725491b.3137322e32332e3235332e313736.c1dd7.0000sendgmr@google.com
+    - series "mm/damon: improve efficiency (paddr, core), fix a selftest, add a kunit". (4)
+      - 0d2ca45a30ca "mm/damon/paddr: skip non-LRU folios as a whole in pageout (0/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-new
+        - Link: https://lore.kernel.org/20261124153021.90142-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261124153021.90142-2-sj@kernel.org
+      - 9c73cadb4d88 "mm/damon/core: skip apply_probes() when no probes are installed (1/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-new
+        - Link: https://patch.msgid.link/20261124153021.90142-3-sj@kernel.org
+      - 9d4564c0020c "selftests/damon/damos_quota: skip the last sample when counting exceeds (2/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-new
+        - Link: https://patch.msgid.link/20261124153021.90142-4-sj@kernel.org
+      - 2ef505534112 "mm/damon/tests/core-kunit: add test for damon_call() (3/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - branch: mm-unstable -> mm-new
+        - Link: https://patch.msgid.link/20261124153021.90142-5-sj@kernel.org
+    - 4bc895eb3138 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+    - series "mm: Vmemmap optimization documentation updates", v2. (3)
+      - e4680a8d5896 "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
+      - dfa07b03799c "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document (1/3)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: https://patch.msgid.link/20261213085404.18807-3-songmuchun@bytedance.com
+      - 242d6cd7b384 "Documentation/mm: generalize vmemmap optimization documentation (2/3)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
+    - series "mm/userfaultfd: various fixes". (5)
+      - e5a9c5ddea42 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+      - 818cb252d5df "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+      - 50cb473b1914 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+      - 2ee427645691 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (3/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
+      - 35212d9fcf12 "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (4/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+    - da3f09ce9b27 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
+      - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
+    - a3982028a146 "mm/mglru: fix a potential memory leak in reset_bloom_filter()"
       - Authored by no role player, reviewed by a reviewer
-      - added "Reviewed-by: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - dropped "Cc: Baolin Wang <baolin.wang@linux.alibaba.com>"
-      - Link: https://patch.msgid.link/20261215-fix-mincore-large-shmem-swap-v2-1-c962f32550d3@kernel.org
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261214200839.47372-1-baohua@kernel.org
+    - 45fb5d159920 "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
+    - fff91b9b60e2 "mm/swap: update stale comments in get_swap_device()"
+      - Authored by no role player, reviewed by a reviewer
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
+    - 7f9e65aeba27 "memcg: mark the CSS_DYING read in memcg_is_dying() as a data race"
+      - Authored by no role player, reviewed by no role player
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/801e4a5faf956d31f851f91f11804f0f85534c93.1797189982.git.chris@chrisdown.name
+    - 1e26d950e6bf "mm/mglru: account refaults regardless of the evicting memcg"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261211073611.3162162-1-ridong.chen@linux.dev
+      - Link: : https://lore.kernel.org/20261214041540.81329-2-lianux.mm@gmail.com
+    - 7edf8f40cec3 "kasan: fix resampling of mempool page unpoisoning"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261201-fix-mempool-resample-v1-1-79bdf0278f68@google.com
+    - a1f13dcda5be "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261215153650.3108345-1-stefan.wiehler@nokia.com
 - mm-nonmm-stable: 240 -> 240 commits (no change)
   - series: 25 (133) -> 25 (133) (no change)
     - no role, nobody: 69 -> 69 commits (no change)
@@ -48,10 +152,7 @@
     - reviewer, maintainer: 2 -> 2 commits (no change)
     - maintainer, nobody: 69 -> 69 commits (no change)
     - maintainer, maintainer: 1 -> 1 commits (no change)
-- mm-nonmm-unstable: 6 -> 7 commits
+- mm-nonmm-unstable: 7 -> 7 commits (no change)
   - series: 1 (2) -> 1 (2) (no change)
-    - no role, nobody: 5 -> 6 commits
+    - no role, nobody: 6 -> 6 commits (no change)
     - no role, no role : 1 -> 1 commits (no change)
-  - new commits
-    - 1a0e2103ceae "LoongArch: avoid ELF32 relocation overflow in debug builds"
-      - Authored by no role player, reviewed by nobody

@@ -75,20 +75,20 @@
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-2-41bf8de56e45@kernel.org
         - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name
-- mm-unstable: 4 total, 1 (4) series, 0 non-series commits
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 4 total, 1 (4) series, 0 non-series commits
   - author/reviewer role stat
     - maintainer, no role : 4 commits
   - full commits list
     - series "mm/userfaultfd: various fixes". (5 commits)
-      - b351f4a69f1b "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
+      - e5a9c5ddea42 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect" (0/5)
         - Authored by a maintainer, reviewed by no role player
-      - a30ecfbbaa86 "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
+      - 818cb252d5df "userfaultfd: don't wait on a missing entry for a write-protect fault" (1/5)
         - Authored by a maintainer, reviewed by no role player
-      - 12ac183bb674 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
+      - 50cb473b1914 "userfaultfd: don't wait on a missing entry for an RWP fault" (2/5)
         - Authored by a maintainer, reviewed by no role player
-      - 4a16c5589f96 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
+      - 2ee427645691 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker" (3/5)
         - Authored by a maintainer, reviewed by no role player
         - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

@@ -355,53 +355,44 @@
     - 55e3d9a9bf76 "mm/early_ioremap: remove unnecessary KERN_WARNING"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214021320.315-1-adrianhuang0701@gmail.com
-- mm-unstable: 5 total, 2 (5) series, 0 non-series commits
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 9 total, 2 (8) series, 1 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 1 commits
-    - no role, no role : 3 commits
+    - no role, nobody: 4 commits
+    - no role, no role : 4 commits
     - maintainer, no role : 1 commits
   - full commits list
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - 31360cd565cf "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - e4680a8d5896 "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-      - 1bd94ceaf3b2 "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document" (1/3)
+      - dfa07b03799c "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document" (1/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-3-songmuchun@bytedance.com
-      - 9680b2cf0e0b "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
+      - 242d6cd7b384 "Documentation/mm: generalize vmemmap optimization documentation" (2/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
-      - e3a8e7397f76 "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker" (4/5)
+      - 35212d9fcf12 "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker" (4/5)
         - Authored by a maintainer, reviewed by no role player
-    - series "mm: yet further AI fixes". (4 commits)
-      - 8dce0daffa07 "mm/mlock: cap mlock_count at 1 for batched mlocks" (0/4)
-        - Authored by no role player, reviewed by nobody
-        - Link: https://lore.kernel.org/20261215-some-more-ai-fixes-v1-0-e6449ef993cc@kernel.org
-        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-1-e6449ef993cc@kernel.org
-- mm-new: 5 total, 1 (4) series, 1 non-series commits
-  - author/reviewer role stat
-    - no role, nobody: 4 commits
-    - no role, no role : 1 commits
-  - full commits list
-    - cea914c3f42b "tools/mm/thp_swap_allocator_test: also print swapin counters"
+    - 3f9aac5b8902 "tools/mm/thp_swap_allocator_test: also print swapin counters"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213084417.36803-1-baohua@kernel.org
       - Link: https://lore.kernel.org/all/20261212035142.88062-1-baohua@kernel.org/ [1]
       - Link: : https://lore.kernel.org/ayAJ3e56VoCZgsyY@quatroqueijos.cascardo.eti.br
     - series "selftests/mm: run all hugetlb cgroup reservation tests". (4 commits)
-      - 78807c04d41f "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
+      - 0078c391c7e6 "selftests/mm: don't wait for a hugetlb reservation that is expected to fail" (0/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261205-hugetlb-charge-multi-cgroup-v1-0-e88105afc12a@gmail.com
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-1-e88105afc12a@gmail.com
         - Link: https://lore.kernel.org/20260714021630.1063823-1-husong@kylinos.cn [1]
-      - 53973cff5fd2 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
+      - c9a8515d0f11 "selftests/mm: don't use killall --wait in charge_reserved_hugetlb.sh" (1/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-2-e88105afc12a@gmail.com
-      - f49b4b8640c8 "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
+      - cb0d98c43be6 "selftests/mm: restore hidden hugetlb reservation scenarios" (2/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-3-e88105afc12a@gmail.com
-      - 406c092a85c5 "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
+      - 61a7c73b43f6 "selftests/mm: fix and enable the multiple cgroups hugetlb tests" (3/4)
         - Authored by no role player, reviewed by nobody
         - Link: https://patch.msgid.link/20261205-hugetlb-charge-multi-cgroup-v1-4-e88105afc12a@gmail.com
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits

@@ -7,11 +7,27 @@
   - series: 4 (11) -> 4 (11) (no change)
     - no role, no role : 16 -> 16 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
-- mm-unstable: 4 -> 4 commits (no change)
-  - series: 1 (4) -> 1 (4) (no change)
-    - maintainer, no role : 4 -> 4 commits (no change)
-- mm-new: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
+- mm-unstable: 4 -> 0 commits
+  - series: 1 (4) -> 0 (0)
+    - maintainer, no role : 4 -> 0 commits
+- mm-new: 0 -> 4 commits
+  - series: 0 (0) -> 1 (4)
+    - maintainer, no role : 0 -> 4 commits
+  - changed commits
+    - series "mm/userfaultfd: various fixes". (5)
+      - e5a9c5ddea42 "userfaultfd: fix lost wakeup after UFFDIO_WRITEPROTECT unprotect (0/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+      - 818cb252d5df "userfaultfd: don't wait on a missing entry for a write-protect fault (1/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+      - 50cb473b1914 "userfaultfd: don't wait on a missing entry for an RWP fault (2/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+      - 2ee427645691 "userfaultfd: let UFFDIO_ZEROPAGE fill a uffd-wp marker (3/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: : https://lore.kernel.org/ax-lkTE08MmYm8Mm@kernel.org
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

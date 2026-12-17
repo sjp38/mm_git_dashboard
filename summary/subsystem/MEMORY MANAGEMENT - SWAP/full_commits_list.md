@@ -56,14 +56,14 @@
     - 9cd606876a83 "mm/swap: remove unused swap_entry_order()"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
-- mm-unstable: 1 total, 0 (0) series, 1 non-series commits
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
     - no role, reviewer: 1 commits
   - full commits list
-    - 3d11b80ea750 "mm/swap: update stale comments in get_swap_device()"
+    - fff91b9b60e2 "mm/swap: update stale comments in get_swap_device()"
       - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261214205942.73554-1-baohua@kernel.org
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 2 total, 0 (2) series, 0 non-series commits
   - author/reviewer role stat
     - no role, reviewer: 2 commits

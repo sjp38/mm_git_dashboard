@@ -10,11 +10,23 @@
     - no role, maintainer: 15 -> 15 commits (no change)
     - maintainer, no role : 2 -> 2 commits (no change)
     - maintainer, maintainer: 13 -> 13 commits (no change)
-- mm-unstable: 2 -> 2 commits (no change)
-  - series: 1 (2) -> 1 (2) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
-- mm-new: 0 -> 0 commits (no change)
-  - series: 0 (0) -> 0 (0) (no change)
+- mm-unstable: 2 -> 0 commits
+  - series: 1 (2) -> 0 (0)
+    - no role, no role : 2 -> 0 commits
+- mm-new: 0 -> 2 commits
+  - series: 0 (0) -> 1 (2)
+    - no role, no role : 0 -> 2 commits
+  - changed commits
+    - series "mm: Vmemmap optimization documentation updates", v2. (3)
+      - e4680a8d5896 "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
+      - 242d6cd7b384 "Documentation/mm: generalize vmemmap optimization documentation (2/3)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

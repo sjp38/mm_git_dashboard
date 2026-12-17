@@ -61,18 +61,18 @@
     - 07bc4a4f87d6 "mm/vmalloc: fix __GFP_NOFAIL retry after mapping failure"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261213181635.2596444-1-urezki@gmail.com
-- mm-unstable: 2 total, 0 (0) series, 2 non-series commits
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
     - no role, no role : 2 commits
   - full commits list
-    - 2dcc6c3bf477 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
+    - 4bc895eb3138 "mm/vmalloc: acquire init_mm write lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261207103311.3071224-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-    - e739d6a70b34 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
+    - da3f09ce9b27 "mm/vmalloc: acquire init_mm read lock in vread_iter()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214183458.976462-1-hca@linux.ibm.com
       - Link: https://lore.kernel.org/all/sashiko-outbox-252751@kernel.org/ [1]
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

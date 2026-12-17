@@ -151,21 +151,18 @@
       - Link: https://patch.msgid.link/20261213223658.36553-1-baohua@kernel.org
       - Link: https://lore.kernel.org/linux-mm/20261129143759.96221-2-baohua@kernel.org/ [1]
       - Link: https://github.com/21cnbao/mglru_testcases/blob/main/reparent.c [2]
-- mm-unstable: 3 total, 1 (2) series, 1 non-series commits
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 2 total, 1 (1) series, 1 non-series commits
   - author/reviewer role stat
-    - no role, no role : 3 commits
+    - no role, no role : 2 commits
   - full commits list
     - series "mm: Vmemmap optimization documentation updates", v2. (3 commits)
-      - 31360cd565cf "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
+      - e4680a8d5896 "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization" (0/3)
         - Authored by no role player, reviewed by no role player
         - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
-    - 9c8c9365265b "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
+    - 45fb5d159920 "mm: swap: do not try to swapin large folios on non-THP_SWAP configs"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261214-mthp_orders_below_swapfile_cluster-v2-1-185b55654ae7@igalia.com
-      - a3c47cc441fb "mm/mlock: don't mlock ZONE_DEVICE folios" (1/4)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-2-e6449ef993cc@kernel.org
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

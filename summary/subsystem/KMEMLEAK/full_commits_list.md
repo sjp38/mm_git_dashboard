@@ -25,13 +25,13 @@
       - 10dfa92fb782 "mm: kmemleak: annotate the lockless accesses to the enable flags" (2/3)
         - Authored by a maintainer, reviewed by nobody
         - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
-- mm-unstable: 1 total, 0 (0) series, 1 non-series commits
+- mm-unstable: 0 total, 0 (0) series, 0 non-series commits
+- mm-new: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
     - no role, maintainer: 1 commits
   - full commits list
-    - fe9b176d408a "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
+    - a1f13dcda5be "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261215153650.3108345-1-stefan.wiehler@nokia.com
-- mm-new: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-stable: 0 total, 0 (0) series, 0 non-series commits
 - mm-nonmm-unstable: 0 total, 0 (0) series, 0 non-series commits

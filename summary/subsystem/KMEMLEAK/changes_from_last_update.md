@@ -7,11 +7,17 @@
   - series: 1 (3) -> 1 (3) (no change)
     - no role, maintainer: 2 -> 2 commits (no change)
     - maintainer, nobody: 3 -> 3 commits (no change)
-- mm-unstable: 1 -> 1 commits (no change)
+- mm-unstable: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
-- mm-new: 0 -> 0 commits (no change)
+    - no role, maintainer: 1 -> 0 commits
+- mm-new: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
+    - no role, maintainer: 0 -> 1 commits
+  - changed commits
+    - a1f13dcda5be "mm: kmemleak: keep full physical address for OBJECT_PHYS objects"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: mm-unstable -> mm-new
+      - Link: https://patch.msgid.link/20261215153650.3108345-1-stefan.wiehler@nokia.com
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)

@@ -12,15 +12,41 @@
     - maintainer, nobody: 4 -> 4 commits (no change)
     - maintainer, no role : 11 -> 11 commits (no change)
     - maintainer, maintainer: 11 -> 11 commits (no change)
-- mm-unstable: 5 -> 5 commits (no change)
-  - series: 2 (5) -> 2 (5) (no change)
-    - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 3 -> 3 commits (no change)
-    - maintainer, no role : 1 -> 1 commits (no change)
-- mm-new: 5 -> 5 commits (no change)
-  - series: 1 (4) -> 1 (4) (no change)
+- mm-unstable: 5 -> 0 commits
+  - series: 2 (5) -> 0 (0)
+    - no role, nobody: 1 -> 0 commits
+    - no role, no role : 3 -> 0 commits
+    - maintainer, no role : 1 -> 0 commits
+  - dropped commits
+    - series "mm: yet further AI fixes". (4)
+      - 8dce0daffa07 "mm/mlock: cap mlock_count at 1 for batched mlocks (0/4)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261215-some-more-ai-fixes-v1-0-e6449ef993cc@kernel.org
+        - Link: https://patch.msgid.link/20261215-some-more-ai-fixes-v1-1-e6449ef993cc@kernel.org
+- mm-new: 5 -> 9 commits
+  - series: 1 (4) -> 2 (8)
     - no role, nobody: 4 -> 4 commits (no change)
-    - no role, no role : 1 -> 1 commits (no change)
+    - no role, no role : 1 -> 4 commits
+    - maintainer, no role : 0 -> 1 commits
+  - changed commits
+    - series "mm: Vmemmap optimization documentation updates", v2. (3)
+      - e4680a8d5896 "mm/vmemmap-optimization: redefine HVO as Hugepage Vmemmap Optimization (0/3)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: https://lore.kernel.org/20261213085404.18807-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261213085404.18807-2-songmuchun@bytedance.com
+      - dfa07b03799c "Documentation/arch/powerpc: drop the vmemmap_dedup.rst document (1/3)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: https://patch.msgid.link/20261213085404.18807-3-songmuchun@bytedance.com
+      - 242d6cd7b384 "Documentation/mm: generalize vmemmap optimization documentation (2/3)"
+        - Authored by no role player, reviewed by no role player
+        - branch: mm-unstable -> mm-new
+        - Link: https://patch.msgid.link/20261213085404.18807-4-songmuchun@bytedance.com
+    - series "mm/userfaultfd: various fixes". (5)
+      - 35212d9fcf12 "selftests/mm: test UFFDIO_ZEROPAGE on a uffd-wp marker (4/5)"
+        - Authored by a maintainer, reviewed by no role player
+        - branch: mm-unstable -> mm-new
 - mm-nonmm-stable: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
 - mm-nonmm-unstable: 0 -> 0 commits (no change)
