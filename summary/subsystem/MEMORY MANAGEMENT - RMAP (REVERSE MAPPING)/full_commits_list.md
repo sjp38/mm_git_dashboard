@@ -1,0 +1,47 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 12 total, 0 (2) series, 10 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 5 commits
+    - no role, reviewer: 2 commits
+    - no role, maintainer: 5 commits
+  - full commits list
+    - a721a7314d5b "mm/rmap: duplicate a PMD mapping as one in folio_dup_file_rmap_pmd()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261119-b4-prep-vstor-149847-copy_huge_pmd-recheck-special-pmd-v6-1-efa7817a2bb3@virtuozzo.com
+    - c190998d0d0c "mm/huge_memory: use folio_dup_file_rmap_pud() in copy_huge_pud()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261106-khorenko-vstor-151183-copy_huge_pud-dup-rmap-v1-1-cf8ee4fafabb@virtuozzo.com
+    - b4f86985dee0 "mm/rmap: convert remaining VMA flag tests to use vma_flags_t"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261105-late-2026-vma-flags-v1-3-0d3cd15ab75f@kernel.org
+    - e631f2d83f04 "mm/rmap: correct VMA write lock position in lock ordering"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261123-fix-rmap-lock-ordering-vma-locks-v2-1-11b04646abe4@kernel.org
+    - 79691cd28671 "mm: synchronize with PTE table reclaim for all folio sizes"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/71980310d9bf1bf9733ea0e4b772635e1b2bc5c5.1794886401.git.baolin.wang@linux.alibaba.com
+    - 7a0b573f8e62 "mm/khugepaged: check the VMA before walking page tables when collapsing"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-7-9aad65727632@kernel.org
+    - e3fa57738197 "mm/rmap: don't defer TLB flushes when unmapping lazyfree folios"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261201-file_folio_flush-v2-1-994d587aec8e@kernel.org
+    - eccbd49e6cd6 "mm/vmscan: unlock unmapped folios only after the deferred TLB flush"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://lore.kernel.org/linux-mm/20261031-batch-tlb-flush-v6-0-190539839eec@tencent.com/ [1]
+      - Link: https://patch.msgid.link/20261201-file_folio_flush-v2-2-994d587aec8e@kernel.org
+    - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
+      - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
+    - 3cb690b394aa "mm/hugetlb: serialize page-cache allocations with truncation"
+      - Authored by no role player, reviewed by no role player
+      - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
+      - f3e6fd16e640 "hugetlbfs: fix deadlock between hole punching and memory failure" (13/32)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-15-c58829b0625c@kernel.org
+      - 125e89f38702 "mm/rmap: don't fail unmapping hugetlb folios from private VMAs" (21/32)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-23-c58829b0625c@kernel.org

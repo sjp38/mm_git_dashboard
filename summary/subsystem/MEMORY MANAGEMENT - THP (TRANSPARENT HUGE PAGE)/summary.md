@@ -1,0 +1,12 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, maintainer: 1 commits
+- for-next: 50 total, 4 (15) series, 35 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 3 commits
+    - no role, no role : 18 commits
+    - no role, reviewer: 7 commits
+    - no role, maintainer: 20 commits
+    - reviewer, maintainer: 1 commits
+    - maintainer, nobody: 1 commits

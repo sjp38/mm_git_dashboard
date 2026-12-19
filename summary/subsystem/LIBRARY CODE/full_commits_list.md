@@ -1,0 +1,47 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 11 total, 1 (4) series, 7 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 4 commits
+    - no role, no role : 6 commits
+    - maintainer, nobody: 1 commits
+  - full commits list
+    - 191d6b10514a "mm, slab: deprecate CONFIG_SLUB_TINY and reduce its Kconfig effects"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-10-227a4b3636a5@kernel.org
+    - 05bb40b6e3b2 "test_maple_tree: test maple_range_64 node below the root in RCU mode"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261102-maple-tree-fix-slab-corruption-v2-1-d0037f04ecd6@codasip.com
+    - 13911c4be1e7 "lib: xarray: free unused spare node in xas_create_range()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/20251204142625.1763372-1-shardul.b@mpiricsoftware.com
+      - Link: https://syzkaller.appspot.com/bug?id=a274d65fc733448ed518ad15481ed575669dd98c
+      - Link: https://lore.kernel.org/all/20251201074540.3576327-1-shardul.b@mpiricsoftware.com/ ("v3")
+    - series "xarray: initialise the offset of a new root node", v2. (2 commits)
+      - 684bfc92be9b "lib/test_xarray: check the offset of new root nodes" (0/2)
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/r/20261024014344.830116-1-nickolai@csail.mit.edu
+      - 1d67c218bb60 "xarray: initialise the offset of a new root node" (1/2)
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261024014344.830116-1-nickolai@csail.mit.edu
+    - fa153c1d5ff2 "lib/test_hmm: fix alloc tag leak when splitting device-private folios"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261119233119.1721789-1-nilayvaish@google.com
+      - Link: https://lore.kernel.org/linux-mm/8ef6e92d-4cb3-444e-857e-fdbf88c035ea@kernel.org/
+      - Link: : https://lore.kernel.org/aa414751-9913-43ac-9782-aa9043b77517@linux.dev
+      - 4fae1d21a54a "kmsan: fix metadata loss during HugeTLB struct page reinitialization" (6/7)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261119065812.89959-8-songmuchun@bytedance.com
+    - f889bd1560fa "lib/test_hmm: hold devmem_lock in dmirror_fops_release()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261205074354.83986-1-zihengw03@163.com
+      - Link: : https://lore.kernel.org/20261205155023.075eafd003c2d06fee0d88c3@linux-foundation.org
+    - 839f3d8267fc "lib/test_hmm: serialize chunk removal with migration"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://lore.kernel.org/r/20261205074354.83986-1-zihengw03@163.com
+      - 146eba446253 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
+    - 459d1d27470d "lib/test_vmalloc: check vrealloc page counts and data ranges"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261128063608.3434982-1-wangxuewen_ky@163.com

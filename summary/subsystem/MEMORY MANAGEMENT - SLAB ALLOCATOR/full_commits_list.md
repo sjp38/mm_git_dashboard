@@ -1,0 +1,126 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 36 total, 1 (2) series, 34 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 30 commits
+    - no role, reviewer: 2 commits
+    - no role, maintainer: 1 commits
+    - reviewer, no role : 2 commits
+    - maintainer, maintainer: 1 commits
+  - full commits list
+    - 8715f6fbf777 "mm/slab: Call call_rcu() directly from __kfree_rcu_sheaf() in any context"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261016155340.3304319-1-puranjay@kernel.org
+      - Link: https://sashiko.dev/#/patchset/20261016155340.3304319-1-puranjay%40kernel.org
+    - ce6518e61e3b "mempool: fix min_nr exceeding the elements array after concurrent resizes"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://git.kernel.org/pub/scm/linux/kernel/git/tglx/history.git/commit/?id=6892188b54d484098b79b0c9813c20e543124e2d
+      - Link: https://patch.msgid.link/20261016132510.789715-1-nickolai@csail.mit.edu
+    - a7cdd0af963a "mm/slab: remove outdated comment in create_kmalloc_caches()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261112144653.840367-1-ekffu200098@gmail.com
+    - 0b4d8fca3d41 "slab: allow sheaves for SLAB_NOLEAKTRACE caches"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/all/aW_NK2NXVgtuzCVH@gmail.com/ [1]
+      - Link: https://patch.msgid.link/20261113-kmemleak_sheaves-v2-1-8c557c66cec2@debian.org
+    - 1e7fa999868f "mm/slab: pass free_flags to slab_free_hook()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/f31885cd-57c2-428d-9760-a76a0137f989@kernel.org
+      - Link: https://patch.msgid.link/20261115-kmalloc-nolock-fixes-v3-2-9034dd4ecaab@kernel.org
+    - 8038a35ccf0b "mm/slab: handle SLAB_FREE_NOLOCK in slab_free_hook() instead of open coding"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261115-kmalloc-nolock-fixes-v3-3-9034dd4ecaab@kernel.org
+    - 5f67788f467f "mm/slab: fix a deadlock in memcg_alloc_abort_single()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261115-kmalloc-nolock-fixes-v3-4-9034dd4ecaab@kernel.org
+    - 0982936b72a7 "mm/slab: serialize deferred_work_barrier()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261115-kmalloc-nolock-fixes-v3-5-9034dd4ecaab@kernel.org
+    - 65879ce70464 "mm/slab: refactor free_to_pcs()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261115-kmalloc-nolock-fixes-v3-6-9034dd4ecaab@kernel.org
+    - eb8b2d56f00b "mm/slab: call debug_locks and KCSAN checks in kfree_nolock()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261115-kmalloc-nolock-fixes-v3-7-9034dd4ecaab@kernel.org
+    - ec81fa8f7dbc "mm/slab: don't set SLAB_MAY_ACCOUNT for KMALLOC_PARTITION_CACHES"
+      - Authored by a reviewer, reviewed by no role player
+      - Link: https://patch.msgid.link/20261111125628.375624-1-hao.li@linux.dev
+    - f0a587a2b794 "slab, kunit: pin test slabs by an extra allocation"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-1-227a4b3636a5@kernel.org
+    - 06aac9c271ed "mm, slab: refactor slab_min/max_order handling"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-3-227a4b3636a5@kernel.org
+    - 1e2632a5bff2 "mm, slab: introduce slab_debug=N"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-4-227a4b3636a5@kernel.org
+    - 08c78a6d33af "mm, slab: rework KMALLOC_RECLAIM handling of SLUB_TINY"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-5-227a4b3636a5@kernel.org
+    - e9612d155bb1 "mm, slab: make SLUB_TINY handling dynamic for sizing decisions"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-6-227a4b3636a5@kernel.org
+    - 3bfa6438fb93 "mm, slab: convert CONFIG_SLUB_TINY checks to kmem_cache_debug()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-7-227a4b3636a5@kernel.org
+    - 51d8e49f73a9 "mm, slab: remove remaining compile-time checks for CONFIG_SLUB_TINY"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-8-227a4b3636a5@kernel.org
+    - 284626bc27fc "mm, slab: add slab_tiny boot param"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-9-227a4b3636a5@kernel.org
+    - 1177170ea8a8 "mempool: fix missing alloc tagging in mempool_resize()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261119-alloc_tag-v1-2-efcccfd3a9c9@kernel.org
+    - c63f564ba5ca "mempool: account the element array to the caller"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261119-alloc_tag-v1-3-efcccfd3a9c9@kernel.org
+    - 152bb61a6134 "mm/slub: Genericize x86-specific cmpxchg16b comment"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261111011108.29311-1-yangtiezhu@loongson.cn
+    - 976ead817bb7 "tools/mm: slabinfo: fix inverted numeric sorting"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261118060317.1802620-2-wangxuewen_ky@163.com
+    - 3909121ce094 "tools/mm: slabinfo: preserve the average partial object count"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261118060317.1802620-3-wangxuewen_ky@163.com
+      - e26c5a875a8f "zsmalloc: embed struct zs_handle into zram and zswap entries" (8/11)
+        - Authored by a maintainer, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261111064707.2568433-10-senozhatsky@chromium.org
+    - 88953aca5c3f "mm/slab: do not check the cpuset if !allow_spin in get_from_any_partial()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://lore.kernel.org/linux-mm/aw7BfOwVJ0ghUIHT@minisforum
+      - Link: https://sashiko.dev/#/bug/linux-8c5a158f-912b-470d-aec0-8abe8a5d329d
+      - Link: https://patch.msgid.link/20261208-cpuset-nolock-fix-v1-1-673f4c4d1e2f@kernel.org
+    - a117967f17f0 "mm/slab: drop __GFP_NOFAIL when refilling sheaves"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261201-slab-ai-fixes-v2-1-7419dfbd3bac@kernel.org
+    - b738e1b022e1 "mm/slab: handle __GFP_NOFAIL better with prefilled sheaves"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261201-slab-ai-fixes-v2-2-7419dfbd3bac@kernel.org
+    - 68cd5f697885 "mm/slab: keep caches that drop debug flags unmergeable"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261201-slab-ai-fixes-v2-3-7419dfbd3bac@kernel.org
+    - 152c3e66fa6c "mm/slab: clear stale layout values in calculate_sizes()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261201-slab-ai-fixes-v2-4-7419dfbd3bac@kernel.org
+    - a1f305ce3987 "slub: avoid duplicate trace_kmalloc() in __do_kmalloc_node()"
+      - Authored by a reviewer, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204042323.94164-1-hao.li@linux.dev
+    - 6d5ada877eda "mm/slub: don't let kmemleak report rcu sheaves"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261123152313.359601-1-ngocthang2710.1999@gmail.com
+    - 83b9e8a7f3c2 "mm, slab: guarantee kmalloc alignment for kmem_buckets_alloc()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-buckets-align-fix-v1-1-1526f39fde03@kernel.org
+    - 4eee01b17424 "mm/slab: keep __GFP_NOFAIL in alloc_empty_sheaf()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261209050705.18210-1-mason@kernel.org
+    - c0d7d2d063a8 "mm/slub: copy only the requested size in kvrealloc()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261211-krealloc-fix-v2-1-5529228a262c@kernel.org
+    - series "alloc_tag: Introduce selective tracing for MAP", v5. (5 commits)
+      - cb53da82e4f9 "alloc_tag: add trace events for tracing allocations" (0/5)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/cover.1793818636.git.abhishekbapat@google.com
+        - Link: https://patch.msgid.link/ba221f76f8bee0ec8ac32e7ffaba35fd78b67a7f.1793818636.git.abhishekbapat@google.com

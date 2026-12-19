@@ -1,0 +1,190 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 50 total, 8 (37) series, 13 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 3 commits
+    - no role, no role : 28 commits
+    - no role, reviewer: 5 commits
+    - no role, maintainer: 11 commits
+    - maintainer, no role : 3 commits
+  - full commits list
+    - 59154b75524f "mm/ksm: fix ksm_exit() deadlock on exec error path"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261106013906.2229780-1-tujinjiang@huawei.com
+    - 5acb8bf50543 "fs/proc/task_mmu: refuse addresses beyond 32 bits on 32bit"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261031-fixes_core-v3-47-d6437171ecc3@kernel.org
+    - e631f2d83f04 "mm/rmap: correct VMA write lock position in lock ordering"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261123-fix-rmap-lock-ordering-vma-locks-v2-1-11b04646abe4@kernel.org
+    - 704acdff9c8d "Docs/mm: fix stale split page table lock references"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/6E11B4A6A6E0DCF9+20261123030904.57369-1-zhaozhengzhuo@uniontech.com
+    - 47fc803437c4 "mm: nommu: set MMF_OOM_SKIP in exit_mmap()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/20261013-fix-nommu-exit-mmap-oom-skip-v1-1-cb957cdbfcc3@JohnDeere.com
+      - Link: https://lore.kernel.org/BY3PR05MB82607AF910C023253C48CD26A09D2@BY3PR05MB8260.namprd05.prod.outlook.com
+    - series "mm/mremap: fix accounting on a partial move", v3. (5 commits)
+      - 173b9f5937b0 "mm/mremap: fix hugetlb reservation leak on partial move" (0/5)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261105-b4-mremap-pre-split-v3-0-f8789de76849@toxicpanda.com
+        - Link: https://patch.msgid.link/20261105-b4-mremap-pre-split-v3-1-f8789de76849@toxicpanda.com
+      - 3aeb0fc2e860 "mm/mremap: reaccount on unmap failure only if accounted" (2/5)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261105-b4-mremap-pre-split-v3-3-f8789de76849@toxicpanda.com
+      - f58149662046 "mm/mremap: restore VMA_ACCOUNT_BIT if the unmap fails" (3/5)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261105-b4-mremap-pre-split-v3-4-f8789de76849@toxicpanda.com
+    - eaa318dc5d22 "mm/mprotect: don't skip uffd marker install when racing with PTE table reclaim"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261107-uffd_shmem_marker-v1-1-91fa2d653cfe@kernel.org
+    - 7300409f941e "mm/vma: predicate vma_assert_stabilised() on CONFIG_DEBUG_VM"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261110-vma-fixup-debug-asserts-v1-1-0b2e0680cd7e@kernel.org
+      - Link: : https://lore.kernel.org/MN2PR06MB6639D846B30A3357B01BC61DD2722@MN2PR06MB6639.namprd06.prod.outlook.com
+    - series "mm: only assert mmap and VMA locks if CONFIG_DEBUG_VM is set". (3 commits)
+      - f59b2bee72b2 "mm: only assert mmap locks if CONFIG_DEBUG_VM or lockdep is set" (0/3)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261110-tame-vma-asserts-v1-0-be293ff499a7@kernel.org
+        - Link: https://patch.msgid.link/20261110-tame-vma-asserts-v1-1-be293ff499a7@kernel.org
+        - Link: https://lore.kernel.org/linux-mm/20261110-vma-fixup-debug-asserts-v1-1-0b2e0680cd7e@kernel.org/ [0]
+      - 618da014f7b1 "mm: only assert VMA locks if CONFIG_DEBUG_VM is set" (1/3)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261110-tame-vma-asserts-v1-2-be293ff499a7@kernel.org
+      - 672afc0162fe "mm: convert WARN_ON_ONCE()'s to VM_WARN_ON_ONCE() in VMA lock code" (2/3)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261110-tame-vma-asserts-v1-3-be293ff499a7@kernel.org
+    - 960ff0233ffc "mm/madvise: zap markers from guard regions"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261113-disallow-uffd-guard-install-v2-1-9d0063c70542@kernel.org
+      - Link: : https://lore.kernel.org/8092de9e-3146-4fe7-a235-01ea8efab08c@columbia.edu
+    - 42bef6c1e12a "mm/userfaultfd: prevent poison marker loss"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-b4-uffd_marker_loss-v2-1-0fe9c5d1b43a@kernel.org
+    - 3747d7a5c5f5 "fs/proc/task_mmu: avoid spurious seq_file warning on interrupted VMA lookup"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261118103421.776-1-adrianhuang0701@gmail.com
+    - 73310758d67e "fs/proc/task_mmu: fix lost maps entries above 2^63"
+      - Authored by no role player, reviewed by no role player
+      - Link: : https://lore.kernel.org/as5M1BSWcPDHjEWt@gremlin
+      - Link: https://patch.msgid.link/20261013152106.1834364-1-stian@itx.no
+      - 0bd74db2c585 "fs/proc/task_mmu: downgrade writable migration entries in PAGEMAP_SCAN write-protect" (2/7)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-3-b617009d1a4a@columbia.edu
+      - 9693e3816d3a "fs/proc/task_mmu: write-protect device-private THPs in PAGEMAP_SCAN" (3/7)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-5-b617009d1a4a@columbia.edu
+      - 2a1c6abe45b5 "mm/mremap: resolve uffd state when the context is dropped, not during the move" (5/7)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
+    - series "mm: reworked AI-generated VMA and mremap fixes". (6 commits)
+      - cc4a0fc6dc63 "mm/vma: error out on invalid bounds in unmapped_area_topdown()" (0/6)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261121-some-more-ai-fixes-v1-0-236e925d9b64@kernel.org
+        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-1-236e925d9b64@kernel.org
+        - Link: : https://lore.kernel.org/179536291280.412063.6169498898856535364.b4-reply@b4
+      - 7df27540caac "mm/vma: lock VMAs before taking mm_all_locks_mutex" (1/6)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-2-236e925d9b64@kernel.org
+        - Link: : https://lore.kernel.org/179536280440.412063.5336368383648661511.b4-reply@b4
+      - f562fe1cc485 "mm/vma: fix uncharge after failed stack relocation" (2/6)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-4-236e925d9b64@kernel.org
+        - Link: : https://lore.kernel.org/179536262938.412063.9413830491196612418.b4-reply@b4
+      - 25e8549b3feb "mm/mremap: apply the mmap() offset limits on expansion" (3/6)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-5-236e925d9b64@kernel.org
+        - Link: : https://lore.kernel.org/179536260304.412063.8485838901368834162.b4-reply@b4
+      - a734341a64d3 "mm/mremap: respect guard gaps on in-place expansion" (4/6)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-6-236e925d9b64@kernel.org
+        - Link: : https://lore.kernel.org/179536256259.412063.8859349312024671580.b4-reply@b4
+      - 8fa917ea2fac "mm/vma: make brk mappings non-executable under MDWE" (5/6)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261121-some-more-ai-fixes-v1-7-236e925d9b64@kernel.org
+        - Link: : https://lore.kernel.org/179536252140.412063.16869457803147347876.b4-reply@b4
+    - series "fs/proc: fix PAGEMAP_SCAN walk_end after a buffer refill", v2. (2 commits)
+      - 36f28d81c3c0 "fs/proc/task_mmu: reset walk_end before each pagemap walk" (0/2)
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261118-pagemap-walk-end-v2-0-94cd92d838b3@gmail.com
+        - Link: https://patch.msgid.link/20261118-pagemap-walk-end-v2-1-94cd92d838b3@gmail.com
+    - series "mm/mlock: make zero length requests a no-op and reject wrapping ranges". (3 commits)
+      - efbe8e5f9a78 "mm/mlock: make a zero length request a no-op whatever the alignment" (0/3)
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261102074412.189554-1-azpijr@gmail.com
+        - Link: https://patch.msgid.link/20261102074412.189554-2-azpijr@gmail.com
+        - Link: https://lore.kernel.org/all/179066531783.50175.13377521828379196177@dgu.ac.kr/ [1]
+      - 0127d1a590b3 "mm/mlock: reject ranges that cannot be represented" (1/3)
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261102074412.189554-3-azpijr@gmail.com
+    - series "fs/proc/task_mmu: smaps fixes for non-present and device-private PMDs", v4. (3 commits)
+      - d4ebb2803aeb "fs/proc/task_mmu: read the PMD once in smaps_pmd_entry()" (0/3)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261125115014.4014507-1-usama.arif@linux.dev
+        - Link: https://patch.msgid.link/20261125115014.4014507-2-usama.arif@linux.dev
+      - 1b05bad1307b "fs/proc/task_mmu: don't read young/dirty from a non-present PMD in smaps" (1/3)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125115014.4014507-3-usama.arif@linux.dev
+      - b167e2087694 "fs/proc/task_mmu: account device-private PMDs as present in smaps" (2/3)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261125115014.4014507-4-usama.arif@linux.dev
+      - b23cef3c6fcf "mm/madvise: don't declare OOM for MADV_WILLNEED swapin" (1/4)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-2-e46b2b1eb435@kernel.org
+      - 96f4f2fc81cb "mm/mprotect: fix unpaired notifier start at address 0" (2/4)
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-3-e46b2b1eb435@kernel.org
+      - 3b3393618bd2 "fs/proc/task_mmu: write-protect only with ptrace attach" (3/4)
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261127-mlock-madvise-mprotect-ai-fixes-v1-4-e46b2b1eb435@kernel.org
+    - f4faaf5be084 "mm: use softleaf_migration_mkreadable() in change_protection()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
+    - series "mm/vma: ensure VMA flag operations are constant-folded". (2 commits)
+      - e6c8a8e5ec5d "mm/vma: fix mk_vma_flags() failing to constant-fold" (0/2)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261207-fix-gcc-vma-flags-folding-v1-0-fe21254695c2@kernel.org
+        - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-1-fe21254695c2@kernel.org
+        - Link: https://lore.kernel.org/all/CAEf4BzaZCcCUi4Gb7euH=cB1Oqy06hiw7nF5L72VA0fh_HUjHQ@mail.gmail.com/ [0]
+      - 494c527a19cc "mm/vma: ensure constant-folding of VMA flag operations" (1/2)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261207-fix-gcc-vma-flags-folding-v1-2-fe21254695c2@kernel.org
+    - series "mm: batch of (urgentish?) fixes in oomk, cachestat, dev-migrate, percpu", v2. (6 commits)
+      - 64098566dd5a "mm/mmap: free gathered pages before MMF_OOM_SKIP" (0/6)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261113-mason-migrate-et-al-fixes-v2-0-50a2ed382b61@kernel.org
+        - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-1-50a2ed382b61@kernel.org
+        - Link: : https://lore.kernel.org/20261114115630.0b75d0b49869d4fa@chrisdown.name
+      - 6175dcebcd0d "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t" (1/11)
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
+      - 146eba446253 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
+      - 08aa974ab1bf "fs/proc/task_mmu: convert VMA flag tests to use vma_flags_t" (3/11)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-4-bf3fade93064@kernel.org
+      - bbe4d1223efa "fs/proc/task_mmu: don't clear VM_SOFTDIRTY on hugetlb VMAs" (10/32)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-12-c58829b0625c@kernel.org
+      - dd6cad71fffa "mm/hugetlb: only check PMD table sharing for PMD-sized folios" (22/32)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-24-c58829b0625c@kernel.org
+      - 369fa18064be "mm/hugetlb: unshare PMDs of a split VMA if allocating its lock fails" (26/32)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-28-c58829b0625c@kernel.org
+      - 38052373c09f "mm/mglru, smaps: convert to LRU refs based operations for MGLRU" (10/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-11-9a20fce0c70d@tencent.com
+      - 634cbc113e09 "mm/madvise: adapt for LRU refs based operations for MGLRU" (13/19)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-14-9a20fce0c70d@tencent.com
+      - 68a368e2aee1 "mm/mglru: make PG_workingset helpers work based on folio LRU refs" (16/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
+      - 8e32b095b3a2 "mm/mglru: folio LRU refs based active/inactive number accounting" (17/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-18-9a20fce0c70d@tencent.com
+    - b8d40ec4603f "mm: make mm_count an atomic_long_t"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261209214808.21440-1-mason@kernel.org

@@ -1,0 +1,17 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 3 total, 1 (2) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, maintainer: 3 commits
+  - full commits list
+    - series "kfence: fix pool allocation failure handling", v2. (3 commits)
+      - 221dd757c0e6 "kfence: fix pool cleanup on metadata allocation failure" (0/3)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/cover.1793242457.git.liuyun01@kylinos.cn
+        - Link: https://patch.msgid.link/7e0fc28c73fbb594c296f6121ca506392511ba5e.1793242457.git.liuyun01@kylinos.cn
+      - 348d8edba8cb "kfence: clear the pool pointer before freeing pages" (1/3)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/2fab8aaa82ab2004e706fd7ec8dac20427976457.1793242457.git.liuyun01@kylinos.cn
+    - 20cd4fff81b4 "kfence: use a nofault store to zero the guard page"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261129-kfence_guard_zero-v2-1-d99b004b1671@kernel.org

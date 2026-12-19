@@ -1,0 +1,72 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 20 total, 0 (2) series, 18 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 1 commits
+    - no role, no role : 7 commits
+    - no role, reviewer: 11 commits
+    - maintainer, no role : 1 commits
+  - full commits list
+    - 10c111ad82f1 "mm: remove end_page_writeback()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261102-page-wrappers-v1-2-e7280bdb31f6@columbia.edu
+    - 540a31e0f4f5 "mm/migrate: fix softlockup in do_pages_stat() with huge page arrays"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261103080557.1632382-1-xiqi5703@163.com
+    - 2b9d9b8f1c38 "mm/migrate: don't move memcg NR_FILE_PAGES for swapcache"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261104044313.2099309-1-husong@kylinos.cn
+    - 82446a39578e "mm/migrate: convert VMA flag tests to use vma_flags_t"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261105-late-2026-vma-flags-v1-4-0d3cd15ab75f@kernel.org
+    - 40dc6990b5d1 "mm/migrate: improve mlock tracking for PTE-mapped large folios"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261113083927.2727599-1-chenwandun1@gmail.com
+    - eef5d143d837 "mm/migrate: warn on a writable migration entry with the uffd bit set"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-4-b617009d1a4a@columbia.edu
+    - 76a468464a28 "mm/migrate_device: do not migrate a uffd-protected zero page"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-8-b617009d1a4a@columbia.edu
+    - 424b0e1b69ea "mm/migrate_device: refuse to migrate shadow stacks"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-10-50a2ed382b61@kernel.org
+    - ff485873800d "mm/migrate_device: avoid leaking folio references during THP splitting"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261123163301.1568240-2-usama.arif@linux.dev
+    - 4ef0e9565d41 "mm/migrate: preserve PG_dropbehind across folio migration"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261202142513.2951661-2-usama.arif@linux.dev
+    - 9a109b22914e "mm/migrate_device: consolidate compound folio handling"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/r/c99ca53a-73ef-4a0c-8738-eba1cc89bea2@kernel.org
+      - Link: https://lore.kernel.org/r/60634ab5-3fcc-42fb-8722-4ba6771acfda@kernel.org
+      - Link: https://patch.msgid.link/20261204192912.513546-1-elkin@google.com
+    - d4ab864329ba "mm/migrate_device: don't collect secretmem pages"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-20-9aad65727632@kernel.org
+    - eab5586b105f "mm/migrate_device: mark folios leaving device memory dirty"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-21-9aad65727632@kernel.org
+    - 906866129441 "mm/migrate: fix KSM oddity by checking expected refcount without mappings"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-29-9aad65727632@kernel.org
+    - 438c024aaab9 "mm/migrate_device: don't collect KSM folios"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-30-9aad65727632@kernel.org
+    - c59a7b7fd5b3 "mm/migrate: use consistent folio locking logic"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-31-9aad65727632@kernel.org
+    - 79009b87a834 "mm/ksm: prevent zero-page remapping during ksmd-triggered THP splits"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-b4-ksm_fixv2-v4-1-c5053d804e00@linux.dev
+    - 01faaa80535c "mm: list_lru: charge per-memcg lists and XArray nodes"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
+      - eff52fa62588 "mm/migrate: check hugetlb PMD sharing in move_pages()" (23/32)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-25-c58829b0625c@kernel.org
+      - b819ab4ee4f5 "mm/mglru: make folio lru referenced times count a generic API" (7/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-8-9a20fce0c70d@tencent.com

@@ -1,0 +1,36 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 9 total, 0 (1) series, 8 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 1 commits
+    - no role, no role : 7 commits
+    - maintainer, no role : 1 commits
+  - full commits list
+    - 87127ea35f42 "mm/gup: convert GUP code to use vma_flags_t"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261105-late-2026-vma-flags-v1-1-0d3cd15ab75f@kernel.org
+    - 6ae9ffb6b4f3 "mm: gup: clarify a reason to check pte/pmd in gup_fast_pte_range()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261110-refactor_gup_fast-v4-2-e779a7674274@arm.com
+    - 831549f95fec "mm: gup: move gup_must_unshare() and INTERNAL_GUP_FLAGS to gup.c"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261110-refactor_gup_fast-v4-3-e779a7674274@arm.com
+    - 1b3ad4f2644f "mm: gup: introduce gup_pages_not_requiring_unshare()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261110-refactor_gup_fast-v4-5-e779a7674274@arm.com
+    - 3d738020eaa6 "mm: gup: batch PTE-mapped large folios in gup_fast_pte_range()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261110-refactor_gup_fast-v4-6-e779a7674274@arm.com
+    - fea1bf55fefa "mm: remove clear_page_dirty_for_io()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261102-page-wrappers-v1-3-e7280bdb31f6@columbia.edu
+    - b22999fa800a "mm/gup: check for fatal signals in memfd_pin_folios()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-19-9aad65727632@kernel.org
+    - af050ef42122 "mm/gup: fault in ranges that start at address 0"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261207171526.1621748-1-hengyul@cs.unc.edu
+      - 7e0c8d3b9e22 "mm/mglru, gup: mark folios referenced via a fast helper" (9/19)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-10-9a20fce0c70d@tencent.com
+        - Link: https://lore.kernel.org/linux-mm/20261201192218.3cbb143406a2744a33e555ec@linux-foundation.org/

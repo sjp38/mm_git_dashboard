@@ -1,0 +1,36 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 9 total, 0 (1) series, 8 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 1 commits
+    - no role, no role : 7 commits
+    - no role, maintainer: 1 commits
+  - full commits list
+    - 2fffa854b7ba "mm/memory_hotplug: avoid races in pfn_to_online_page() with dying pgmap"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261031-fixes_core-v3-33-d6437171ecc3@kernel.org
+    - 4eabdf1d3a39 "mm/memory_hotplug: return early from try_online_node() for online nodes"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261130-feat-memhp-try-online-node-v1-1-b65dd4a9af92@linux.dev
+    - dc6a1eba9563 "docs: Name the memory hotplug online type configs that exist"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261127201428.293257-1-takano32@gmail.com
+    - eb2e40ff7d23 "mm: taint device sections before setting subsections valid"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-22-9aad65727632@kernel.org
+    - 745c079c9714 "selftests/memory-hotplug: use $(id -u) instead of $UID for root check"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261022052245.1138709-2-chihsheng@google.com
+    - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org
+      - Link: https://lore.kernel.org/all/aumt-4kfGGtoXuh-@kernel.org/
+      - 7edbed3f17a6 "mm/sparse-vmemmap: drop @pgmap from vmemmap population APIs" (4/5)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261107043122.25650-6-songmuchun@bytedance.com
+    - da88e8da81d2 "mm/memremap: call set_page_refcounted() after preparing the new page"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261209-set_page_refcounted-v1-4-9608eebc4f7d@kernel.org
+    - cbacd6f96c81 "mm/page_alloc: handle zone pageset allocation failure"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261211-pgalloc-ai-hotfixes-pt2-v1-2-37c5a6be380c@kernel.org

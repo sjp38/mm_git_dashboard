@@ -1,0 +1,102 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 29 total, 0 (1) series, 28 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 3 commits
+    - no role, no role : 5 commits
+    - no role, reviewer: 15 commits
+    - no role, maintainer: 1 commits
+    - reviewer, no role : 4 commits
+    - reviewer, maintainer: 1 commits
+  - full commits list
+    - a18213454f6c "mm: remove read_cache_page_gfp()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261102-page-wrappers-v1-7-e7280bdb31f6@columbia.edu
+    - 64a72fe0aa08 "shmem: skip empty unmap ranges when punching holes"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261105055619.58289-1-dennylin0707@gmail.com
+    - 3f5da9c183dc "mm/shmem: remove truncated folios from the page cache in batches"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261112-bug-mm-shmem-undo-batch-v3-1-212db8c24058@linux.dev
+    - 7211c665f945 "mm/memfd: drop redundant hugetlb allocation mask narrowing"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261119-for-memfd-v2-1-59f2d8c9752d@kylinos.cn
+    - 186583ee2c2f "mm: shmem: limit forced anonymous shmem huge orders to MAX_PAGECACHE_ORDER"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/tencent_69A761EE2ABA6F15B942EBF0EE686B2DE608@qq.com
+    - 0cae7055c03b "mm/shmem: avoid zeroing new folios twice with init_on_alloc=1"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261123-samridh-shmem-send-v3-1-afc6a40bc187@modal.com
+    - 2d25924e7dae "tmpfs: reset the memory policy on remount with mpol=default"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261127230015.30733-1-evanfengff@gmail.com
+    - 43ec0ea3444a "tmpfs: escape the space in the mpol mount option"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261202001843.71256-1-evanfengff@gmail.com
+    - d0d37fcbbc96 "mm/shmem: count only the swapped pages in the requested range"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-1-9aad65727632@kernel.org
+    - 5eb1ad972e33 "mm/shmem: don't skip parts of a split swap entry when punching holes"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-2-9aad65727632@kernel.org
+    - b4fc1771994b "mm/shmem: reject userfaultfd fills during hole punch"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-3-9aad65727632@kernel.org
+    - 33cf4f342ba1 "mm/shmem: fix commit limit bypass with very large shmem sizes"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-4-9aad65727632@kernel.org
+    - 2d06624c20e5 "mm/shmem: don't pin inodes with eviction held off in the huge shrinker"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-5-9aad65727632@kernel.org
+    - 7d0ed8fe6e3e "mm/shmem: seal the size of SysV and shared anon files"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-6-9aad65727632@kernel.org
+    - eccbd49e6cd6 "mm/vmscan: unlock unmapped folios only after the deferred TLB flush"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://lore.kernel.org/linux-mm/20261031-batch-tlb-flush-v6-0-190539839eec@tencent.com/ [1]
+      - Link: https://patch.msgid.link/20261201-file_folio_flush-v2-2-994d587aec8e@kernel.org
+    - 1340e816b729 "shmem: report casefold setting in mount options"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261020035917.693478-1-krisman@suse.de
+    - 14fb03427cd8 "mm/shmem: bypass swap readahead for zswap"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261203180253.2129141-1-usama.arif@linux.dev
+    - 4dd8e558f113 "mm/shmem: skip fault-around during hole punch"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261207230805.3005925-1-kas@kernel.org
+    - 73d54295f8ab "mm/shmem: don't allocate the replacement folio with the folio locked"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://lore.kernel.org/c45c8b8c-0ccc-4e0e-898f-039f84fe1e56@kernel.org
+      - Link: https://patch.msgid.link/20261208082841.24611-1-azpijr@gmail.com
+    - 97afa07773be "mm: shmem: exclude swapin-error markers from swap usage"
+      - Authored by a reviewer, reviewed by no role player
+      - Link: https://patch.msgid.link/9ea54b1c2a78ce837f6f48f0f21667216e913a81.1796866196.git.baolin.wang@linux.alibaba.com
+    - 1a933536385c "mm: shmem: poison the full folio range on swapin error"
+      - Authored by a reviewer, reviewed by no role player
+      - Link: https://patch.msgid.link/cb7e57dbeb20f8bf734bb96954665c8436a9304d.1796866196.git.baolin.wang@linux.alibaba.com
+    - 4f219eaecd02 "mm: shmem: retry swapin when the swap slot disappears"
+      - Authored by a reviewer, reviewed by no role player
+      - Link: https://patch.msgid.link/1b57d2173d15c596d205b357d582165c20d27fdb.1796866196.git.baolin.wang@linux.alibaba.com
+    - affd6d6d0358 "mm: shmem: avoid NULL pointer arithmetic for casefold flag"
+      - Authored by a reviewer, reviewed by no role player
+      - Link: https://patch.msgid.link/cd088ce7ce71bd97cda5b81aea6d3a730b127220.1796866196.git.baolin.wang@linux.alibaba.com
+    - c80f9a75c2ae "selftests/memfd: rename local union semun to avoid bionic clash"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261105030843.3319056-1-wakel@google.com
+    - 3cb690b394aa "mm/hugetlb: serialize page-cache allocations with truncation"
+      - Authored by no role player, reviewed by no role player
+      - Link: : https://patch.msgid.link/68dcdfbc-2755-437f-bf58-d175b1740afd@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-8-4dd9e94ea9ac@kernel.org
+    - d475b1299b9e "mm/memfd: recheck the page cache before allocating a hugetlb folio"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-9-4dd9e94ea9ac@kernel.org
+      - Link: : https://lore.kernel.org/179490444979.482102.6690559604747930966.b4-reply@b4
+    - 1370ff9e2b80 "selftests/memfd: close fd in sysctl helpers"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261113071306.1673-1-zhangchujun@cmss.chinamobile.com
+    - f3fa1ec14228 "mm: shmem: don't expose 'deny' and 'force' via the kernel command line"
+      - Authored by a reviewer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/786656ca9f7d56905c1fd5c959c511fe27394d8e.1796980847.git.baolin.wang@linux.alibaba.com
+      - 17307c4f7780 "mm/memfd: mark new hugetlb folios migratable" (6/32)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-8-c58829b0625c@kernel.org
