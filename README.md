@@ -1,16 +1,15 @@
 Archives list and review status of patches in mm.git, per tree and subsystem.
 
 This repository contains patches in
-[mm.git](https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git/) trees
-(`mm-hotfixes-stable`, `mm-hotfixes-unstable`, `mm-stable`, `mm-unstable`,
-`mm-new`, `mm-nonmm-stable`, `mm-nonmm-unstable`), and their review status.
-It also contains the summary of the changes on the data since last update, and
-the data per selected subsystems.  The purpose is to help high level view of
-the development and review status.
+[mm/linux.git](https://git.kernel.org/pub/scm/linux/kernel/git/mm/linux.git/)
+trees (`for-next-fixes` and `for-next`), and their review status.  It also
+contains the summary of the changes on the data since last update, and the data
+per selected subsystems.  The purpose is to help high level view of the
+development and review status.
 
 The data is updated by the owner of this repo, usually once per day or twice.
 The update is done via
-[mm_tree_snapshot.sh](https://github.com/sjp38/lazybox/blob/master/linux_hack/mm_tree_snapshot.sh).
+[mm_next_snapshot.sh](https://github.com/sjp38/lazybox/blob/master/linux_hack/mm_next_snapshot.sh).
 
 Review Status
 =============
@@ -69,10 +68,10 @@ that made since the last update on this repo.
 `subsystem/` directory contains directories of subsystem names.  Each of the
 directory contains `summary.md`, `full_commits_list.md` and
 `changes_from_last_update.md` files for the given subsystem.  For example,
-`summary/subsystem/DAMON/summary.md` file contains the data for patches that
-touching DAMON subsystem sourcee files.  The list of subsystems is manually
-added and hard-coded on 
-[mm_tree_snapshot.sh](https://github.com/sjp38/lazybox/blob/master/linux_hack/mm_tree_snapshot.sh).
+`summary/subsystem/MEMORY MANAGEMENT - DAMON/summary.md` file contains the data
+for patches that touching DAMON subsystem sourcee files.  The list of
+subsystems is made on
+[mm_next_snapshot.sh](https://github.com/sjp38/lazybox/blob/master/linux_hack/mm_next_snapshot.sh).
 
 `commits_info.json` contains full data.  It is being used for making the
 `changes_from_last_update.md` file.  It could also be used for printing the
