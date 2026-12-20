@@ -31,8 +31,8 @@
   - author/reviewer role stat
     - no role, nobody: 32 commits
     - no role, no role : 268 commits
-    - no role, reviewer: 86 commits
-    - no role, maintainer: 113 commits
+    - no role, reviewer: 85 commits
+    - no role, maintainer: 114 commits
     - reviewer, nobody: 1 commits
     - reviewer, no role : 7 commits
     - reviewer, maintainer: 4 commits
@@ -687,7 +687,7 @@
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
     - 41e1b45fa094 "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
-      - Authored by no role player, reviewed by a reviewer
+      - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
       - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
     - series "mm/damon/core: iterate over installed probes instead of DAMON_MAX_PROBES", v5. (2 commits)
@@ -826,7 +826,7 @@
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104073328.1737-1-zhangchujun@cmss.chinamobile.com
     - c825e67825d8 "tools/mm: add hwpoison-panic tool"
-      - Authored by no role player, reviewed by no role player
+      - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20260813-memory_failure_rewrite_test-v3-1-f9fb6542cbff@debian.org
     - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer

@@ -7,8 +7,8 @@
   - series: 57 (295) -> 57 (295) (no change)
     - no role, nobody: 32 -> 32 commits (no change)
     - no role, no role : 268 -> 268 commits (no change)
-    - no role, reviewer: 85 -> 86 commits
-    - no role, maintainer: 114 -> 113 commits
+    - no role, reviewer: 86 -> 85 commits
+    - no role, maintainer: 113 -> 114 commits
     - reviewer, nobody: 1 -> 1 commits (no change)
     - reviewer, no role : 7 -> 7 commits (no change)
     - reviewer, maintainer: 4 -> 4 commits (no change)

@@ -5,8 +5,8 @@
 - for-next: 50 total, 4 (15) series, 35 non-series commits
   - author/reviewer role stat
     - no role, nobody: 3 commits
-    - no role, no role : 17 commits
-    - no role, reviewer: 8 commits
+    - no role, no role : 18 commits
+    - no role, reviewer: 7 commits
     - no role, maintainer: 20 commits
     - reviewer, maintainer: 1 commits
     - maintainer, nobody: 1 commits

@@ -5,8 +5,8 @@
 - for-next: 50 -> 50 commits (no change)
   - series: 4 (15) -> 4 (15) (no change)
     - no role, nobody: 3 -> 3 commits (no change)
-    - no role, no role : 18 -> 17 commits
-    - no role, reviewer: 7 -> 8 commits
+    - no role, no role : 17 -> 18 commits
+    - no role, reviewer: 8 -> 7 commits
     - no role, maintainer: 20 -> 20 commits (no change)
     - reviewer, maintainer: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)

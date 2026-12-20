@@ -4,8 +4,8 @@
   - author/reviewer role stat
     - no role, nobody: 15 commits
     - no role, no role : 57 commits
-    - no role, reviewer: 3 commits
-    - no role, maintainer: 27 commits
+    - no role, reviewer: 2 commits
+    - no role, maintainer: 28 commits
     - reviewer, maintainer: 1 commits
     - maintainer, nobody: 4 commits
     - maintainer, no role : 11 commits
@@ -150,7 +150,7 @@
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
     - 41e1b45fa094 "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
-      - Authored by no role player, reviewed by a reviewer
+      - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
       - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
       - 6a33a54aaeb0 "Docs/admin-guide/mm/damon/lru_sort: fix grammar and style" (7/9)
@@ -204,7 +204,7 @@
       - Link: https://patch.msgid.link/20261103212805.1537354-1-sashal@kernel.org
       - Link: : https://lore.kernel.org/20261103172150.3753dfa00f3106b6014e4d2c@linux-foundation.org
     - c825e67825d8 "tools/mm: add hwpoison-panic tool"
-      - Authored by no role player, reviewed by no role player
+      - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20260813-memory_failure_rewrite_test-v3-1-f9fb6542cbff@debian.org
     - e7194b2ebefa "selftests/mm: uffd-wp-mremap: keep the THP sizes in unsigned long"
       - Authored by no role player, reviewed by no role player

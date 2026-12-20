@@ -11,8 +11,8 @@
   - author/reviewer role stat
     - no role, nobody: 74 commits
     - no role, no role : 390 commits
-    - no role, reviewer: 97 commits
-    - no role, maintainer: 162 commits
+    - no role, reviewer: 96 commits
+    - no role, maintainer: 163 commits
     - reviewer, nobody: 1 commits
     - reviewer, no role : 7 commits
     - reviewer, maintainer: 4 commits
