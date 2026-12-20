@@ -1,15 +1,12 @@
 - baseline: v7.4-rc7-284-gf9a8dc781b306
 - for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
-- for-next: 16 total, 2 (3) series, 13 non-series commits
+- for-next: 15 total, 2 (3) series, 12 non-series commits
   - author/reviewer role stat
     - no role, no role : 1 commits
-    - no role, maintainer: 5 commits
+    - no role, maintainer: 4 commits
     - maintainer, no role : 1 commits
     - maintainer, maintainer: 9 commits
   - full commits list
-    - c825e67825d8 "tools/mm: add hwpoison-panic tool"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20260813-memory_failure_rewrite_test-v3-1-f9fb6542cbff@debian.org
     - 198b89d8df3d "mm: split out memory-failure declarations from internal.h"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261104-memory-failure-split-v1-1-3b0a85f0b7e7@debian.org

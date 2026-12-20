@@ -1,12 +1,11 @@
 - baseline: v7.4-rc7-284-gf9a8dc781b306
 - for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
-- for-next: 21 total, 3 (19) series, 2 non-series commits
+- for-next: 15 total, 2 (14) series, 1 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 1 commits
-    - no role, no role : 15 commits
+    - no role, no role : 11 commits
     - no role, reviewer: 1 commits
     - maintainer, no role : 2 commits
-    - maintainer, maintainer: 2 commits
+    - maintainer, maintainer: 1 commits
   - full commits list
     - eb2e40ff7d23 "mm: taint device sections before setting subsections valid"
       - Authored by no role player, reviewed by no role player
@@ -20,9 +19,6 @@
       - 03df96ef4557 "mm/hugetlb_vmemmap: remove vmemmap_wrprotect_hvo()" (2/4)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261019090830.1917657-4-songmuchun@bytedance.com
-      - 65c18f9e2cff "mm: hugetlb_vmemmap: remove HugeTLB-specific vmemmap optimization macros" (1/13)
-        - Authored by a maintainer, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261107022756.77731-3-songmuchun@bytedance.com
       - 8818ea167e4e "mm: hugetlb_vmemmap: simplify shared tail page handling" (7/13)
         - Authored by a maintainer, reviewed by a maintainer
         - Link: https://patch.msgid.link/20261107022756.77731-9-songmuchun@bytedance.com
@@ -38,16 +34,6 @@
       - 44c464004cea "mm/mm_init: factor out common struct page initialization" (1/11)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261120100856.16929-3-songmuchun@bytedance.com
-      - aba51385963f "mm/vmemmap-optimization: centralize the vmemmap optimization support check" (5/6)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261201095840.3034368-7-songmuchun@bytedance.com
-    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4 commits)
-      - e3d4f0dc6784 "mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h" (0/4)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261208034431.2106799-1-songmuchun@bytedance.com
-        - Link: https://patch.msgid.link/20261208034431.2106799-2-songmuchun@bytedance.com
-        - Link: https://lore.kernel.org/20260903122128.12264-4-songmuchun@bytedance.com/ [1]
-        - Link: https://lore.kernel.org/20261205121205.83068-1-songmuchun@bytedance.com/ [2]
       - a7d05b8c22df "mm/vmemmap-optimization: track optimization state in shared vmemmap pages" (2/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208034431.2106799-4-songmuchun@bytedance.com
@@ -69,15 +55,6 @@
         - Authored by no role player, reviewed by a reviewer
         - Link: : https://patch.msgid.link/20261205050238.35554-1-songmuchun@bytedance.com
         - Link: https://patch.msgid.link/20261205032627.4745-6-songmuchun@bytedance.com
-      - c5ec263408af "mm/vmemmap-optimization: move folio vmemmap remapping helpers" (3/7)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261211094320.1731184-5-songmuchun@bytedance.com
       - 03803a213f4e "mm/vmemmap-optimization: move common helpers out of sparse-vmemmap" (4/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211094320.1731184-6-songmuchun@bytedance.com
-      - eb0cbfa23575 "mm/vmemmap-optimization: make vmemmap_shared_tail_page() static" (5/7)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261211094320.1731184-7-songmuchun@bytedance.com
-    - 3e8ef5579e53 "mm/vmemmap-optimization: remove the single replacement page assumption"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261214095354.4174174-1-songmuchun@bytedance.com

@@ -1,13 +1,19 @@
 - baseline: v7.4-rc7-284-gf9a8dc781b306
 - for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
-- for-next: 99 total, 6 (69) series, 30 non-series commits
+- for-next: 106 total, 8 (76) series, 30 non-series commits
   - author/reviewer role stat
     - no role, nobody: 4 commits
-    - no role, no role : 65 commits
+    - no role, no role : 71 commits
     - no role, maintainer: 15 commits
-    - maintainer, no role : 2 commits
+    - maintainer, no role : 3 commits
     - maintainer, maintainer: 13 commits
   - full commits list
+    - series "mm: Enforce read-only shared vmemmap tail mappings", v1. (4 commits)
+      - 82776d66101f "mm/sparse-vmemmap: map shared vmemmap tail pages as read-only" (0/4)
+        - Authored by a maintainer, reviewed by no role player
+        - Link: https://lore.kernel.org/all/20260513130542.35604-1-songmuchun@bytedance.com/ [1]
+        - Link: https://lore.kernel.org/20261019090830.1917657-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261019090830.1917657-2-songmuchun@bytedance.com
       - 03df96ef4557 "mm/hugetlb_vmemmap: remove vmemmap_wrprotect_hvo()" (2/4)
         - Authored by a maintainer, reviewed by no role player
         - Link: https://patch.msgid.link/20261019090830.1917657-4-songmuchun@bytedance.com
@@ -85,6 +91,12 @@
       - Authored by no role player, reviewed by no role player
       - Link: https://lore.kernel.org/20261022022146.506005-1-4ncienth@gmail.com
       - Link: https://lore.kernel.org/20261106060347.637480-1-4ncienth@gmail.com
+      - 37ad62a8aa1e "powerpc/mm: drop powerpc vmemmap_can_optimize()" (1/5)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261107043122.25650-3-songmuchun@bytedance.com
+      - c5af69f4f96a "mm/sparse-vmemmap: drop vmemmap_can_optimize()" (3/5)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261107043122.25650-5-songmuchun@bytedance.com
     - edde6732172b "hugetlbfs: report inode limits without a memory subpool"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261111130145.96534-1-dennylin0707@gmail.com
@@ -202,6 +214,9 @@
       - a9ea683068cb "mm/hugetlb_vmemmap: drop obsolete restore refcount warning" (4/6)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261201095840.3034368-6-songmuchun@bytedance.com
+      - aba51385963f "mm/vmemmap-optimization: centralize the vmemmap optimization support check" (5/6)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201095840.3034368-7-songmuchun@bytedance.com
     - f4faaf5be084 "mm: use softleaf_migration_mkreadable() in change_protection()"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
@@ -214,6 +229,13 @@
     - 81ede7241820 "hugetlbfs: report MF_DELAYED from hugetlbfs_error_remove_folio()"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261208-for-truncate_error-v1-1-c9325c3cd376@kylinos.cn
+    - series "mm: Track vmemmap optimization state in shared backing pages", v4. (4 commits)
+      - e3d4f0dc6784 "mm: move MAX_FOLIO_VMEMMAP_ALIGN to mmzone.h" (0/4)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261208034431.2106799-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261208034431.2106799-2-songmuchun@bytedance.com
+        - Link: https://lore.kernel.org/20260903122128.12264-4-songmuchun@bytedance.com/ [1]
+        - Link: https://lore.kernel.org/20261205121205.83068-1-songmuchun@bytedance.com/ [2]
       - a7d05b8c22df "mm/vmemmap-optimization: track optimization state in shared vmemmap pages" (2/4)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261208034431.2106799-4-songmuchun@bytedance.com
@@ -334,3 +356,9 @@
       - c5ec263408af "mm/vmemmap-optimization: move folio vmemmap remapping helpers" (3/7)
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261211094320.1731184-5-songmuchun@bytedance.com
+      - 03803a213f4e "mm/vmemmap-optimization: move common helpers out of sparse-vmemmap" (4/7)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261211094320.1731184-6-songmuchun@bytedance.com
+      - eb0cbfa23575 "mm/vmemmap-optimization: make vmemmap_shared_tail_page() static" (5/7)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261211094320.1731184-7-songmuchun@bytedance.com

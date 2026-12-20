@@ -1,0 +1,20 @@
+- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-rc7-284-gf9a8dc781b306 (no change)
+- for-next-fixes: 1 -> 1 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
+    - no role, maintainer: 1 -> 1 commits (no change)
+- for-next: 50 -> 50 commits (no change)
+  - series: 4 (15) -> 4 (15) (no change)
+    - no role, nobody: 3 -> 3 commits (no change)
+    - no role, no role : 18 -> 17 commits
+    - no role, reviewer: 7 -> 8 commits
+    - no role, maintainer: 20 -> 20 commits (no change)
+    - reviewer, maintainer: 1 -> 1 commits (no change)
+    - maintainer, nobody: 1 -> 1 commits (no change)
+  - changed commits
+    - 80f81747aa4f "mm/huge_memory: order the MMF_HUGE_ZERO_FOLIO test before the huge_zero_folio load"
+      - Authored by no role player, reviewed by a maintainer
+      - branch: for-next-fixes -> for-next
+      - added "Cc: Lorenzo Stoakes <ljs@kernel.org>"
+      - dropped "Cc: stable@vger.kernel.org"
+      - dropped "[ david: adjust description ]"
+      - Link: https://patch.msgid.link/20261130125301.211855-1-zhenwenliang@google.com

@@ -1,16 +1,18 @@
 - baseline: v7.4-rc7-284-gf9a8dc781b306
-- for-next-fixes: 69 total, 2 (6) series, 63 non-series commits
+- for-next-fixes: 100 total, 2 (6) series, 94 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 16 commits
-    - no role, no role : 31 commits
-    - no role, maintainer: 20 commits
-    - maintainer, no role : 2 commits
+    - no role, nobody: 34 commits
+    - no role, no role : 35 commits
+    - no role, maintainer: 23 commits
+    - reviewer, nobody: 1 commits
+    - maintainer, nobody: 4 commits
+    - maintainer, no role : 3 commits
 - for-next: 898 total, 92 (478) series, 420 non-series commits
   - author/reviewer role stat
     - no role, nobody: 74 commits
     - no role, no role : 390 commits
-    - no role, reviewer: 96 commits
-    - no role, maintainer: 163 commits
+    - no role, reviewer: 97 commits
+    - no role, maintainer: 162 commits
     - reviewer, nobody: 1 commits
     - reviewer, no role : 7 commits
     - reviewer, maintainer: 4 commits

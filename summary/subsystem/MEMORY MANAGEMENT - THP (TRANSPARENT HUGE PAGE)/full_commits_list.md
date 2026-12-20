@@ -9,8 +9,8 @@
 - for-next: 50 total, 4 (15) series, 35 non-series commits
   - author/reviewer role stat
     - no role, nobody: 3 commits
-    - no role, no role : 18 commits
-    - no role, reviewer: 7 commits
+    - no role, no role : 17 commits
+    - no role, reviewer: 8 commits
     - no role, maintainer: 20 commits
     - reviewer, maintainer: 1 commits
     - maintainer, nobody: 1 commits
@@ -122,7 +122,7 @@
         - Authored by no role player, reviewed by no role player
         - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
     - 41e1b45fa094 "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
-      - Authored by no role player, reviewed by no role player
+      - Authored by no role player, reviewed by a reviewer
       - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
       - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
     - 6dfcda84a6f8 "selftests/mm: handle child status safely in khugepaged"
