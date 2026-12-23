@@ -1,25 +1,237 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-rc7-284-gf9a8dc781b306 (no change)
-- for-next-fixes: 100 -> 100 commits (no change)
+- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
+- for-next-fixes: 100 -> 12 commits
   - series: 2 (6) -> 2 (6) (no change)
-    - no role, nobody: 34 -> 34 commits (no change)
-    - no role, no role : 35 -> 35 commits (no change)
-    - no role, maintainer: 23 -> 23 commits (no change)
-    - reviewer, nobody: 1 -> 1 commits (no change)
-    - maintainer, nobody: 4 -> 4 commits (no change)
-    - maintainer, no role : 3 -> 3 commits (no change)
-  - changed commits
+    - no role, nobody: 34 -> 3 commits
+    - no role, no role : 35 -> 4 commits
+    - no role, maintainer: 23 -> 5 commits
+    - reviewer, nobody: 1 -> 0 commits
+    - maintainer, nobody: 4 -> 0 commits
+    - maintainer, no role : 3 -> 0 commits
+  - dropped commits
+    - d98911757cba "drm/exynos: fimd: handle runtime resume failure for DP clock"
+      - Authored by no role player, reviewed by nobody
+    - 0b887e0fb612 "drm/exynos: hdmi: free EDID on connector update failure"
+      - Authored by no role player, reviewed by nobody
+    - a7f229934aaa "drm/exynos: scaler: Fix runtime PM reference leak in scaler_commit"
+      - Authored by no role player, reviewed by nobody
+    - 869fdc8ba846 "drm/exynos: dpi: fix panel node reference leak"
+      - Authored by no role player, reviewed by nobody
+    - fcd035659dae "ACPI: RISC-V: Fix false warning in cppc_read_ffh() for same-CPU reads"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20260609192856874Y8AaPpKL5TnmbgiWI8DI3@zte.com.cn
+    - 255ee011cba9 "drm/edid: Fix sync polarity of DMT 1920x1080@60Hz"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261114180711.207722-1-jernej.skrabec@gmail.com
+    - 4e517da1a675 "accel/qaic: hold dma_resv lock when mapping imported buffers"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/179620523445.1748.9890336734113660703@mail.zgclab.edu.cn
+    - ae39eae1ee00 "drm/vblank: Stop drm_crtc_wait_one_vblank() when vblank is turned off"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/r/20261119082424.554841-1-Prike.Liang@amd.com
+    - fcf6f05ee205 "Documentation: ABI: update linux1394 mailing list address"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214093100.13389-2-o-takashi@sakamocchi.jp
+    - 0c8d1900d678 "MAINTAINERS: update linux1394 mailing list address"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214093100.13389-3-o-takashi@sakamocchi.jp
+    - 0f8245432109 "firewire: sbp2: update linux1394 mailing list address"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214093100.13389-4-o-takashi@sakamocchi.jp
+    - 91c6675cf1b6 "drm/bridge: ite-it66121: fix silent probe regression due to reset timing"
+      - Authored by a maintainer, reviewed by no role player
+      - Link: https://patch.msgid.link/20261105-drm-ite-it66121-fix-reset-v2-1-02039d66af29@bootlin.com
+    - 4f22cd49c9f4 "drm/i915/scaler: Prune YUV420 modes against the max source width"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261008041809.3674538-1-arun.r.murthy@intel.com
+    - 164ea2714c8c "drm/i915/perf: Enable the stream before installing its fd"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261209222623.4080906-5-umesh.nerlige.ramappa@intel.com
+    - cdf370cd9feb "drm/i915/perf: Remove sysfs group on OA config idr_alloc() failure"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261209222623.4080906-6-umesh.nerlige.ramappa@intel.com
+    - 79c87fd0ab27 "i2c: cadence: Preserve control register settings when clearing slave FIFO"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261207-cadence-slave-fifo-fix-v1-1-6b111a1cc8b6@axiado.com
+    - 95b79af127de "i2c: muxes: pca954x: fix cleanup ordering in pca954x_cleanup()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20260903234410.1896930-2-sanman.pradhan@hpe.com
+    - d4f750317ec2 "i2c: muxes: pca954x: free parent IRQ before dismantling IRQ domain"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20260903234410.1896930-3-sanman.pradhan@hpe.com
+    - 92a20818cdde "i2c: rk3x: Do not sleep in atomic polling transfers"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261127-rk3x-atomic-transfer-fix-v1-1-076c94c07241@collabora.com
+    - 64d3fa5a315e "i2c: mxs: terminate and unmap DMA before releasing bounce buffer"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261212004418.25588-3-gianfranco.mariotti94@gmail.com
+    - a73c61c59bf9 "i2c: mediatek: reset hardware before unmapping and freeing DMA buffers"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261212004418.25588-4-gianfranco.mariotti94@gmail.com
+    - ddee1e5c8c39 "i2c: imx: do not carry the interrupt status over to the next transfer"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261208181036.1795541-2-mehmet.fide@gmail.com
+    - 2c5dc3ef342c "i2c: imx: wait for a DMA transfer in one helper"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261208181036.1795541-3-mehmet.fide@gmail.com
+    - 603d50c9660e "i2c: imx: unmap the DMA buffer when a transfer is terminated"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261208181036.1795541-4-mehmet.fide@gmail.com
+    - f6288ceeb7ea "riscv: stacktrace: Fix NULL task pointer in ftrace_graph_ret_addr()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20260708095046716mVQlEvhyoXko9eueCxict@zte.com.cn
+    - 1220be88f8ec "perf/core: Preserve the hardware index field for missing branch stacks"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214030749.1724864-1-thaumy.love@gmail.com
+    - 89c272030b67 "perf/core: Fix stuck rotate_disable on fork() inheritance error"
+      - Authored by a reviewer, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214143451.3517877-1-irogers@google.com
+    - cc05e85ba2dd "perf/core: Fix missing namespace and cgroup sideband records"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214125223.3150-1-wangqing7171@gmail.com
+    - 5be101d64ca8 "perf/x86/intel/uncore: Fix use-after-free in uncore_type_exit()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261213120826.2466008-1-202635561@mail.sdu.edu.cn
+    - b707db9a2cb2 "Revert "i2c: virtio: Avoid hang by using interruptible completion wait""
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20260922050251.403857-1-oss.patchbox@gmail.com
+    - 74478aa92995 "tools arch x86: Sync the cpufeatures.h copy with the kernel sources"
+      - Authored by no role player, reviewed by nobody
+    - 545d727dd157 "perf build: Do not use the mypy cache"
+      - Authored by no role player, reviewed by a maintainer
+    - 4f34adf544c9 "drm/exynos: fimd: handle runtime resume failure for DP clock"
+      - Authored by no role player, reviewed by nobody
+    - 1c8c9894e20d "drm/exynos: hdmi: free EDID on connector update failure"
+      - Authored by no role player, reviewed by nobody
+    - 66eb887724f0 "drm/exynos: scaler: Fix runtime PM reference leak in scaler_commit"
+      - Authored by no role player, reviewed by nobody
     - 9409707407f9 "drm/exynos: dpi: fix panel node reference leak"
       - Authored by no role player, reviewed by nobody
-      - added "During the rebase onto gitlab/drm-fixes, the allocation failure path"
-      - added "conflicted with the treewide devm_kzalloc_obj() conversion. Keep the"
-      - added "converted allocation and add of_node_put(ctx->panel_node) to its"
-      - added "failure path, preserving both changes."
+    - 59568a782056 "drm/exynos: fimc: allocate formats as a flexible array member"
+      - Authored by no role player, reviewed by nobody
+    - 211e38455feb "drm/exynos: gsc: allocate formats as a flexible array member"
+      - Authored by no role player, reviewed by nobody
+    - 8eba8dc68dad "drm/exynos/gem: Drop extra "0x" prefix in front of "%pad" format"
+      - Authored by no role player, reviewed by no role player
+    - bc3a28cc7f94 "drm/exynos: reject zero-sized plane destination"
+      - Authored by no role player, reviewed by nobody
+    - da9b42f6ff54 "drm/exynos: dp: Enable pipe clock from encoder enable/disable callbacks"
+      - Authored by no role player, reviewed by nobody
+    - e604ec6f3c03 "sched/core: Don't lower rq->next_class in proxy_reset_donor()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261102192907.2177529-1-tj@kernel.org
+    - 502c6cf90036 "drm/amdkfd: avoid NULL kfd_process_device in kfd_profiler_pmc"
+      - Authored by no role player, reviewed by no role player
+    - ff5efcaf6317 "drm/amdgpu: reject UALink imports from peers outside the vPod"
+      - Authored by no role player, reviewed by no role player
+    - 0241bc6db220 "drm/amdkfd: Report the full SDMA firmware version"
+      - Authored by no role player, reviewed by no role player
+    - 31a427afa2d1 "drm/amdkfd: Fix overlapping MQD update flags"
+      - Authored by no role player, reviewed by no role player
+    - d7e6a3ceec26 "drm/amdgpu: use pci_set_master in amdgpu_device_mode1_reset"
+      - Authored by no role player, reviewed by a maintainer
+    - 8960ebedbee9 "drm/amd/pm: fix hwmon power1_input above 2147 W"
+      - Authored by no role player, reviewed by no role player
+    - a4ceaff47cc7 "drm/amdgpu: always clear stable_pstate_ctx in amdgpu_ctx_fini"
+      - Authored by no role player, reviewed by a maintainer
+    - d6f336b47c11 "drm/amdkfd: fix eviction of a secondary context used after execve()"
+      - Authored by no role player, reviewed by no role player
+    - e8a4c8ce53b5 "drm/amdkfd: reject KFD fd inherited across execve"
+      - Authored by no role player, reviewed by no role player
+    - e46a0316bf40 "drm/amdgpu: Check correct field in amdgpu_ttm_tt_is_userptr()"
+      - Authored by no role player, reviewed by a maintainer
+    - 3f0f7c8ddb4b "drm/amdkfd: bound APU available memory by host available memory"
+      - Authored by no role player, reviewed by no role player
+    - c160f95c134d "drm/amd/display: Count free MST time slots like DRM in increase_dsc_bpp()"
+      - Authored by no role player, reviewed by no role player
+    - ba46ec1a74ac "drm/amd/display: Offset the DSC fairness vars by link in the MST loops"
+      - Authored by no role player, reviewed by no role player
+    - 5b788a0410e5 "drm/amd/display: Bound the DMCUB tracebuffer debugfs by its window"
+      - Authored by no role player, reviewed by no role player
+    - 2e0648021cf9 "drm/amd/display: Compute FRL MST DSC bandwidth in 64 bits"
+      - Authored by no role player, reviewed by no role player
+    - ef5aea4d0185 "drm/amd/display: Give an unallocated MST payload no old time slots"
+      - Authored by no role player, reviewed by no role player
+    - 3973e2e772fe "drm/amd/display: Take the bandwidth as u32 in kbps_to_peak_pbn"
+      - Authored by no role player, reviewed by no role player
+    - 75153a3579a0 "drm/amd/display: Add set_low_power_state for DCN315 clk_mgr"
+      - Authored by no role player, reviewed by no role player
+    - 90bdd84ebe98 "drm/amdkfd: bound the APU GTT pool size by KFD's system memory limit"
+      - Authored by no role player, reviewed by no role player
+    - 67211eca7fff "drm/amdgpu/gfx11: fix mutex unlock position for ucode loading"
+      - Authored by no role player, reviewed by a maintainer
+    - f9506fd6caf5 "drm/amdgpu/gfx12: fix mutex unlock position for ucode loading"
+      - Authored by no role player, reviewed by a maintainer
+    - 03e2edcf20c7 "drm/amdgpu/gfx12.1: fix mutex unlock position for ucode loading"
+      - Authored by no role player, reviewed by a maintainer
+    - 8125240b6d69 "drm/amdgpu/gfx11: disable gfx pipe1 support"
+      - Authored by a maintainer, reviewed by no role player
+    - 5bd2651fba5a "drm/amdgpu: Unreserve the GART BO before freeing it on bind failure"
+      - Authored by no role player, reviewed by a maintainer
+    - 987d1bae6fed "drm/amdgpu: send MES limit_single_process change on the scheduler pipe"
+      - Authored by no role player, reviewed by no role player
+    - ecdd53ec5011 "drm/amd/pm: use the VBIOS trained UCLK levels on the MacBookPro16,1"
+      - Authored by no role player, reviewed by a maintainer
+    - b06fb61b8a30 "drm/amdkfd: Update the perfcount bit on existing GFX12 queues"
+      - Authored by no role player, reviewed by no role player
+    - ef3f0c673a9e "drm/amdgpu: skip ras error reset in gpu reset only when uniras is enabled"
+      - Authored by no role player, reviewed by no role player
+    - ae2f68e630bd "drm/amdgpu: clear ring backup pointer on init failure"
+      - Authored by no role player, reviewed by no role player
+    - d5e920f93daa "drm/vkms: widen the packed pixel offset to size_t"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261207090522.12675-1-oaroraetimis@gmail.com
+    - 8d1019d3c3b8 "firewire: ohci: Cancel isochronous work before freeing context"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261211095650.3293141-8-lee@kernel.org
+    - d55db23d4785 "drm/xe/xe_late_bind_fw: Correct fan count parsing"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261203163646.2672136-1-karthik.poosa@intel.com
+    - ddb375d2ea5f "drm/xe/guc: Restore TDR timeout when resubmitting jobs after GT reset"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261202115201.3232012-2-himal.prasad.ghimiray@intel.com
+    - 49b0fcd994ea "drm/xe/guc: Fix chunk boundary overrun in crash dump check"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261215-guc_log_chunk_size-v1-1-5e9ee67f0db0@google.com
+    - d0147a1e569a "drm/xe/guc: Reduce GuC log snapshot chunk size to 16 KiB"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261215-guc_log_chunk_size-v1-3-5e9ee67f0db0@google.com
+    - f874f151d44b "i2c: mlxbf: Avoid out-of-bounds read in mlxbf_i2c_smbus_write_data()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261214181236.526590-1-irogers@google.com
+    - 0af5ee5b900d "kbuild: inhibit all Python bytecode writing"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261217-kbuild-python-bytecode-v1-1-0649c7388288@weissschuh.net
+    - 4288bc8b9372 "kbuild: fix bash-completion for make on newer versions"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261216133055.294981-1-gmonaco@redhat.com
+    - 45906a16c1b1 "kconfig: merge_config.sh: preserve mismatch warnings with -r"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261217204752.52581-1-langerseth15@gmail.com
+    - f8e7e34610a3 "firewire: sbp2: use coherent DMA for the management ORB login response"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261218085740.86012-1-hello@danielvonmitschke.com
+    - f8aaab592f5d "firewire: core: use NOIO section in inbound transaction handling"
+      - Authored by a maintainer, reviewed by nobody
+      - Link: https://patch.msgid.link/20261218141152.228888-1-o-takashi@sakamocchi.jp
+    - 78630b946bdd "kbuild: Move clang's -Wunsequenced-volatile to W=2"
+      - Authored by a maintainer, reviewed by no role player
+      - Link: https://github.com/llvm/llvm-project/commit/955715460eaf9188c241c74750637fc82dfcc423 [1]
+      - Link: https://github.com/llvm/llvm-project/commit/46512279b688d3db7fbda7e97420b9a398d1333 [2]
+      - Link: https://github.com/llvm/llvm-project/pull/248346 [3]
+      - Link: https://patch.msgid.link/20261217-kbuild-unsequenced-volatile-v1-1-996659b09cf7@kernel.org
+    - b8aedefa151e "Revert "usb: pci-quirks: always assert xHCI OS ownership""
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261215-usb-xhci-handoff-smi-v1-1-3588c433ee8f@amd.com
+    - a7074f67f842 "x86/nospec: avoid speculative zeroes in nospec helpers"
+      - Authored by a maintainer, reviewed by nobody
+    - d36794e01533 "nospec: hide the resulting array index mask from the compiler too"
+      - Authored by a maintainer, reviewed by nobody
 - for-next: 898 -> 898 commits (no change)
   - series: 92 (478) -> 92 (478) (no change)
     - no role, nobody: 74 -> 74 commits (no change)
     - no role, no role : 390 -> 390 commits (no change)
-    - no role, reviewer: 97 -> 96 commits
-    - no role, maintainer: 162 -> 163 commits
+    - no role, reviewer: 96 -> 96 commits (no change)
+    - no role, maintainer: 163 -> 163 commits (no change)
     - reviewer, nobody: 1 -> 1 commits (no change)
     - reviewer, no role : 7 -> 7 commits (no change)
     - reviewer, maintainer: 4 -> 4 commits (no change)

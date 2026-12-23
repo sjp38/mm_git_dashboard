@@ -1,11 +1,11 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-rc7-284-gf9a8dc781b306 (no change)
-- for-next-fixes: 0 -> 5 commits
-  - series: 0 (0) -> 1 (4)
-    - no role, maintainer: 0 -> 5 commits
-- for-next: 0 -> 97 commits
-  - series: 0 (0) -> 18 (97)
-    - no role, no role : 0 -> 1 commits
-    - no role, maintainer: 0 -> 37 commits
-    - maintainer, nobody: 0 -> 9 commits
-    - maintainer, no role : 0 -> 49 commits
-    - maintainer, maintainer: 0 -> 1 commits
+- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
+- for-next-fixes: 5 -> 5 commits (no change)
+  - series: 1 (4) -> 1 (4) (no change)
+    - no role, maintainer: 5 -> 5 commits (no change)
+- for-next: 97 -> 97 commits (no change)
+  - series: 18 (97) -> 18 (97) (no change)
+    - no role, no role : 1 -> 1 commits (no change)
+    - no role, maintainer: 37 -> 37 commits (no change)
+    - maintainer, nobody: 9 -> 9 commits (no change)
+    - maintainer, no role : 49 -> 49 commits (no change)
+    - maintainer, maintainer: 1 -> 1 commits (no change)

@@ -101,7 +101,7 @@ mm-check-permissions-and-bounds-for-vm_ops-access.patch
 mm-ksm-do-not-inherit-ksm_zero_pages-counter-or-PTE-.patch
 selftests-mm-fix-false-positive-and-racy-KSM-fork-te.patch
 selftests-mm-verify-ksm_zero_pages-is-not-inherited-.patch
-mm-huge_memory-order-the-MMF_HUGE_ZERO_FOLIO-test-be-1.patch
+mm-huge_memory-order-the-MMF_HUGE_ZERO_FOLIO-test-be.patch
 mm-memory_hotplug-return-early-from-try_online_node-.patch
 docs-Name-the-memory-hotplug-online-type-configs-tha.patch
 mm-khugepaged-allocate-page-tables-with-NOFS-in-set_.patch

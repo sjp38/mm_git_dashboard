@@ -1,8 +1,8 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306
-- for-next-fixes: 7 total, 1 (4) series, 3 non-series commits
+- baseline: v7.4-4179-gc912c0c963de8
+- for-next-fixes: 6 total, 1 (4) series, 2 non-series commits
   - author/reviewer role stat
     - no role, no role : 1 commits
-    - no role, maintainer: 6 commits
+    - no role, maintainer: 5 commits
   - full commits list
     - 05ba5e2cb4bf "mm/damon/sysfs: skip registration if DAMON core init fails"
       - Authored by no role player, reviewed by a maintainer
@@ -24,9 +24,6 @@
     - 6700cf10f714 "mm/vmalloc: bail out if in softirq context"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
-    - 09462829c7cb "mm/huge_memory: order the MMF_HUGE_ZERO_FOLIO test before the huge_zero_folio load"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261130125301.211855-1-zhenwenliang@google.com
 - for-next: 605 total, 57 (295) series, 310 non-series commits
   - author/reviewer role stat
     - no role, nobody: 32 commits

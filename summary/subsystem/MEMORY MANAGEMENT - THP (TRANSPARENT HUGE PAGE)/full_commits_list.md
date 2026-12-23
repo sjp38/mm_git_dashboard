@@ -1,11 +1,5 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306
-- for-next-fixes: 1 total, 0 (0) series, 1 non-series commits
-  - author/reviewer role stat
-    - no role, maintainer: 1 commits
-  - full commits list
-    - 09462829c7cb "mm/huge_memory: order the MMF_HUGE_ZERO_FOLIO test before the huge_zero_folio load"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261130125301.211855-1-zhenwenliang@google.com
+- baseline: v7.4-4179-gc912c0c963de8
+- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
 - for-next: 50 total, 4 (15) series, 35 non-series commits
   - author/reviewer role stat
     - no role, nobody: 3 commits

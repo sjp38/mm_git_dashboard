@@ -1,12 +1,12 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-rc7-284-gf9a8dc781b306 (no change)
-- for-next-fixes: 1 -> 1 commits (no change)
+- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
+- for-next-fixes: 1 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
+    - no role, maintainer: 1 -> 0 commits
 - for-next: 50 -> 50 commits (no change)
   - series: 4 (15) -> 4 (15) (no change)
     - no role, nobody: 3 -> 3 commits (no change)
-    - no role, no role : 17 -> 18 commits
-    - no role, reviewer: 8 -> 7 commits
+    - no role, no role : 18 -> 18 commits (no change)
+    - no role, reviewer: 7 -> 7 commits (no change)
     - no role, maintainer: 20 -> 20 commits (no change)
     - reviewer, maintainer: 1 -> 1 commits (no change)
     - maintainer, nobody: 1 -> 1 commits (no change)
