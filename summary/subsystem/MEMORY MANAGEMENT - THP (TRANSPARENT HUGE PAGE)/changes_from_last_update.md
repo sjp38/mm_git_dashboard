@@ -1,20 +1,189 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
-- for-next-fixes: 1 -> 0 commits
+- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
+- for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 1 -> 0 commits
-- for-next: 50 -> 50 commits (no change)
-  - series: 4 (15) -> 4 (15) (no change)
-    - no role, nobody: 3 -> 3 commits (no change)
-    - no role, no role : 18 -> 18 commits (no change)
-    - no role, reviewer: 7 -> 7 commits (no change)
-    - no role, maintainer: 20 -> 20 commits (no change)
-    - reviewer, maintainer: 1 -> 1 commits (no change)
-    - maintainer, nobody: 1 -> 1 commits (no change)
-  - changed commits
+- for-next: 50 -> 0 commits
+  - series: 4 (15) -> 0 (0)
+    - no role, nobody: 3 -> 0 commits
+    - no role, no role : 18 -> 0 commits
+    - no role, reviewer: 7 -> 0 commits
+    - no role, maintainer: 20 -> 0 commits
+    - reviewer, maintainer: 1 -> 0 commits
+    - maintainer, nobody: 1 -> 0 commits
+  - dropped commits
+    - 0d100a39e288 "mm: khugepaged: ignore MADV_HUGEPAGE for shadow stacks"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261110-refactor_gup_fast-v4-1-e779a7674274@arm.com
+    - 444920713c99 "mm/huge_memory: fix livelock on device private folio"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261031-fixes_core-v3-12-d6437171ecc3@kernel.org
+    - 79eec64a6c38 "mm/khugepaged: check if PTE table is empty in try_collapse_pte_mapped_thp()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261031-fixes_core-v3-18-d6437171ecc3@kernel.org
+    - 11b4de8ddd93 "selftests/mm: skip split_huge_page_test without the split_huge_pages file"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261105030242.1241448-1-sashal@kernel.org
+    - 53799cecef5e "Revert "mm/khugepaged: remove definition of struct khugepaged_mm_slot""
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261110-khugepaged-latency-fix-v3-1-6eea743cf9a3@kernel.org
+    - 45ce7271e136 "mm/khugepaged: scan mm's more efficiently under mmap_lock contention"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261110-khugepaged-latency-fix-v3-2-6eea743cf9a3@kernel.org
+    - c190998d0d0c "mm/huge_memory: use folio_dup_file_rmap_pud() in copy_huge_pud()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261106-khorenko-vstor-151183-copy_huge_pud-dup-rmap-v1-1-cf8ee4fafabb@virtuozzo.com
+    - fcca93fd253b "mm/huge_memory: copy file THPs at fork like copy_present_ptes() does"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261119-b4-prep-vstor-149847-copy_huge_pmd-recheck-special-pmd-v6-2-efa7817a2bb3@virtuozzo.com
+    - f2b8f3381d69 "mm/khugepaged: release contended mmap read lock after scanning enough VMAs"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/all/20261105-rwsem-dont-steal-from-queued-writer-v1-1-275e070f426f@kernel.org/
+      - Link: https://patch.msgid.link/20261110-khugepaged-latency-fix-v3-3-6eea743cf9a3@kernel.org
+    - fc73220017ec "mm: convert THP VMA flag tests to use vma_flags_t"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261105-late-2026-vma-flags-v1-5-0d3cd15ab75f@kernel.org
+    - 3317a2cc19cd "mm/huge_memory: read a special PMD under the lock in copy_huge_pmd()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261119-b4-prep-vstor-149847-copy_huge_pmd-recheck-special-pmd-v6-3-efa7817a2bb3@virtuozzo.com
+    - 8863e4a88f3d "mm: don't allocate a page table under RCU in do_set_pmd()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261106-khugepaged_set_pmd-v2-2-d2457b5e377a@kernel.org
     - 80f81747aa4f "mm/huge_memory: order the MMF_HUGE_ZERO_FOLIO test before the huge_zero_folio load"
       - Authored by no role player, reviewed by a maintainer
-      - branch: for-next-fixes -> for-next
-      - added "Cc: Lorenzo Stoakes <ljs@kernel.org>"
-      - dropped "Cc: stable@vger.kernel.org"
-      - dropped "[ david: adjust description ]"
       - Link: https://patch.msgid.link/20261130125301.211855-1-zhenwenliang@google.com
+    - 5e61c548a3a7 "mm/khugepaged: allocate page tables with NOFS in set_huge_pmd()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261201115332.88194-3-azpijr@gmail.com
+    - 0462def66b9e "mm/huge_memory: check VMA end bounds in insert_pmd() and insert_pud()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261202200056.3555477-1-elkin@google.com
+    - eef5d143d837 "mm/migrate: warn on a writable migration entry with the uffd bit set"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-4-b617009d1a4a@columbia.edu
+    - 64976c8ee09f "mm/huge_memory: only compare PFNs of huge entries on huge fault insert"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261126-huge-pfnmap-fault-races-v4-4-feecd58bb14f@kernel.org
+    - d145571ba078 "mm: consistently check MMF_UNSTABLE when populating in CoW mappings"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-18-9aad65727632@kernel.org
+    - 7a0b573f8e62 "mm/khugepaged: check the VMA before walking page tables when collapsing"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-7-9aad65727632@kernel.org
+    - e4957606159a "mm/khugepaged: flush file after unlocking folios in collapse_file()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-8-9aad65727632@kernel.org
+    - 7a29684c8a45 "mm/khugepaged: check for uffd outside the i_pages lock"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-9-9aad65727632@kernel.org
+    - f93b9b01bb02 "mm/khugepaged: don't wait for userfaultfd"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-10-9aad65727632@kernel.org
+    - ee0d682331b1 "mm/khugepaged: store new folio before adding it to LRU"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-11-9aad65727632@kernel.org
+    - c5dc4be7e472 "mm/khugepaged: check PMD support with the folios locked"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://lore.kernel.org/all/12bac4614aa4b37490e92051d484f4f2cb215076.1789701677.git.baolin.wang@linux.alibaba.com [1]
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-12-9aad65727632@kernel.org
+    - 6c429396bcb8 "mm/khugepaged: stop MADV_COLLAPSE on a fatal signal"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-13-9aad65727632@kernel.org
+    - f31e5a610ef9 "mm/huge_memory: split huge zero PMDs on unshare faults"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-14-9aad65727632@kernel.org
+    - 8c3aeaac59d0 "mm/huge_memory: don't map huge PFN entries if the arch restricts PFNs"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-15-9aad65727632@kernel.org
+    - 29f83c8bb5f2 "selftests/mm: skip collapse_compound_extreme() on THP allocation failure"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261028100119.11340-1-zenghui.yu@linux.dev
+      - Link: https://lore.kernel.org/all/atiQmWnz8zx2AKI7@thinkstation
+    - series "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro", v7. (3)
+      - 50418b28f4b2 "kselftest: mm: rename read_pmd_pagesize() to pmd_psize() (0/3)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261013-fix_hpage_macro-v7-0-3d77129e0557@arm.com
+        - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-1-3d77129e0557@arm.com
+      - e4e16f447e14 "kselftest: mm: remove HPAGE_SIZE and HPAGE_SHIFT macro (1/3)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://patch.msgid.link/20261013-fix_hpage_macro-v7-2-3d77129e0557@arm.com
+    - series "tools/mm/thpmaps: fix THP statistics and mapping names". (3)
+      - 5e4695884f55 "tools/mm/thpmaps: fix partial THP anon/file accounting (0/3)"
+        - Authored by no role player, reviewed by nobody
+        - Link: https://lore.kernel.org/20261027074904.3328878-1-tongweilin@linux.alibaba.com
+        - Link: https://patch.msgid.link/20261027074904.3328878-2-tongweilin@linux.alibaba.com
+      - e3edc7d9867a "tools/mm/thpmaps: fix missing order-1 file THP statistics (1/3)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261027074904.3328878-3-tongweilin@linux.alibaba.com
+      - 191623be2e2f "tools/mm/thpmaps: fix missing mapping names (2/3)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261027074904.3328878-4-tongweilin@linux.alibaba.com
+    - 41e1b45fa094 "tools/mm/thpmaps: handle carriage returns and non-UTF-8 filenames"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261104061641.1115805-1-tongweilin@linux.alibaba.com
+      - Link: https://lore.kernel.org/linux-mm/20261101211644.c63a2028bbede0f763f41f80@linux-foundation.org/
+    - 6dfcda84a6f8 "selftests/mm: handle child status safely in khugepaged"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261102185130.30504-1-ampr.mhd@gmail.com
+    - 42bef6c1e12a "mm/userfaultfd: prevent poison marker loss"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-b4-uffd_marker_loss-v2-1-0fe9c5d1b43a@kernel.org
+    - 2dc87f0bebe7 "mm/hugetlb: delay anon folio rmap removal until after the TLB flush"
+      - Authored by no role player, reviewed by nobody
+      - Link: : https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+      - Link:  https://lore.kernel.org/r/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+      - Link: https://patch.msgid.link/20261116-fixes_hugetlb-v2-15-4dd9e94ea9ac@kernel.org
+    - series "userfaultfd: assorted fixes (part 1)", v3. (7)
+      - 1c64e0776e0b "mm/huge_memory: build the moved huge zero PMD from the destination VMA (4/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-6-b617009d1a4a@columbia.edu
+      - 2a1c6abe45b5 "mm/mremap: resolve uffd state when the context is dropped, not during the move (5/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261117-uffd-state-fixes-v3-7-b617009d1a4a@columbia.edu
+    - f3fa1ec14228 "mm: shmem: don't expose 'deny' and 'force' via the kernel command line"
+      - Authored by a reviewer, reviewed by a maintainer
+      - Link: https://patch.msgid.link/786656ca9f7d56905c1fd5c959c511fe27394d8e.1796980847.git.baolin.wang@linux.alibaba.com
+    - series "mm: fix memcg_data reads during a THP split". (2)
+      - 930a7b45d091 "mm/huge_memory: set memcg_data before a split page leaves the folio (0/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: : https://lore.kernel.org/r/DMMKKOIGA9UJ.353PCUUMFLCCJ@nvidia.com
+        - Link: https://lore.kernel.org/20261104-kpagecgroup-split-v1-0-f70e947fec85@samsung.com
+        - Link: https://patch.msgid.link/20261104-kpagecgroup-split-v1-1-f70e947fec85@samsung.com
+        - Link: https://lore.kernel.org/all/20260907124001.1544655-1-escape@deepseek.com/ [1]
+        - Link: https://lore.kernel.org/all/20261028040418epcms2p7ac0f584cdfdc6a0ea9b7f20eadeada3d@epcms2p7/ [2]
+    - f4faaf5be084 "mm: use softleaf_migration_mkreadable() in change_protection()"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/1b920241d08ed3c39c2cd19a5507529bb3af95a2.1796187429.git.chris@chrisdown.name
+    - series "userfaultfd: fixes for sashiko reports", v2. (4)
+      - c1bbd603c642 "userfaultfd: mark THPs moved by UFFDIO_MOVE soft-dirty (2/4)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261203-fixes-uffd-sashiko-v2-3-308ce557a7b6@kernel.org
+    - series "mm: restore per-memcg reclaim for NONSLAB shrinkers under nokmem", v5. (4)
+      - 5dad98f0c5b9 "mm: thp: restore SHRINKER_NONSLAB on the deferred split shrinker (2/4)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261123105334.2524066-4-qinyuntan@linux.alibaba.com
+        - Link: https://lore.kernel.org/all/ah9PGv12mqai84ES@cmpxchg.org/
+        - Link: https://lore.kernel.org/lkml/697713c4-0857-485b-aba7-c74f37a3c8b4@linux.alibaba.com/
+    - 01faaa80535c "mm: list_lru: charge per-memcg lists and XArray nodes"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
+      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
+    - series "mm: continue vma_flags_t conversion", v2. (11)
+      - 6175dcebcd0d "mm/madvise: convert madvise_vma_behavior() to use vma_flags_t (1/11)"
+        - Authored by no role player, reviewed by a reviewer
+        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-2-bf3fade93064@kernel.org
+    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
+      - b2b211f2774d "mm/khugepaged: convert to LRU refs based operations for MGLRU (12/19)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-13-9a20fce0c70d@tencent.com
+      - 2bfa4b182652 "mm: factor out folio_mark_accessed_vma() (14/19)"
+        - Authored by a maintainer, reviewed by nobody
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-15-9a20fce0c70d@tencent.com
+        - Link: https://lore.kernel.org/linux-mm/awXABa3dYhEN0YEt@KASONG-MC4/ [1]
+      - 903879ac40b6 "mm/huge_memory: mark folio as accessed more accurately on split (15/19)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-16-9a20fce0c70d@tencent.com
+    - series "userfaultfd: UFFDIO_MOVE fixes". (2)
+      - 6e5924a5b6bf "userfaultfd: keep clean THPs clean in UFFDIO_MOVE (0/2)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261213-fixes-uffd-move-v1-0-41bf8de56e45@kernel.org
+        - Link: https://patch.msgid.link/20261213-fixes-uffd-move-v1-1-41bf8de56e45@kernel.org
+        - Link: : https://lore.kernel.org/ax-p5Wfgkc-1DqrG@chrisdown.name

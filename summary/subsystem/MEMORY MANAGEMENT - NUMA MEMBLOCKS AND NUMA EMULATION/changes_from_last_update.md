@@ -1,7 +1,13 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
+- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
 - for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 2 -> 2 commits (no change)
+- for-next: 2 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 1 -> 1 commits (no change)
+    - no role, nobody: 1 -> 0 commits
+    - no role, no role : 1 -> 0 commits
+  - dropped commits
+    - dd304f239824 "mm: numa_memblks: remove local copy of numa_nodes_parsed"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261014153225.741884-1-ekffu200098@gmail.com
+    - c35b2c59542e "mm/fake-numa: fix leak of the distance table copy on errors"
+      - Authored by no role player, reviewed by no role player

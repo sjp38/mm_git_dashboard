@@ -1,7 +1,52 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
+- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
 - for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 13 -> 13 commits (no change)
-  - series: 0 (2) -> 0 (2) (no change)
-    - no role, no role : 6 -> 6 commits (no change)
-    - no role, reviewer: 7 -> 7 commits (no change)
+- for-next: 13 -> 0 commits
+  - series: 0 (2) -> 0 (0)
+    - no role, no role : 6 -> 0 commits
+    - no role, reviewer: 7 -> 0 commits
+  - dropped commits
+    - f6ac645c6e16 "mm/memory-tiers: reset demotion targets of nodes without memory"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261021024438.1942502-1-gourry@gourry.net
+    - d06e02c56eb4 "mm/mempolicy: recompute automatic interleave weights on memory hotplug"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261030161234.1505367-1-gourry@gourry.net
+    - b8fa2aebc262 "mm/mempolicy: ignore a bind policy whose nodes have no memory"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261113192642.2618878-1-gourry@gourry.net
+    - 5d0c9e29725e "mm/mempolicy: remove unused mpol_is_preferred_many()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261023161003.59086-1-ekffu200098@gmail.com
+    - ecf6f4644a1c "mm/mempolicy: fix copy_nodes_to_user() for odd inputs"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://lore.kernel.org/all/20261117101910.1820066-1-gourry@gourry.net/
+      - Link: https://patch.msgid.link/20261120185248.823415-1-arnd@kernel.org
+    - b6246a90c09f "mm/mempolicy: replace copy_nodes_to_user() interface with put_nodes()"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261120185248.823415-2-arnd@kernel.org
+    - 13ef22ab563d "mm/mempolicy: remove unused mm argument in lookup_node()"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261127-for-mempolicy-arg-v1-1-525295a1b31a@kylinos.cn
+    - ec8538d3467f "mm/mempolicy: check access under exec_update_lock"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-23-9aad65727632@kernel.org
+    - cd4fdf9bde5c "mm/mempolicy: reject an empty set of allowed nodes"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://lore.kernel.org/all/CA+0ovCgxbZkXa+OU8w3s84R3KNPNxxRfmsNR-udh+afQBbGNmw@mail.gmail.com/ [1]
+      - Link: https://lore.kernel.org/all/20260528190337.878027-1-ynorov@nvidia.com/ [2]
+      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-24-9aad65727632@kernel.org
+    - 1eec0b79062d "mm/mempolicy: convert mempolicy refcnt to refcount_t"
+      - Authored by no role player, reviewed by a reviewer
+      - Link: https://patch.msgid.link/20261015231322.3392551-1-gourry@gourry.net
+    - d471daa94b59 "mm/mempolicy: use the untagged address for the home node VMA walk"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261209221723.84723-1-dennylin0707@gmail.com
+    - series "mm: continue vma_flags_t conversion", v2. (11)
+      - 146eba446253 "mm: convert miscellaneous VMA flag tests to use vma_flags_t (2/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
+    - series "mm/hugetlb: various fixes (2)", v3. (32)
+      - dd6cad71fffa "mm/hugetlb: only check PMD table sharing for PMD-sized folios (22/32)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261208-hugetlb_fixes_2-v3-24-c58829b0625c@kernel.org

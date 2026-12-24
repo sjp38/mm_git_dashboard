@@ -1,19 +1,20 @@
-- baseline: v7.4-4179-gc912c0c963de8
-- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
-- for-next: 3 total, 1 (2) series, 1 non-series commits
+- baseline: v7.4-20045-ga79543c10b202
+- for-next-fixes: 6 total, 0 (0) series, 6 non-series commits
   - author/reviewer role stat
-    - no role, no role : 2 commits
+    - no role, nobody: 2 commits
     - no role, maintainer: 1 commits
+    - maintainer, nobody: 3 commits
   - full commits list
-    - d145571ba078 "mm: consistently check MMF_UNSTABLE when populating in CoW mappings"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261204-fixes_core_3-v2-18-9aad65727632@kernel.org
-    - series "mm: batch of (urgentish?) fixes in oomk, cachestat, dev-migrate, percpu", v2. (6 commits)
-      - 64098566dd5a "mm/mmap: free gathered pages before MMF_OOM_SKIP" (0/6)
-        - Authored by no role player, reviewed by a maintainer
-        - Link: https://lore.kernel.org/20261113-mason-migrate-et-al-fixes-v2-0-50a2ed382b61@kernel.org
-        - Link: https://patch.msgid.link/20261113-mason-migrate-et-al-fixes-v2-1-50a2ed382b61@kernel.org
-        - Link: : https://lore.kernel.org/20261114115630.0b75d0b49869d4fa@chrisdown.name
-      - 146eba446253 "mm: convert miscellaneous VMA flag tests to use vma_flags_t" (2/11)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261124-late-2026-vma-flags-v2-3-bf3fade93064@kernel.org
+    - bcf1c6b99043 "mm/oom_kill: don't trace the raw value of a kuid_t"
+      - Authored by no role player, reviewed by nobody
+    - 0036ce3a957e "mm/oom_kill: keep the allocating mm eligible"
+      - Authored by no role player, reviewed by a maintainer
+    - 453073fc25f7 "mm, oom: do not panic on constrained OOMs"
+      - Authored by a maintainer, reviewed by nobody
+    - 02b94436d289 "mm/oom_kill: ratelimit memcg OOM reports with no victim"
+      - Authored by no role player, reviewed by nobody
+    - 69b056f2a70c "mm, oom: thaw tasks sharing the mm with the oom victim"
+      - Authored by a maintainer, reviewed by nobody
+    - 03c7a5d1e127 "mm, oom: check oom victims prior to numa placement"
+      - Authored by a maintainer, reviewed by nobody
+- for-next: 0 total, 0 (0) series, 0 non-series commits

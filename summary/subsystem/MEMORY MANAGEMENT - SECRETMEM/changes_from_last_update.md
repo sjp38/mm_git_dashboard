@@ -1,6 +1,13 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
+- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
 - for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 2 -> 2 commits (no change)
+- for-next: 2 -> 0 commits
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
+    - no role, no role : 2 -> 0 commits
+  - dropped commits
+    - a929921d18a3 "mm/secretmem: keep locked memory accounting until inode eviction"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/179600882107.30666.13893484586058179051.c113-v4-resend@gmail.com
+    - 2f7d07869f60 "mm/secretmem: disable memfd_secret() if secretmem_init() fails"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261202113847.1412019-1-rppt@kernel.org

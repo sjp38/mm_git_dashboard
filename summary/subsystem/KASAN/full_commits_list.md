@@ -1,16 +1,3 @@
-- baseline: v7.4-4179-gc912c0c963de8
+- baseline: v7.4-20045-ga79543c10b202
 - for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
-- for-next: 3 total, 0 (1) series, 2 non-series commits
-  - author/reviewer role stat
-    - no role, no role : 2 commits
-    - no role, maintainer: 1 commits
-  - full commits list
-    - 3271a543198b "kasan, kunit: pin test slabs by an extra allocation"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-2-227a4b3636a5@kernel.org
-    - 191d6b10514a "mm, slab: deprecate CONFIG_SLUB_TINY and reduce its Kconfig effects"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-10-227a4b3636a5@kernel.org
-      - f1de3fa953e9 "kasan/test: cover load_unaligned_zeropad()" (1/2)
-        - Authored by no role player, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261023-bug-word-at-a-time-zeropad-kasan-v2-2-be0ecfbae847@gmail.com
+- for-next: 0 total, 0 (0) series, 0 non-series commits

@@ -1,8 +1,72 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
+- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
 - for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 19 -> 19 commits (no change)
-  - series: 1 (11) -> 1 (11) (no change)
-    - no role, nobody: 6 -> 6 commits (no change)
-    - no role, no role : 12 -> 12 commits (no change)
-    - maintainer, maintainer: 1 -> 1 commits (no change)
+- for-next: 19 -> 0 commits
+  - series: 1 (11) -> 0 (0)
+    - no role, nobody: 6 -> 0 commits
+    - no role, no role : 12 -> 0 commits
+    - maintainer, maintainer: 1 -> 0 commits
+  - dropped commits
+    - 067dac36cef0 "arch_numa: remove setup_node_data()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261014152803.740376-1-ekffu200098@gmail.com
+    - 03de248a2039 "arch_numa: remove redundant nodes_empty() check in numa_init()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261016143557.307080-1-ekffu200098@gmail.com
+    - 36557d74a757 "mm/mm_init: avoid overflow in percentage-based core sizing"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261106072354.2234189-2-thnkslprpt@gmail.com
+    - d9a27fa10509 "memblock: don't allocate new reserve_mem regions on a KHO boot"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261109075733.9051-1-azpijr@gmail.com
+    - 5a99ded1b9ca "mm/mm_init: don't subtract managed CMA pages twice"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261119-cma_managed-v1-1-385751505e24@kernel.org
+    - 8c6404817a9b "memblock: add missing newline to mutex.h"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261201093016.29746-1-artem122novak@gmail.com
+    - ac7c811188af "mm/mm_init: don't shrink large system hash tables below low_limit"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261202-mm-hash-low-limit-v2-1-44a8d2426acd@amir.fyi
+    - series "mm: Decouple folio-based vmemmap optimization from HugeTLB", v4. (13)
+      - 8818ea167e4e "mm: hugetlb_vmemmap: simplify shared tail page handling (7/13)"
+        - Authored by a maintainer, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261107022756.77731-9-songmuchun@bytedance.com
+    - 5fa55ca3b6fb "arch_numa: fix broken NUMA emulation with dummy_numa_init()"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261114132625.1710476-1-ekffu200098@gmail.com
+    - series "mm: Unify memmap initialization for compound pages", v3. (11)
+      - e689ac75a599 "mm/mm_init: verify zones for template-initialized pages (0/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261120100856.16929-1-songmuchun@bytedance.com
+        - Link: https://patch.msgid.link/20261120100856.16929-2-songmuchun@bytedance.com
+        - Link: https://lore.kernel.org/20260513130542.35604-1-songmuchun@bytedance.com/ [1]
+        - Link: https://lore.kernel.org/20261112112816.55095-1-lizhe.67@bytedance.com/ [2]
+      - 44c464004cea "mm/mm_init: factor out common struct page initialization (1/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261120100856.16929-3-songmuchun@bytedance.com
+      - 560b777ce265 "mm/mm_init: simplify zone device page initialization (2/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261120100856.16929-4-songmuchun@bytedance.com
+      - 305de97605b3 "mm/mm_init: factor out compound page initialization (3/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261120100856.16929-5-songmuchun@bytedance.com
+      - 42a43fe84de5 "mm/hugetlb: use common compound page initialization helper (6/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261120100856.16929-8-songmuchun@bytedance.com
+      - 63e2c086dc02 "mm/mm_init: make __init_single_page() static (7/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261120100856.16929-9-songmuchun@bytedance.com
+      - f88fc3e1f4d0 "mm/cma: localize init_cma_pageblock() to cma.c (9/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261120100856.16929-11-songmuchun@bytedance.com
+      - 933bed905b3e "mm/mm_init: move pageblock migratetype init to memmap helpers (10/11)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261120100856.16929-12-songmuchun@bytedance.com
+    - series "KMSAN: Move per-page metadata out of struct page", v3. (7)
+      - 0129769895f9 "mm/page_ext: use common allocation and initialization entry points (3/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261119065812.89959-5-songmuchun@bytedance.com
+      - e662086a66a1 "mm/page_ext: allocate page extensions early for SPARSEMEM (4/7)"
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261119065812.89959-6-songmuchun@bytedance.com

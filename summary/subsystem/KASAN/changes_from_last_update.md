@@ -1,7 +1,18 @@
-- baseline: v7.4-rc7-284-gf9a8dc781b306 -> v7.4-4179-gc912c0c963de8
+- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
 - for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 3 -> 3 commits (no change)
-  - series: 0 (1) -> 0 (1) (no change)
-    - no role, no role : 2 -> 2 commits (no change)
-    - no role, maintainer: 1 -> 1 commits (no change)
+- for-next: 3 -> 0 commits
+  - series: 0 (1) -> 0 (0)
+    - no role, no role : 2 -> 0 commits
+    - no role, maintainer: 1 -> 0 commits
+  - dropped commits
+    - 3271a543198b "kasan, kunit: pin test slabs by an extra allocation"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-2-227a4b3636a5@kernel.org
+    - 191d6b10514a "mm, slab: deprecate CONFIG_SLUB_TINY and reduce its Kconfig effects"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261116-slub_tiny_rework-v4-10-227a4b3636a5@kernel.org
+    - series "word-at-a-time: let KASAN see load_unaligned_zeropad()", v2. (2)
+      - f1de3fa953e9 "kasan/test: cover load_unaligned_zeropad() (1/2)"
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261023-bug-word-at-a-time-zeropad-kasan-v2-2-be0ecfbae847@gmail.com
