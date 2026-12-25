@@ -3,7 +3,7 @@
   - author/reviewer role stat
     - no role, no role : 1 commits
   - full commits list
-    - 6700cf10f714 "mm/vmalloc: bail out if in softirq context"
+    - 090dd81fa082 "mm/vmalloc: bail out if in softirq context"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
 - for-next: 0 total, 0 (0) series, 0 non-series commits

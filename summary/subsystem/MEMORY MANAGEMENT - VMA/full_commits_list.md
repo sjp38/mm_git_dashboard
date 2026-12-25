@@ -1,8 +1,27 @@
 - baseline: v7.4-20045-ga79543c10b202
-- for-next-fixes: 1 total, 0 (0) series, 1 non-series commits
+- for-next-fixes: 7 total, 0 (0) series, 7 non-series commits
   - author/reviewer role stat
-    - no role, no role : 1 commits
+    - no role, nobody: 1 commits
+    - no role, no role : 6 commits
   - full commits list
     - d192650e8723 "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
       - Authored by no role player, reviewed by no role player
+    - 2ee154cee442 "mm/mmap: reset page offsets of MADV_WIPEONFORK VMAs on fork"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261218-fix-dup-mmap-pgoff-v2-1-1f9e0e4284a8@kernel.org
+    - c9a03adb8216 "mm/mprotect: do not add error to page count on page table alloc failure"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261217-sashiko-bug-fixups-v2-2-87011d1a841f@kernel.org
+    - 18b6d86bbacb "fs/proc/task_mmu: stop PAGEMAP_SCAN walk on partial hugetlb page"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261217-sashiko-bug-fixups-v2-3-87011d1a841f@kernel.org
+    - 805e6804ba46 "mm/mlock: cap mlock_count at 1 for batched mlocks"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-1-547e9a8dd805@kernel.org
+    - 520fb6978753 "mm/madvise: don't hold zapped pages over a uffd wait"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-3-547e9a8dd805@kernel.org
+    - daee94ec8ad5 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-4-547e9a8dd805@kernel.org
 - for-next: 0 total, 0 (0) series, 0 non-series commits

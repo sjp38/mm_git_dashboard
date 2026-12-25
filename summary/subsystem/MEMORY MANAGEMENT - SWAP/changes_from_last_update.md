@@ -1,63 +1,10 @@
-- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
-- for-next-fixes: 0 -> 0 commits (no change)
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
+- for-next-fixes: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 14 -> 0 commits
-  - series: 2 (7) -> 0 (0)
-    - no role, nobody: 1 -> 0 commits
-    - no role, reviewer: 4 -> 0 commits
-    - no role, maintainer: 3 -> 0 commits
-    - reviewer, maintainer: 3 -> 0 commits
-    - maintainer, no role : 1 -> 0 commits
-    - maintainer, maintainer: 2 -> 0 commits
-  - dropped commits
-    - eccbd49e6cd6 "mm/vmscan: unlock unmapped folios only after the deferred TLB flush"
+    - no role, maintainer: 0 -> 1 commits
+  - new commits
+    - dc513b992f7a "mm/swap: skip swap areas without a block device for hibernation"
       - Authored by no role player, reviewed by a maintainer
-      - Link: https://lore.kernel.org/linux-mm/20261031-batch-tlb-flush-v6-0-190539839eec@tencent.com/ [1]
-      - Link: https://patch.msgid.link/20261201-file_folio_flush-v2-2-994d587aec8e@kernel.org
-    - 69c4051921be "mm: bypass swap readahead for zswap"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261102144835.304017-1-alex@ghiti.fr
-    - series "mm, swap: keep hibernation swap slots out of the swap cache", v4. (3)
-      - 28f9004b1dfb "mm, swap: only allow swapped-out slots into the swap cache (0/3)"
-        - Authored by a reviewer, reviewed by a maintainer
-        - Link: https://lore.kernel.org/20261104-swap-hibernation-slots-v4-0-0ba9393609e1@tencent.com
-        - Link: https://lore.kernel.org/20261104-swap-hibernation-slots-v4-1-0ba9393609e1@tencent.com
-      - 494dbe752ce6 "mm, swap: give hibernation swap slots their own swap table entry type (1/3)"
-        - Authored by a reviewer, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261104-swap-hibernation-slots-v4-2-0ba9393609e1@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/abp7aDgYLrxF3Me8@KASONG-MC4/
-      - c6e837864a77 "mm, swap: drop the swap cache guard and reclaim in swap_free_hibernation_slot() (2/3)"
-        - Authored by a reviewer, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261104-swap-hibernation-slots-v4-3-0ba9393609e1@tencent.com
-    - series "mm/swap, zswap: fix stale zswap data and swap-in bugs", v2. (4)
-      - bf48a9b4fc64 "mm/zswap: drop the stale zswap entry of a zero folio (0/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - Link: https://lore.kernel.org/20261104-swap-fixes-v2-0-204be064be5b@tencent.com
-        - Link: https://patch.msgid.link/20261104-swap-fixes-v2-1-204be064be5b@tencent.com
-      - 74fc3df1e216 "mm/swap: account synchronous swap reads as memory stall (2/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - Link: https://patch.msgid.link/20261104-swap-fixes-v2-3-204be064be5b@tencent.com
-      - b833cd239fba "mm/swap: keep the swap-in pressure window open across a batch (3/4)"
-        - Authored by no role player, reviewed by a reviewer
-        - Link: https://lore.kernel.org/20261104-swap-fixes-v2-4-204be064be5b@tencent.com
-        - Link: https://lore.kernel.org/linux-mm/auOz00OGB_8dgniC@cmpxchg.org/
-    - 06e802241a42 "mm/swap: skip devices without SWP_PAGE_DISCARD in swap_sync_discard()"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261205031449.319131-1-albin_yang@163.com
-    - 01faaa80535c "mm: list_lru: charge per-memcg lists and XArray nodes"
-      - Authored by no role player, reviewed by a reviewer
-      - Link: https://patch.msgid.link/20261204173929.2355221-2-hannes@cmpxchg.org
-      - Link: : https://lore.kernel.org/axXiz0f-iq6HvQXU@chrisdown.name
-    - series "mm/mglru: frequency guided promotion (MGLRU-FG) and flag cleanup", v9. (19)
-      - 68a368e2aee1 "mm/mglru: make PG_workingset helpers work based on folio LRU refs (16/19)"
-        - Authored by a maintainer, reviewed by no role player
-        - Link: https://patch.msgid.link/20261209-mglru-fg-v9-17-9a20fce0c70d@tencent.com
-    - d2bd68400427 "mm: zswap: rename mem_cgroup_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261208222554.1468689-1-yosry@kernel.org
-    - 118c7026397e "mm: zswap: add folio_memcg_zswap_writeback_enabled()"
-      - Authored by a maintainer, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261208222554.1468689-2-yosry@kernel.org
-    - 9cd606876a83 "mm/swap: remove unused swap_entry_order()"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261213102944.90268-1-baohua@kernel.org
+      - Link: https://patch.msgid.link/20261220064108.9457-1-wujianyue000@gmail.com
+- for-next: 0 -> 0 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)

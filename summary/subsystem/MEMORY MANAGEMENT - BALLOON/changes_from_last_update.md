@@ -1,10 +1,5 @@
-- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
 - for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 1 -> 0 commits
+- for-next: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 1 -> 0 commits
-  - dropped commits
-    - d062c883de8c "mm/balloon: fix NR_BALLOON_PAGES accounting during page migration"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261120-b4-balloon_nr_pages-v1-1-d8944b587819@kernel.org

@@ -1,3 +1,9 @@
 - baseline: v7.4-20045-ga79543c10b202
-- for-next-fixes: 0 total, 0 (0) series, 0 non-series commits
+- for-next-fixes: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 1 commits
+  - full commits list
+    - 805e6804ba46 "mm/mlock: cap mlock_count at 1 for batched mlocks"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-1-547e9a8dd805@kernel.org
 - for-next: 0 total, 0 (0) series, 0 non-series commits

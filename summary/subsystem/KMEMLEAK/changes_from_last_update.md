@@ -1,27 +1,5 @@
-- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
 - for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 5 -> 0 commits
-  - series: 1 (3) -> 0 (0)
-    - no role, maintainer: 2 -> 0 commits
-    - maintainer, nobody: 3 -> 0 commits
-  - dropped commits
-    - c85f301e2fe5 "mm: kmemleak: scan modified objects as soon as they are grayed"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261030-kmemleak-gray-drain-v2-1-3ec29a96668e@debian.org
-    - 92420fef260d "mm: kmemleak: drop kmemleak_lock in scan_block() when it is contended"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261112-kmemleak-scan-lock-break-v1-1-95808108d03c@debian.org
-    - series "mm: kmemleak: fix the disable-time cleanup races". (3)
-      - ec0799e03db5 "mm: kmemleak: take kmemleak_lock in the disable-time object cleanup (0/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://lore.kernel.org/20261203152515.2270778-1-catalin.marinas@arm.com
-        - Link: https://patch.msgid.link/20261203152515.2270778-2-catalin.marinas@arm.com
-        - Link: https://lore.kernel.org/r/149d93f2cfe20d355f4d9882ce2bf99030217772.1793871596.git.tongweilin@linux.alibaba.com [1]
-        - Link: https://sashiko.dev/#/bug/linux-d5496447-37ff-43f3-81ed-e1a5616df463 [2]
-      - 57aa5f9305c5 "mm: kmemleak: do not hex dump objects once free tracking has stopped (1/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203152515.2270778-3-catalin.marinas@arm.com
-      - 10dfa92fb782 "mm: kmemleak: annotate the lockless accesses to the enable flags (2/3)"
-        - Authored by a maintainer, reviewed by nobody
-        - Link: https://patch.msgid.link/20261203152515.2270778-4-catalin.marinas@arm.com
+- for-next: 0 -> 0 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)

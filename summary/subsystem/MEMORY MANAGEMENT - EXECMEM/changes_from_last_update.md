@@ -1,10 +1,5 @@
-- baseline: v7.4-4179-gc912c0c963de8 -> v7.4-20045-ga79543c10b202
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
 - for-next-fixes: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-- for-next: 1 -> 0 commits
+- for-next: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 1 -> 0 commits
-  - dropped commits
-    - 4478f29706cd "mm/execmem: make sure freed memory is removed from busy_areas"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261129-fixes-execmem-cache-free-v1-1-66a4c9c99272@kernel.org
