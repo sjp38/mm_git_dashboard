@@ -5,16 +5,21 @@
     - no role, maintainer: 1 commits
     - maintainer, nobody: 3 commits
   - full commits list
-    - bcf1c6b99043 "mm/oom_kill: don't trace the raw value of a kuid_t"
+    - 7949171a5d15 "mm/oom_kill: don't trace the raw value of a kuid_t"
       - Authored by no role player, reviewed by nobody
-    - 0036ce3a957e "mm/oom_kill: keep the allocating mm eligible"
+    - f110a8f53f8e "mm/oom_kill: keep the allocating mm eligible"
       - Authored by no role player, reviewed by a maintainer
-    - 453073fc25f7 "mm, oom: do not panic on constrained OOMs"
+    - 8dd377f0de59 "mm, oom: do not panic on constrained OOMs"
       - Authored by a maintainer, reviewed by nobody
-    - 02b94436d289 "mm/oom_kill: ratelimit memcg OOM reports with no victim"
+    - 6b13add09d87 "mm/oom_kill: ratelimit memcg OOM reports with no victim"
       - Authored by no role player, reviewed by nobody
-    - 69b056f2a70c "mm, oom: thaw tasks sharing the mm with the oom victim"
+    - 8460a52f275b "mm, oom: thaw tasks sharing the mm with the oom victim"
       - Authored by a maintainer, reviewed by nobody
-    - 03c7a5d1e127 "mm, oom: check oom victims prior to numa placement"
+    - 84ccebf630cf "mm, oom: check oom victims prior to numa placement"
       - Authored by a maintainer, reviewed by nobody
-- for-next: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 1 commits
+  - full commits list
+    - e33b9cb5959f "mm/oom_kill: avoid truncating oom_score_adj to zero in small memcgs"
+      - Authored by no role player, reviewed by nobody

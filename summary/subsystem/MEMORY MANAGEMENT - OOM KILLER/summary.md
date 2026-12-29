@@ -4,4 +4,6 @@
     - no role, nobody: 2 commits
     - no role, maintainer: 1 commits
     - maintainer, nobody: 3 commits
-- for-next: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 1 commits

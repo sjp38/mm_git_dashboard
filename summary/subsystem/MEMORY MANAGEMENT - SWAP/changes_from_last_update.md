@@ -1,10 +1,6 @@
 - baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
-- for-next-fixes: 0 -> 1 commits
+- for-next-fixes: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, maintainer: 0 -> 1 commits
-  - new commits
-    - dc513b992f7a "mm/swap: skip swap areas without a block device for hibernation"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261220064108.9457-1-wujianyue000@gmail.com
+    - no role, maintainer: 1 -> 1 commits (no change)
 - for-next: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)

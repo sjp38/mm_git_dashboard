@@ -1,31 +1,11 @@
 - baseline: v7.4-20045-ga79543c10b202
-- for-next-fixes: 32 total, 2 (6) series, 26 non-series commits
+- for-next-fixes: 30 total, 2 (6) series, 24 non-series commits
   - author/reviewer role stat
-    - no role, nobody: 7 commits
-    - no role, no role : 15 commits
+    - no role, nobody: 6 commits
+    - no role, no role : 14 commits
     - no role, maintainer: 7 commits
     - maintainer, nobody: 3 commits
   - full commits list
-    - bcf1c6b99043 "mm/oom_kill: don't trace the raw value of a kuid_t"
-      - Authored by no role player, reviewed by nobody
-    - 6d52fe63a35d "memcg-v1, oom: do not sleep in worker contexts"
-      - Authored by no role player, reviewed by no role player
-    - 0036ce3a957e "mm/oom_kill: keep the allocating mm eligible"
-      - Authored by no role player, reviewed by a maintainer
-    - 453073fc25f7 "mm, oom: do not panic on constrained OOMs"
-      - Authored by a maintainer, reviewed by nobody
-    - 02b94436d289 "mm/oom_kill: ratelimit memcg OOM reports with no victim"
-      - Authored by no role player, reviewed by nobody
-    - 69b056f2a70c "mm, oom: thaw tasks sharing the mm with the oom victim"
-      - Authored by a maintainer, reviewed by nobody
-    - 03c7a5d1e127 "mm, oom: check oom victims prior to numa placement"
-      - Authored by a maintainer, reviewed by nobody
-    - 573df664fb32 "memcg, oom: wait for rcu_call callbacks before retrying reclaim"
-      - Authored by no role player, reviewed by nobody
-    - d192650e8723 "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
-      - Authored by no role player, reviewed by no role player
-    - 8a218e0f4f07 "memcg: wake v1 OOM lock contenders on unlock"
-      - Authored by no role player, reviewed by no role player
     - 2ee154cee442 "mm/mmap: reset page offsets of MADV_WIPEONFORK VMAs on fork"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261218-fix-dup-mmap-pgoff-v2-1-1f9e0e4284a8@kernel.org
@@ -96,4 +76,30 @@
     - dc513b992f7a "mm/swap: skip swap areas without a block device for hibernation"
       - Authored by no role player, reviewed by a maintainer
       - Link: https://patch.msgid.link/20261220064108.9457-1-wujianyue000@gmail.com
-- for-next: 0 total, 0 (0) series, 0 non-series commits
+    - 7949171a5d15 "mm/oom_kill: don't trace the raw value of a kuid_t"
+      - Authored by no role player, reviewed by nobody
+    - e2a476ab527c "memcg-v1, oom: do not sleep in worker contexts"
+      - Authored by no role player, reviewed by no role player
+    - f110a8f53f8e "mm/oom_kill: keep the allocating mm eligible"
+      - Authored by no role player, reviewed by a maintainer
+    - 8dd377f0de59 "mm, oom: do not panic on constrained OOMs"
+      - Authored by a maintainer, reviewed by nobody
+    - 6b13add09d87 "mm/oom_kill: ratelimit memcg OOM reports with no victim"
+      - Authored by no role player, reviewed by nobody
+    - 8460a52f275b "mm, oom: thaw tasks sharing the mm with the oom victim"
+      - Authored by a maintainer, reviewed by nobody
+    - 84ccebf630cf "mm, oom: check oom victims prior to numa placement"
+      - Authored by a maintainer, reviewed by nobody
+    - cbb1e2133625 "memcg: wake v1 OOM lock contenders on unlock"
+      - Authored by no role player, reviewed by no role player
+- for-next: 3 total, 0 (0) series, 3 non-series commits
+  - author/reviewer role stat
+    - no role, nobody: 2 commits
+    - no role, no role : 1 commits
+  - full commits list
+    - e33b9cb5959f "mm/oom_kill: avoid truncating oom_score_adj to zero in small memcgs"
+      - Authored by no role player, reviewed by nobody
+    - f462d7920c7a "memcg, oom: wait for rcu_call callbacks before retrying reclaim"
+      - Authored by no role player, reviewed by nobody
+    - 7a192c01c052 "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
+      - Authored by no role player, reviewed by no role player

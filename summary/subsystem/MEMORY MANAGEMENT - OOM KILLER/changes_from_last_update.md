@@ -4,5 +4,29 @@
     - no role, nobody: 2 -> 2 commits (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
     - maintainer, nobody: 3 -> 3 commits (no change)
-- for-next: 0 -> 0 commits (no change)
+  - changed commits
+    - 7949171a5d15 "mm/oom_kill: don't trace the raw value of a kuid_t"
+      - Authored by no role player, reviewed by nobody
+      - added "Cc: stable"
+    - f110a8f53f8e "mm/oom_kill: keep the allocating mm eligible"
+      - Authored by no role player, reviewed by a maintainer
+      - added "Cc: stable"
+    - 8dd377f0de59 "mm, oom: do not panic on constrained OOMs"
+      - Authored by a maintainer, reviewed by nobody
+      - added "Cc: stable"
+    - 6b13add09d87 "mm/oom_kill: ratelimit memcg OOM reports with no victim"
+      - Authored by no role player, reviewed by nobody
+      - added "Cc: stable"
+    - 8460a52f275b "mm, oom: thaw tasks sharing the mm with the oom victim"
+      - Authored by a maintainer, reviewed by nobody
+      - added "Cc: stable"
+    - 84ccebf630cf "mm, oom: check oom victims prior to numa placement"
+      - Authored by a maintainer, reviewed by nobody
+      - added "Cc: stable"
+      - dropped "Cc: "Lorenzo Stoakes (ARM)" <ljs@kernel.org>"
+- for-next: 0 -> 1 commits
   - series: 0 (0) -> 0 (0) (no change)
+    - no role, nobody: 0 -> 1 commits
+  - new commits
+    - e33b9cb5959f "mm/oom_kill: avoid truncating oom_score_adj to zero in small memcgs"
+      - Authored by no role player, reviewed by nobody

@@ -1,57 +1,44 @@
 - baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
-- for-next-fixes: 16 -> 24 commits
+- for-next-fixes: 24 -> 22 commits
   - series: 1 (4) -> 1 (4) (no change)
-    - no role, nobody: 3 -> 4 commits
-    - no role, no role : 4 -> 10 commits
-    - no role, maintainer: 6 -> 7 commits
+    - no role, nobody: 4 -> 3 commits
+    - no role, no role : 10 -> 9 commits
+    - no role, maintainer: 7 -> 7 commits (no change)
     - maintainer, nobody: 3 -> 3 commits (no change)
-  - new commits
-    - 2ee154cee442 "mm/mmap: reset page offsets of MADV_WIPEONFORK VMAs on fork"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261218-fix-dup-mmap-pgoff-v2-1-1f9e0e4284a8@kernel.org
-    - 147bd5b8d575 "mm: support PFN remap mmap actions on nommu"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261217-sashiko-bug-fixups-v2-1-87011d1a841f@kernel.org
-    - c9a03adb8216 "mm/mprotect: do not add error to page count on page table alloc failure"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261217-sashiko-bug-fixups-v2-2-87011d1a841f@kernel.org
-    - 805e6804ba46 "mm/mlock: cap mlock_count at 1 for batched mlocks"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-1-547e9a8dd805@kernel.org
-    - 19c8ccfeb3c6 "mm/mlock: don't mlock ZONE_DEVICE folios"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-2-547e9a8dd805@kernel.org
-    - 520fb6978753 "mm/madvise: don't hold zapped pages over a uffd wait"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-3-547e9a8dd805@kernel.org
-    - daee94ec8ad5 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-4-547e9a8dd805@kernel.org
-    - dc513b992f7a "mm/swap: skip swap areas without a block device for hibernation"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261220064108.9457-1-wujianyue000@gmail.com
   - changed commits
-    - series "mm/damon/paddr: prevent address wrap in action walks", v4. (4)
-      - a8828f8f9aaa "mm/damon/paddr: prevent address wrap in pageout walks (0/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - Link: https://lore.kernel.org/20261207151050.88453-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261207151050.88453-2-sj@kernel.org
-      - fa55d2824b78 "mm/damon/paddr: prevent address wrap in LRU action walks (1/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - Link: https://patch.msgid.link/20261207151050.88453-3-sj@kernel.org
-      - 663c5cf6e577 "mm/damon/paddr: prevent address wrap in migration walks (2/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - Link: https://patch.msgid.link/20261207151050.88453-4-sj@kernel.org
-      - fbb2a2976f49 "mm/damon/paddr: prevent address wrap in stat walks (3/4)"
-        - Authored by no role player, reviewed by a maintainer
-        - added "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
-        - dropped "Cc: Aveline Noir <jm5905938@gmail.com>"
-        - Link: https://patch.msgid.link/20261207151050.88453-5-sj@kernel.org
-- for-next: 0 -> 0 commits (no change)
+    - 7949171a5d15 "mm/oom_kill: don't trace the raw value of a kuid_t"
+      - Authored by no role player, reviewed by nobody
+      - added "Cc: stable"
+    - f110a8f53f8e "mm/oom_kill: keep the allocating mm eligible"
+      - Authored by no role player, reviewed by a maintainer
+      - added "Cc: stable"
+    - 8dd377f0de59 "mm, oom: do not panic on constrained OOMs"
+      - Authored by a maintainer, reviewed by nobody
+      - added "Cc: stable"
+    - 6b13add09d87 "mm/oom_kill: ratelimit memcg OOM reports with no victim"
+      - Authored by no role player, reviewed by nobody
+      - added "Cc: stable"
+    - 8460a52f275b "mm, oom: thaw tasks sharing the mm with the oom victim"
+      - Authored by a maintainer, reviewed by nobody
+      - added "Cc: stable"
+    - 84ccebf630cf "mm, oom: check oom victims prior to numa placement"
+      - Authored by a maintainer, reviewed by nobody
+      - added "Cc: stable"
+      - dropped "Cc: "Lorenzo Stoakes (ARM)" <ljs@kernel.org>"
+    - cbb1e2133625 "memcg: wake v1 OOM lock contenders on unlock"
+      - Authored by no role player, reviewed by no role player
+      - added "Cc: stable"
+- for-next: 0 -> 3 commits
   - series: 0 (0) -> 0 (0) (no change)
+    - no role, nobody: 0 -> 2 commits
+    - no role, no role : 0 -> 1 commits
+  - new commits
+    - e33b9cb5959f "mm/oom_kill: avoid truncating oom_score_adj to zero in small memcgs"
+      - Authored by no role player, reviewed by nobody
+  - changed commits
+    - f462d7920c7a "memcg, oom: wait for rcu_call callbacks before retrying reclaim"
+      - Authored by no role player, reviewed by nobody
+      - branch: for-next-fixes -> for-next
+    - 7a192c01c052 "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
+      - Authored by no role player, reviewed by no role player
+      - branch: for-next-fixes -> for-next

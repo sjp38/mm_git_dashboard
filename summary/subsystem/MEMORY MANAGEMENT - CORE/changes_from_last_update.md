@@ -1,13 +1,6 @@
 - baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
-- for-next-fixes: 0 -> 2 commits
+- for-next-fixes: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 2 commits
-  - new commits
-    - 147bd5b8d575 "mm: support PFN remap mmap actions on nommu"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261217-sashiko-bug-fixups-v2-1-87011d1a841f@kernel.org
-    - 19c8ccfeb3c6 "mm/mlock: don't mlock ZONE_DEVICE folios"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-2-547e9a8dd805@kernel.org
+    - no role, no role : 2 -> 2 commits (no change)
 - for-next: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)

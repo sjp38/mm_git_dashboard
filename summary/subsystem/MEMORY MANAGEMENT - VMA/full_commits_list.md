@@ -1,11 +1,9 @@
 - baseline: v7.4-20045-ga79543c10b202
-- for-next-fixes: 7 total, 0 (0) series, 7 non-series commits
+- for-next-fixes: 6 total, 0 (0) series, 6 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
-    - no role, no role : 6 commits
+    - no role, no role : 5 commits
   - full commits list
-    - d192650e8723 "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
-      - Authored by no role player, reviewed by no role player
     - 2ee154cee442 "mm/mmap: reset page offsets of MADV_WIPEONFORK VMAs on fork"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261218-fix-dup-mmap-pgoff-v2-1-1f9e0e4284a8@kernel.org
@@ -24,4 +22,9 @@
     - daee94ec8ad5 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-4-547e9a8dd805@kernel.org
-- for-next: 0 total, 0 (0) series, 0 non-series commits
+- for-next: 1 total, 0 (0) series, 1 non-series commits
+  - author/reviewer role stat
+    - no role, no role : 1 commits
+  - full commits list
+    - 7a192c01c052 "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
+      - Authored by no role player, reviewed by no role player
