@@ -1,8 +1,8 @@
-- baseline: v7.4-20045-ga79543c10b202
-- for-next-fixes: 30 total, 2 (6) series, 24 non-series commits
+- baseline: v7.4-22203-gec4bfec84a86f
+- for-next-fixes: 31 total, 2 (6) series, 25 non-series commits
   - author/reviewer role stat
     - no role, nobody: 6 commits
-    - no role, no role : 14 commits
+    - no role, no role : 15 commits
     - no role, maintainer: 7 commits
     - maintainer, nobody: 3 commits
   - full commits list
@@ -30,52 +30,6 @@
     - daee94ec8ad5 "mm/madvise: stop MADV_GUARD_INSTALL on a fatal signal"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-4-547e9a8dd805@kernel.org
-    - 31c1c9bfdbc2 "mm/damon/sysfs: skip registration if DAMON core init fails"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261130150729.88226-1-sj@kernel.org
-    - series "page_alloc,memcg: add myself as reviewer". (2 commits)
-      - 3836b82b76de "MAINTAINERS: add Harry as reviewer for the page allocator" (0/2)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://lore.kernel.org/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-0-afaab853ab3a@kernel.org
-        - Link: https://patch.msgid.link/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-1-afaab853ab3a@kernel.org
-      - 2c89790cafc4 "MAINTAINERS: add Harry as reviewer for memcg" (1/2)
-        - Authored by no role player, reviewed by no role player
-        - Link: https://patch.msgid.link/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-2-afaab853ab3a@kernel.org
-    - d314b80eef88 "mm, memcg: memcg is tracking changes through a dedictated git tree"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261207140755.25489-1-mhocko@kernel.org
-    - series "mm/damon/paddr: prevent address wrap in action walks", v4. (4 commits)
-      - a8828f8f9aaa "mm/damon/paddr: prevent address wrap in pageout walks" (0/4)
-        - Authored by no role player, reviewed by a maintainer
-        - Link: https://lore.kernel.org/20261207151050.88453-1-sj@kernel.org
-        - Link: https://patch.msgid.link/20261207151050.88453-2-sj@kernel.org
-      - fa55d2824b78 "mm/damon/paddr: prevent address wrap in LRU action walks" (1/4)
-        - Authored by no role player, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261207151050.88453-3-sj@kernel.org
-      - 663c5cf6e577 "mm/damon/paddr: prevent address wrap in migration walks" (2/4)
-        - Authored by no role player, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261207151050.88453-4-sj@kernel.org
-      - fbb2a2976f49 "mm/damon/paddr: prevent address wrap in stat walks" (3/4)
-        - Authored by no role player, reviewed by a maintainer
-        - Link: https://patch.msgid.link/20261207151050.88453-5-sj@kernel.org
-    - 090dd81fa082 "mm/vmalloc: bail out if in softirq context"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
-    - 221a9ed3c8f6 ".mailmap: add entry for Kavita Kavita"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261203061721.2486193-1-kavita.kavita@oss.qualcomm.com
-    - 870716f92965 "mailmap: map all Icenowy Zheng's mail addresses"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261206091128.1650809-1-zhengxingda@iscas.ac.cn
-    - 8d299178e906 "mailmap: add entries for PJ Waskiewicz"
-      - Authored by no role player, reviewed by nobody
-      - Link: https://patch.msgid.link/20261208220740.72118-1-ppwaskie@kernel.org
-    - ec388a3c4689 "oom: oom patches will be routed through a git tree"
-      - Authored by no role player, reviewed by no role player
-      - Link: https://patch.msgid.link/20261217153404.454039-1-mhocko@kernel.org
-    - dc513b992f7a "mm/swap: skip swap areas without a block device for hibernation"
-      - Authored by no role player, reviewed by a maintainer
-      - Link: https://patch.msgid.link/20261220064108.9457-1-wujianyue000@gmail.com
     - 7949171a5d15 "mm/oom_kill: don't trace the raw value of a kuid_t"
       - Authored by no role player, reviewed by nobody
     - e2a476ab527c "memcg-v1, oom: do not sleep in worker contexts"
@@ -90,7 +44,56 @@
       - Authored by a maintainer, reviewed by nobody
     - 84ccebf630cf "mm, oom: check oom victims prior to numa placement"
       - Authored by a maintainer, reviewed by nobody
-    - cbb1e2133625 "memcg: wake v1 OOM lock contenders on unlock"
+    - 5605201b968b "mm/damon/sysfs: skip registration if DAMON core init fails"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261130150729.88226-1-sj@kernel.org
+    - series "page_alloc,memcg: add myself as reviewer". (2 commits)
+      - 9b7b8539406e "MAINTAINERS: add Harry as reviewer for the page allocator" (0/2)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://lore.kernel.org/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-0-afaab853ab3a@kernel.org
+        - Link: https://patch.msgid.link/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-1-afaab853ab3a@kernel.org
+      - ba5e1aab99f6 "MAINTAINERS: add Harry as reviewer for memcg" (1/2)
+        - Authored by no role player, reviewed by no role player
+        - Link: https://patch.msgid.link/20261201-add-myself-as-a-reviewer-for-the-page-allocator-and-memcg-v1-2-afaab853ab3a@kernel.org
+    - cefd9c1bba95 "mm, memcg: memcg is tracking changes through a dedictated git tree"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261207140755.25489-1-mhocko@kernel.org
+    - series "mm/damon/paddr: prevent address wrap in action walks", v4. (4 commits)
+      - 26a0d6785a1e "mm/damon/paddr: prevent address wrap in pageout walks" (0/4)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://lore.kernel.org/20261207151050.88453-1-sj@kernel.org
+        - Link: https://patch.msgid.link/20261207151050.88453-2-sj@kernel.org
+      - 7f098e863e90 "mm/damon/paddr: prevent address wrap in LRU action walks" (1/4)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261207151050.88453-3-sj@kernel.org
+      - 59556bcb6c79 "mm/damon/paddr: prevent address wrap in migration walks" (2/4)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261207151050.88453-4-sj@kernel.org
+      - 31e148c7c769 "mm/damon/paddr: prevent address wrap in stat walks" (3/4)
+        - Authored by no role player, reviewed by a maintainer
+        - Link: https://patch.msgid.link/20261207151050.88453-5-sj@kernel.org
+    - aaa4a6c1a55f "mm/vmalloc: bail out if in softirq context"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
+    - ae1d06c7998c ".mailmap: add entry for Kavita Kavita"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261203061721.2486193-1-kavita.kavita@oss.qualcomm.com
+    - 7097302a9078 "mailmap: map all Icenowy Zheng's mail addresses"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261206091128.1650809-1-zhengxingda@iscas.ac.cn
+    - de5e27bcff7a "mailmap: add entries for PJ Waskiewicz"
+      - Authored by no role player, reviewed by nobody
+      - Link: https://patch.msgid.link/20261208220740.72118-1-ppwaskie@kernel.org
+    - efb78c6c4c4b "oom: oom patches will be routed through a git tree"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/20261217153404.454039-1-mhocko@kernel.org
+    - ec0801a91a54 "mm/swap: skip swap areas without a block device for hibernation"
+      - Authored by no role player, reviewed by a maintainer
+      - Link: https://patch.msgid.link/20261220064108.9457-1-wujianyue000@gmail.com
+    - e1d0f5fa4809 "mm/cma_debug: use debugfs_create_u32() for order_per_bit"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/DM5PR20MB213466DD20C3082D6CC7BC2AD25E2@DM5PR20MB2134.namprd20.prod.outlook.com
+    - 1e4f656529ea "memcg: wake v1 OOM lock contenders on unlock"
       - Authored by no role player, reviewed by no role player
 - for-next: 3 total, 0 (0) series, 3 non-series commits
   - author/reviewer role stat

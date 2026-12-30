@@ -1,9 +1,13 @@
-- baseline: v7.4-20045-ga79543c10b202
-- for-next-fixes: 1 total, 0 (0) series, 1 non-series commits
+- baseline: v7.4-22203-gec4bfec84a86f
+- for-next-fixes: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
     - no role, nobody: 1 commits
+    - no role, no role : 1 commits
   - full commits list
     - 805e6804ba46 "mm/mlock: cap mlock_count at 1 for batched mlocks"
       - Authored by no role player, reviewed by nobody
       - Link: https://patch.msgid.link/20261216-some-more-ai-fixes-v2-1-547e9a8dd805@kernel.org
+    - e1d0f5fa4809 "mm/cma_debug: use debugfs_create_u32() for order_per_bit"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/DM5PR20MB213466DD20C3082D6CC7BC2AD25E2@DM5PR20MB2134.namprd20.prod.outlook.com
 - for-next: 0 total, 0 (0) series, 0 non-series commits

@@ -1,6 +1,12 @@
-- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-22203-gec4bfec84a86f
 - for-next-fixes: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, maintainer: 1 -> 1 commits (no change)
+  - changed commits
+    - ec0801a91a54 "mm/swap: skip swap areas without a block device for hibernation"
+      - Authored by no role player, reviewed by a maintainer
+      - added "Reviewed-by: Nhat Pham <nphamcs@gmail.com>"
+      - dropped "Cc: Nhat Pham <nphamcs@gmail.com>"
+      - Link: https://patch.msgid.link/20261220064108.9457-1-wujianyue000@gmail.com
 - for-next: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)

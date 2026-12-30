@@ -1,12 +1,8 @@
-- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
-- for-next-fixes: 7 -> 6 commits
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-22203-gec4bfec84a86f
+- for-next-fixes: 6 -> 6 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
-    - no role, no role : 6 -> 5 commits
-- for-next: 0 -> 1 commits
+    - no role, no role : 5 -> 5 commits (no change)
+- for-next: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, no role : 0 -> 1 commits
-  - changed commits
-    - 7a192c01c052 "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
-      - Authored by no role player, reviewed by no role player
-      - branch: for-next-fixes -> for-next
+    - no role, no role : 1 -> 1 commits (no change)

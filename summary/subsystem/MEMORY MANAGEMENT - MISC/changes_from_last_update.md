@@ -1,6 +1,11 @@
-- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
-- for-next-fixes: 1 -> 1 commits (no change)
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-22203-gec4bfec84a86f
+- for-next-fixes: 1 -> 2 commits
   - series: 0 (0) -> 0 (0) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
+    - no role, no role : 0 -> 1 commits
+  - new commits
+    - e1d0f5fa4809 "mm/cma_debug: use debugfs_create_u32() for order_per_bit"
+      - Authored by no role player, reviewed by no role player
+      - Link: https://patch.msgid.link/DM5PR20MB213466DD20C3082D6CC7BC2AD25E2@DM5PR20MB2134.namprd20.prod.outlook.com
 - for-next: 0 -> 0 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)

@@ -1,44 +1,24 @@
-- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
-- for-next-fixes: 24 -> 22 commits
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-22203-gec4bfec84a86f
+- for-next-fixes: 22 -> 23 commits
   - series: 1 (4) -> 1 (4) (no change)
-    - no role, nobody: 4 -> 3 commits
-    - no role, no role : 10 -> 9 commits
+    - no role, nobody: 3 -> 3 commits (no change)
+    - no role, no role : 9 -> 10 commits
     - no role, maintainer: 7 -> 7 commits (no change)
     - maintainer, nobody: 3 -> 3 commits (no change)
-  - changed commits
-    - 7949171a5d15 "mm/oom_kill: don't trace the raw value of a kuid_t"
-      - Authored by no role player, reviewed by nobody
-      - added "Cc: stable"
-    - f110a8f53f8e "mm/oom_kill: keep the allocating mm eligible"
-      - Authored by no role player, reviewed by a maintainer
-      - added "Cc: stable"
-    - 8dd377f0de59 "mm, oom: do not panic on constrained OOMs"
-      - Authored by a maintainer, reviewed by nobody
-      - added "Cc: stable"
-    - 6b13add09d87 "mm/oom_kill: ratelimit memcg OOM reports with no victim"
-      - Authored by no role player, reviewed by nobody
-      - added "Cc: stable"
-    - 8460a52f275b "mm, oom: thaw tasks sharing the mm with the oom victim"
-      - Authored by a maintainer, reviewed by nobody
-      - added "Cc: stable"
-    - 84ccebf630cf "mm, oom: check oom victims prior to numa placement"
-      - Authored by a maintainer, reviewed by nobody
-      - added "Cc: stable"
-      - dropped "Cc: "Lorenzo Stoakes (ARM)" <ljs@kernel.org>"
-    - cbb1e2133625 "memcg: wake v1 OOM lock contenders on unlock"
-      - Authored by no role player, reviewed by no role player
-      - added "Cc: stable"
-- for-next: 0 -> 3 commits
-  - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 0 -> 2 commits
-    - no role, no role : 0 -> 1 commits
   - new commits
-    - e33b9cb5959f "mm/oom_kill: avoid truncating oom_score_adj to zero in small memcgs"
-      - Authored by no role player, reviewed by nobody
-  - changed commits
-    - f462d7920c7a "memcg, oom: wait for rcu_call callbacks before retrying reclaim"
-      - Authored by no role player, reviewed by nobody
-      - branch: for-next-fixes -> for-next
-    - 7a192c01c052 "mm, oom: move MMF_OOM_SKIP after page table releasing in exit_mmap"
+    - e1d0f5fa4809 "mm/cma_debug: use debugfs_create_u32() for order_per_bit"
       - Authored by no role player, reviewed by no role player
-      - branch: for-next-fixes -> for-next
+      - Link: https://patch.msgid.link/DM5PR20MB213466DD20C3082D6CC7BC2AD25E2@DM5PR20MB2134.namprd20.prod.outlook.com
+  - changed commits
+    - ec0801a91a54 "mm/swap: skip swap areas without a block device for hibernation"
+      - Authored by no role player, reviewed by a maintainer
+      - added "Reviewed-by: Nhat Pham <nphamcs@gmail.com>"
+      - dropped "Cc: Nhat Pham <nphamcs@gmail.com>"
+      - Link: https://patch.msgid.link/20261220064108.9457-1-wujianyue000@gmail.com
+    - 1e4f656529ea "memcg: wake v1 OOM lock contenders on unlock"
+      - Authored by no role player, reviewed by no role player
+      - added "Signed-off-by: Michal Hocko <mhocko@suse.com>"
+- for-next: 3 -> 3 commits (no change)
+  - series: 0 (0) -> 0 (0) (no change)
+    - no role, nobody: 2 -> 2 commits (no change)
+    - no role, no role : 1 -> 1 commits (no change)

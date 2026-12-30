@@ -1,11 +1,11 @@
-- baseline: v7.4-20045-ga79543c10b202
+- baseline: v7.4-22203-gec4bfec84a86f
 - for-next-fixes: 2 total, 0 (0) series, 2 non-series commits
   - author/reviewer role stat
     - no role, no role : 2 commits
   - full commits list
     - e2a476ab527c "memcg-v1, oom: do not sleep in worker contexts"
       - Authored by no role player, reviewed by no role player
-    - cbb1e2133625 "memcg: wake v1 OOM lock contenders on unlock"
+    - 1e4f656529ea "memcg: wake v1 OOM lock contenders on unlock"
       - Authored by no role player, reviewed by no role player
 - for-next: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat

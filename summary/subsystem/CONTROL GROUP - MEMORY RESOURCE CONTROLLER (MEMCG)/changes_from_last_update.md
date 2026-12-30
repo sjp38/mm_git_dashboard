@@ -1,16 +1,11 @@
-- baseline: v7.4-20045-ga79543c10b202 -> v7.4-20045-ga79543c10b202 (no change)
-- for-next-fixes: 3 -> 2 commits
+- baseline: v7.4-20045-ga79543c10b202 -> v7.4-22203-gec4bfec84a86f
+- for-next-fixes: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 1 -> 0 commits
     - no role, no role : 2 -> 2 commits (no change)
   - changed commits
-    - cbb1e2133625 "memcg: wake v1 OOM lock contenders on unlock"
+    - 1e4f656529ea "memcg: wake v1 OOM lock contenders on unlock"
       - Authored by no role player, reviewed by no role player
-      - added "Cc: stable"
-- for-next: 0 -> 1 commits
+      - added "Signed-off-by: Michal Hocko <mhocko@suse.com>"
+- for-next: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
-    - no role, nobody: 0 -> 1 commits
-  - changed commits
-    - f462d7920c7a "memcg, oom: wait for rcu_call callbacks before retrying reclaim"
-      - Authored by no role player, reviewed by nobody
-      - branch: for-next-fixes -> for-next
+    - no role, nobody: 1 -> 1 commits (no change)

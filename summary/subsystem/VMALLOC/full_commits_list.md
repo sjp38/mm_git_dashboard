@@ -1,9 +1,9 @@
-- baseline: v7.4-20045-ga79543c10b202
+- baseline: v7.4-22203-gec4bfec84a86f
 - for-next-fixes: 1 total, 0 (0) series, 1 non-series commits
   - author/reviewer role stat
     - no role, no role : 1 commits
   - full commits list
-    - 090dd81fa082 "mm/vmalloc: bail out if in softirq context"
+    - aaa4a6c1a55f "mm/vmalloc: bail out if in softirq context"
       - Authored by no role player, reviewed by no role player
       - Link: https://patch.msgid.link/20261201173727.90526-1-urezki@gmail.com
 - for-next: 0 total, 0 (0) series, 0 non-series commits
