@@ -1,16 +1,16 @@
-- baseline: v7.4-22203-gec4bfec84a86f -> v7.4-22496-gf69035c81d743
-- for-next-fixes: 23 -> 28 commits
-  - series: 1 (4) -> 2 (8)
-    - no role, nobody: 3 -> 8 commits
+- baseline: v7.4-22496-gf69035c81d743 -> v7.4-22496-gf69035c81d743 (no change)
+- for-next-fixes: 28 -> 28 commits (no change)
+  - series: 2 (8) -> 2 (8) (no change)
+    - no role, nobody: 8 -> 8 commits (no change)
     - no role, no role : 10 -> 10 commits (no change)
     - no role, maintainer: 7 -> 7 commits (no change)
     - maintainer, nobody: 3 -> 3 commits (no change)
   - changed commits
-    - b807d61a0a3d "mm/damon/sysfs: skip registration if DAMON core init fails"
+    - 3bcff3c24afe "mm/damon/sysfs: skip registration if DAMON core init fails"
       - Authored by no role player, reviewed by nobody
       - added "(cherry picked from commit 05ba5e2cb4bfa22dbc6085e81d985ca0b6343c7e)"
-      - dropped "Signed-off-by: Aveline Noir <jm5905938@gmail.com>"
       - dropped "Signed-off-by: Andrew Morton <akpm@linux-foundation.org>"
+      - dropped "Signed-off-by: Aveline Noir <jm5905938@gmail.com>"
       - dropped "Link: https://patch.msgid.link/20261130150729.88226-1-sj@kernel.org"
       - dropped "Fixes: a18709442869 ("mm/damon: improve damon_new_region strategy")"
       - dropped "Reviewed-by: SJ Park <sj@kernel.org>"
@@ -20,7 +20,7 @@
       - dropped "Cc: Dawei Li <set_pte_at@outlook.com>"
       - dropped "Cc: <stable@vger.kernel.org> # 6.1.x"
     - series "mm/damon/paddr: prevent address wrap in action walks", v4. (4)
-      - a3f2db8d51cf "mm/damon/paddr: prevent address wrap in pageout walks (0/4)"
+      - 1b7fed7a6809 "mm/damon/paddr: prevent address wrap in pageout walks (0/4)"
         - Authored by no role player, reviewed by nobody
         - added "(cherry picked from commit 2aac93c5e8ea70dcc80016bcd04f2d19dbbeedf8)"
         - dropped "Signed-off-by: Andrew Morton <akpm@linux-foundation.org>"
@@ -33,7 +33,7 @@
         - dropped "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
         - dropped "Cc: Quanmin Yan <yanquanmin1@huawei.com>"
         - dropped "Cc: <stable@vger.kernel.org>"
-      - 63785bbd751a "mm/damon/paddr: prevent address wrap in LRU action walks (1/4)"
+      - f3ea94b4c315 "mm/damon/paddr: prevent address wrap in LRU action walks (1/4)"
         - Authored by no role player, reviewed by nobody
         - added "(cherry picked from commit 6ed01574a03d0aae6e12f8c5fb239577b6c72c2e)"
         - dropped "Signed-off-by: Andrew Morton <akpm@linux-foundation.org>"
@@ -45,7 +45,7 @@
         - dropped "Reviewed-by: Aveline Noir <jm5905938@gmail.com>"
         - dropped "Cc: Quanmin Yan <yanquanmin1@huawei.com>"
         - dropped "Cc: <stable@vger.kernel.org>"
-      - 08590c0b6606 "mm/damon/paddr: prevent address wrap in migration walks (2/4)"
+      - b60c9bb18d3b "mm/damon/paddr: prevent address wrap in migration walks (2/4)"
         - Authored by no role player, reviewed by nobody
         - added "(cherry picked from commit a9deb5197f00024fff9dbde646a04512b9a36194)"
         - dropped "Signed-off-by: Andrew Morton <akpm@linux-foundation.org>"
@@ -59,7 +59,7 @@
         - dropped "Cc: Honggyu Kim <honggyu.kim@sk.com>"
         - dropped "Cc: Hyeongtak Ji <hyeongtak.ji@sk.com>"
         - dropped "Cc: <stable@vger.kernel.org>"
-      - 630143ae27a6 "mm/damon/paddr: prevent address wrap in stat walks (3/4)"
+      - d98975f67b46 "mm/damon/paddr: prevent address wrap in stat walks (3/4)"
         - Authored by no role player, reviewed by nobody
         - added "(cherry picked from commit c7e76155210281b9c7596a85c0c2c320d6fd9bc6)"
         - dropped "Signed-off-by: Andrew Morton <akpm@linux-foundation.org>"
