@@ -1,11 +1,7 @@
-- baseline: v7.4-20045-ga79543c10b202 -> v7.4-22203-gec4bfec84a86f
+- baseline: v7.4-22203-gec4bfec84a86f -> v7.4-22496-gf69035c81d743
 - for-next-fixes: 2 -> 2 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, no role : 2 -> 2 commits (no change)
-  - changed commits
-    - 1e4f656529ea "memcg: wake v1 OOM lock contenders on unlock"
-      - Authored by no role player, reviewed by no role player
-      - added "Signed-off-by: Michal Hocko <mhocko@suse.com>"
 - for-next: 1 -> 1 commits (no change)
   - series: 0 (0) -> 0 (0) (no change)
     - no role, nobody: 1 -> 1 commits (no change)
